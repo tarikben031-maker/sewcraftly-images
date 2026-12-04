@@ -1,3 +1,3 @@
-# SewCraftly blog plan (15 posts, one every 2 days, EN, category Blog 427)
-Done (scheduled): 1 Best Fabrics for Winter Clothes (3956, 6 Dec 10:47) | 2 Easy Handmade Christmas Gifts to Sew (3961, 8 Dec 16:22) | 3 Sewing Machine Troubleshooting (3963, 10 Dec 08:36)
-Next: 4 12 Dec How to Press While Sewing (trusted YouTube video + 2 photos) | 5 14 Dec Sewing Needles Guide (diagram + table) | 6 16 Dec Linen vs Cotton (comparison + 2 photos) | 7 18 Dec How to Make a Muslin/Toile (step photos) | 8 20 Dec Thread Types (1 photo + table) | 9 22 Dec How to Sew Pockets (YouTube + diagram) | 10 24 Dec Should You Pre-wash Fabric (1 photo, Q&A) | 11 26 Dec Bias Binding (step photos) | 12 28 Dec Pants Fit Problems (diagrams) | 13 30 Dec Small Sewing Space (many photos) | 14 1 Jan How to Gather Fabric (YouTube + 1 photo) | 15 3 Jan Care for Handmade Clothes (1 photo + checklist)
+# SewCraftly blog plan: 15 posts DONE, all scheduled daily 6-20 Dec 2026 (EN, Blog cat 427)
+3956 winter 6/12 | 3961 gifts 7/12 | 3963 troubleshooting 8/12 | 3968 press 9/12 | 3971 needles 10/12 | 3974 linen-vs-cotton 11/12 | 3981 toile 12/12 | 3983 thread 13/12 | 3985 pockets 14/12 | 3988 prewash 15/12 | 3995 bias 16/12 | 3997 pants-fit 17/12 | 4003 small-space 18/12 | 4005 gather 19/12 | 4007 care 20/12
+After 20 Dec: back to 2-3 posts/week. AdSense resubmit ~21-22 Dec.
