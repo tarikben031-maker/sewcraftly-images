@@ -57,3 +57,18 @@ window.kofiClone = async () => {
   const b = [...document.querySelectorAll('button,a')].find(x => /Yes, create a copy/i.test(x.innerText) && x.offsetParent);
   b.click(); return 'cloning';
 };
+window.kofiCat = async (want) => {
+  const btn = [...document.querySelectorAll('button')].find(b => b.innerText.trim() === 'Add categories'); btn.click();
+  await new Promise(r => setTimeout(r, 1000));
+  const dlg = [...document.querySelectorAll('[role=dialog], .modal, dialog')].find(d => /Choose categories/i.test(d.innerText) && d.offsetParent !== null) || document;
+  const items = [...dlg.querySelectorAll('li, label, .category-item, div')].filter(e => e.children.length <= 3 && /^[a-z ]+$/i.test(e.innerText.trim()) && e.querySelector('input[type=checkbox]'));
+  const out = [];
+  for (const it of items) {
+    const name = it.innerText.trim().toLowerCase(); const cb = it.querySelector('input[type=checkbox]');
+    const should = name === want.toLowerCase();
+    if (cb.checked !== should) { (it.querySelector('label') || cb).click(); await new Promise(r => setTimeout(r, 200)); }
+    out.push(name + '=' + cb.checked);
+  }
+  const save = [...dlg.querySelectorAll('button')].find(b => b.innerText.trim() === 'Save'); if (save) save.click();
+  return [...new Set(out)].join(',');
+};
