@@ -60,7 +60,7 @@ window.kofiClone = async () => {
 window.kofiCat = async (want) => {
   const btn = [...document.querySelectorAll('button')].find(b => b.innerText.trim() === 'Add categories'); btn.click();
   await new Promise(r => setTimeout(r, 1000));
-  const dlg = [...document.querySelectorAll('[role=dialog], .modal, dialog')].find(d => /Choose categories/i.test(d.innerText) && d.offsetParent !== null) || document;
+  const dlg = document.querySelector('.category-modal'); if (!dlg) return 'NO CATEGORY MODAL';
   const items = [...dlg.querySelectorAll('li, label, .category-item, div')].filter(e => e.children.length <= 3 && /^[a-z ]+$/i.test(e.innerText.trim()) && e.querySelector('input[type=checkbox]'));
   const out = [];
   for (const it of items) {
