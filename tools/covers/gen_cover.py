@@ -30,6 +30,7 @@ ap.add_argument('--code', required=True)
 ap.add_argument('--sizes', default='XXS – 4XL')
 ap.add_argument('--formats', default='A4 & US Letter')
 ap.add_argument('--level', type=int, default=1, choices=[1, 2, 3])
+ap.add_argument('--level-text', default=None, help='badge text when it differs from the level name, e.g. "Confident beginner"')
 ap.add_argument('--photo-x', type=float, default=0.5)
 ap.add_argument('--sketch-y', type=int, default=502, help='top of the sketch image; raise it (e.g. 548) when the title takes 2 lines')
 ap.add_argument('--sketch-h', type=int, default=444, help='max sketch height (tall garments like pants: ~410)')
@@ -52,6 +53,7 @@ MUTED = (110, 98, 90)
 code = a.code if a.code.startswith('#') else '#' + a.code
 keyword = a.title.replace('|', '\n')
 LEVEL = {1: 'Beginner', 2: 'Intermediate', 3: 'Advanced'}[a.level]
+if a.level_text: LEVEL = a.level_text
 
 img = Image.new('RGB', (W, H), CREAM)
 d = ImageDraw.Draw(img)
