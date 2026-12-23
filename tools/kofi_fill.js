@@ -3,7 +3,7 @@ window.kofiRun = async (o) => {
   for (const b of [...document.querySelectorAll('.dz-preview-row button[data-dz-remove]')]) { b.click(); await new Promise(r => setTimeout(r, 500)); }
   const set = (sel, v) => { const e = document.querySelector(sel); e.value = v; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })); };
   set('#Name', o.G + ' Sewing Pattern PDF – English Tutorial + A4 Letter A0 #' + o.code);
-  set('#Summary', (o.G + ' sewing pattern PDF with an illustrated step-by-step tutorial. ' + o.sizesCap + '. Pattern in A4, US Letter & A0.').slice(0, 150));
+  set('#Summary', (o.G + ' sewing pattern PDF with an illustrated tutorial. ' + o.sizesCap + '. Pattern in A4, US Letter, A0 & projector.').slice(0, 150));
   set('#Description', `${o.G} sewing pattern PDF + English step-by-step tutorial, ${o.sizes}. ${o.lead} Skill level: ${o.level}.
 
 🌍 Need another language?
@@ -12,6 +12,7 @@ The tutorial comes in English by default. After purchase, contact us at contact@
 WHAT'S INCLUDED
 • Sewing tutorial PDF with illustrated step-by-step instructions
 • Printable pattern files: A4, US Letter and A0 (large format for copy shops)
+• Projector file with all ${o.n} sizes (one page per size, true 1:1 scale)
 • Size chart
 • Fabric and notions guide
 • Instant download
@@ -29,7 +30,7 @@ More free sewing patterns: https://sewcraftlypatterns.com
 Pattern code: #${o.code}
 The SewCraftly Team`);
   set('#buyer-message-input', `Thank you for your purchase!
-Your sewing tutorial PDF and the pattern files (A4, US Letter and A0) are ready to download on this page.
+Your sewing tutorial PDF and the pattern files (A4, US Letter, A0 and projector) are ready to download on this page.
 Full post with sizing guide and fabric tips: ${o.url}
 Questions? contact@sewcraftlypatterns.com
 The SewCraftly Team`);
@@ -37,7 +38,7 @@ The SewCraftly Team`);
   const get = async (f, n, t) => new File([await (await fetch(R + f + '?v=' + Date.now())).blob()], n, { type: t });
   const ins = document.querySelectorAll('input[type=file]');
   const dt = new DataTransfer();
-  for (const [f, n] of [['booklet.pdf', o.G.replace(/[^A-Za-z0-9]+/g, '-') + '_Sewing-Tutorial_' + o.code + '.pdf'], ['A0.zip', 'A0 SIZES.zip'], ['A4.zip', 'A4 SIZES.zip'], ['LETTER.zip', 'US LETTER SIZES.zip']])
+  for (const [f, n] of [['booklet.pdf', o.G.replace(/[^A-Za-z0-9]+/g, '-') + '_Sewing-Tutorial_' + o.code + '.pdf'], ['A0.zip', 'A0 SIZES.zip'], ['A4.zip', 'A4 SIZES.zip'], ['LETTER.zip', 'US LETTER SIZES.zip'], ['PROJECTOR.pdf', o.G.replace(/[^A-Za-z0-9]+/g, '-') + '_Projector_All-Sizes.pdf']])
     dt.items.add(await get(f, n, n.endsWith('.pdf') ? 'application/pdf' : 'application/zip'));
   ins[1].files = dt.files; ins[1].dispatchEvent(new Event('change', { bubbles: true }));
   const di = new DataTransfer();
@@ -46,7 +47,7 @@ The SewCraftly Team`);
   for (let i = 0; i < 30; i++) {
     await new Promise(r => setTimeout(r, 2000));
     const rows = [...document.querySelectorAll('.dz-preview-row')];
-    if (rows.length === 4 && rows.every(r => r.className.includes('dz-complete'))) break;
+    if (rows.length === 5 && rows.every(r => r.className.includes('dz-complete'))) break;
   }
   const rows = [...document.querySelectorAll('.dz-preview-row')].map(r => r.className.includes('dz-complete') + ' ' + r.innerText.replace(/\s+/g, ' ').slice(0, 34));
   return rows.join(' | ') + ' ids:' + document.querySelector('#attachmentIds').value.split(',').filter(Boolean).length + ' ' + (document.body.innerText.match(/\d+ of 20 images/) || [''])[0] + ' link:' + (document.body.innerText.match(/ko-fi\.com\/s\/\w+/) || [''])[0];
