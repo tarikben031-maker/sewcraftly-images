@@ -39,6 +39,9 @@ Rule of the user (23 Dec 2026): all 98 patterns are translated into Spanish but 
 - Run one browser batch at a time (two at once gave a 503) and poll every ~2 minutes, or Edge puts the tab to sleep and the run stops (then open a new tab and run the list again).
 
 ## Italian (IT), drafts only: HOW TO CONTINUE
+**FINISHED on 23 Dec 2026: all 98 patterns are translated (`tr/*.it.txt`, `todo` is empty) and saved as Italian drafts linked in Polylang. Nothing left to translate.** Use the steps below only for a NEW pattern (add its line to `it-keys.txt` first) or to redo one. When AdSense has accepted the site and he asks for it: publish the drafts and take `it` out of the list in WPCode snippet 5041.
+If the run logs `"undefined" is not valid JSON` or `Failed to fetch`, the host is showing its "Checking your browser" page: load the wp-admin list again in the tab, wait until it opens by itself, then run the missing IDs again.
+
 Asked on 23 Dec 2026: all 98 patterns in Italian, **one by one, as drafts** (never scheduled or published before AdSense accepts the site), with strong SEO. The setup is finished: language `it` in Polylang, categories and tags (`it-terms.json`), hidden from visitors by WPCode snippet 5041 (list `es`, `it`). Keywords, titles and slugs of all 98 are decided in `it-keys.txt` (Google Italy autocomplete, 23 Dec 2026): do not redo that research, do not change a slug.
 
 1. `python3 it.py todo` -> next IDs, biggest demand first. Take 1 to 3 per round.
