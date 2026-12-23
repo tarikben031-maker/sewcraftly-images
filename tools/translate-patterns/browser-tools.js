@@ -13,7 +13,7 @@ window.addTool=async id=>{
   const f=c.match(/nl:\["[^\]]*"\]/);if(f)one(f[0],f[0]+',es:'+JSON.stringify(TL.es.F)+',it:'+JSON.stringify(TL.it.F));
   if(id===1719)one('"fr"===n?3:2','"fr"===n||"es"===n?3:"it"===n?4:2');
  }
- for(const m of c.matchAll(/<script[^>]*text\/plain[^>]*>([\s\S]*?)<\/script>/g))new Function(m[1]); // syntax check only, nothing runs
+ for(const m of c.matchAll(/<script[^>]*text\/plain[^>]*>([\s\S]*?)<\/script>/g))new Function(m[1].replace(/ǂ/g,'&')); // syntax check only, nothing runs (& is stored as ǂ in these blocks)
  const r=await fetch('/wp-json/wp/v2/blocks/'+id,{method:'POST',headers:{'X-WP-Nonce':N,'Content-Type':'application/json'},body:JSON.stringify({content:c})});if(!r.ok)throw new Error(id+' save '+r.status);
  const v=await get();return id+' '+(v===c?'SAVED':'DIFFERENT')+' '+c0.length+'->'+c.length};
 'loaded tools'
