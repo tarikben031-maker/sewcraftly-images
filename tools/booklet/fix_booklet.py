@@ -22,13 +22,38 @@ def rebrand(t):
         t = t.replace(a, b)
     return t
 
+def grow(p, o, size):
+    """make the "Need help?" box taller when the language line would touch its bottom edge"""
+    need = o[1] + size * 1.45 + size * 1.25; pt = fitz.Point(o[0] + 2, o[1] - 2)
+    box = [g for g in p.get_drawings() if g.get('fill') and 'f' in g['type'] and pt in g['rect'] and g['rect'].width > 300 and g['rect'].height < 160]
+    if not box: print('  help box not found on page', p.number + 1); return
+    b = max(box, key=lambda g: g['rect'].width); r = b['rect']
+    if need <= r.y1: return
+    bars = [g for g in p.get_drawings() if g.get('fill') and g['rect'].width < 8 and abs(g['rect'].x0 - r.x0) < 4 and abs(g['rect'].y1 - r.y1) < 4]
+    p.draw_rect(fitz.Rect(r.x0, r.y1 - 3, r.x1, need), color=None, fill=b['fill'], width=0)
+    if not bars:  # the bar can be a stroked line instead of a filled rectangle
+        for g in p.get_drawings():
+            q = g['rect']
+            if g.get('color') and 's' in g['type'] and q.width < 6 and q.height > 20 and abs((q.x0 + q.x1) / 2 - r.x0) < 4 and abs(q.y1 - r.y1) < 5:
+                m = (q.x0 + q.x1) / 2; w = g['width'] or 1
+                p.draw_rect(fitz.Rect(m - w / 2, q.y1 - 3, m + w / 2, need), color=None, fill=g['color'], width=0); break
+    for g in bars[:1]: p.draw_rect(fitz.Rect(g['rect'].x0, r.y1 - 3, g['rect'].x1, need), color=None, fill=g['fill'], width=0)
+
 def fix(src, dst, outdir='.'):
     d = fitz.open(src); hits = brand = 0; pages = set()
     for p in d:
-        spans = [s for b in p.get_text('dict')['blocks'] for l in b.get('lines', []) for s in l['spans']
-                 if 'benchgoods' in s['text'].lower()]
+        spans = []; lang = None
+        for b in p.get_text('dict')['blocks']:
+            for l in b.get('lines', []):
+                t = ''.join(s['text'] for s in l['spans'])
+                if 'unclear' in t and 'Etsy' in t:      # help sentence, even when it is cut into several spans
+                    s = dict(l['spans'][0]); s['text'] = t; s['bbox'] = l['bbox']; spans.append(s)
+                else:
+                    spans += [s for s in l['spans'] if 'benchgoods' in s['text'].lower()]
+                if 'unclear' in t and 'contact@sewcraftlypatterns.com' in t: lang = l['spans'][0]
         if not spans:
             continue
+        if 'Need it in another language' in p.get_text(): lang = None
         jobs = []
         for s in spans:
             r = fitz.Rect(s['bbox'])
@@ -38,10 +63,14 @@ def fix(src, dst, outdir='.'):
         p.apply_redactions(images=fitz.PDF_REDACT_IMAGE_NONE, graphics=fitz.PDF_REDACT_LINE_ART_NONE)
         p.insert_font(fontname='popr', fontfile=FONT)
         pw = p.rect.width
+        if lang:  # box that already has the email sentence but not the language line
+            grow(p, lang['origin'], lang['size'])
+            p.insert_text((lang['origin'][0], lang['origin'][1] + lang['size'] * 1.45), LANG, fontname='popr', fontsize=lang['size'], color=rgb(lang['color']))
         for s, r in jobs:
             col = rgb(s['color']); o = s['origin']; size = s['size']
             print(f"  p{p.number+1}: {s['text']!r} size={size:.1f} font={s['font']} bbox={tuple(round(v) for v in r)}")
             if 'Etsy' in s['text']:
+                grow(p, o, size)
                 p.insert_text(o, NEW, fontname='popr', fontsize=size, color=col)
                 p.insert_text((o[0], o[1] + size * 1.45), LANG, fontname='popr', fontsize=size, color=col)
                 hits += 1
