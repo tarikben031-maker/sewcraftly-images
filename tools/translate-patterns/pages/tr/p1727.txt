@@ -1,0 +1,51 @@
+1234|Calculadoras de costura gratis y online para planificar tu próximo proyecto: cuánta tela comprar, cómo cortar una falda de capa, qué talla de patrón elegir y cómo convertir medidas. Funcionan en centímetros y en pulgadas, en el móvil y en el ordenador. ¦ Calcolatori di cucito gratuiti e online per pianificare il tuo prossimo progetto: quanta stoffa comprare, come tagliare una gonna a ruota, quale taglia di cartamodello scegliere e come convertire le misure. Funzionano in centimetri e in pollici, su telefono e computer.
+1235|Aquí tienes una calculadora de tela, una de falda de capa, una de tallas de patrones, un conversor de pulgadas a cm, un conversor de tallas de ropa y una calculadora de margen de costura. Todas son gratis, sin registro, y te dan el resultado al momento. ¦ Qui trovi un calcolatore stoffa, un calcolatore per la gonna a ruota, uno per la taglia del cartamodello, un convertitore da pollici a cm, un convertitore di taglie e un calcolatore del margine di cucitura. Sono tutti gratuiti, senza registrazione, e danno subito il risultato.
+1236|**Herramientas** 7 gratis ¦ **Strumenti** 7 gratuiti
+1237|**Unidades** cm o pulgadas ¦ **Unità** cm o pollici
+1238|**Idiomas** español, inglés y más ¦ **Lingue** italiano, inglese e altre
+1239|**Registro** no hace falta ¦ **Registrazione** non serve
+1240|Calculadora de tela ¦ Calcolatore stoffa
+1241|Cuánta tela necesitas para un vestido, falda, pantalón, camisa o chaqueta, con plan de corte. ¦ Quanta stoffa serve per un abito, una gonna, dei pantaloni, una camicia o una giacca, con il piano di taglio.
+1242|Abrir → ¦ Apri →
+1243|Calculadora de falda de capa ¦ Calcolatore gonna a ruota
+1244|Radio de cintura, radio del bajo y tela para falda de capa entera, 3/4, media y cuarto de capa. ¦ Raggio della vita, raggio dell'orlo e stoffa per gonna a ruota intera, 3/4, mezza e un quarto.
+1245|Calculadora de tallas de patrones ¦ Calcolatore taglia cartamodello
+1246|Encuentra tu talla de patrón con tu pecho, cintura y cadera. ¦ Trova la tua taglia di cartamodello da seno, vita e fianchi.
+1247|Conversor de pulgadas a cm ¦ Convertitore pollici in cm
+1248|Convierte fracciones como 5/8″ y 3/8″ a cm, o cm a pulgadas, un valor o una lista entera. ¦ Converti frazioni come 5/8″ e 3/8″ in cm, o cm in pollici, un valore o un elenco intero.
+1249|Conversor de tallas de ropa ¦ Convertitore di taglie abbigliamento
+1250|Tallas españolas, francesas, europeas, italianas, US, UK y japonesas, de mujer y hombre. ¦ Taglie italiane, europee, francesi, US, UK e giapponesi, da donna e da uomo.
+1251|Calculadora de margen de costura ¦ Calcolatore margine di cucitura
+1252|Añade margen de costura a un patrón, o cámbialo de 1,5 cm a 1 cm. ¦ Aggiungi il margine di cucitura a un cartamodello, o cambialo da 1,5 cm a 1 cm.
+1253|Conversor de patrón A4 a A0 ¦ Convertitore cartamodello A4 in A0
+1254|Une las hojas A4 o US Letter de un patrón PDF en un solo archivo para copistería. ¦ Unisci i fogli A4 o US Letter di un cartamodello PDF in un unico file per la copisteria.
+1255|¿Qué calculadora necesito? ¦ Quale strumento mi serve?
+1256|Si empiezas con los patrones de costura, usa primero la calculadora de tallas y después la de tela, antes de comprar. Los conversores ayudan cuando un patrón, una tienda de telas o una tabla usa otra unidad o las tallas de otro país. ¦ Se inizi ora con i cartamodelli, parti dal calcolatore della taglia e poi usa quello della stoffa prima di comprare. I convertitori aiutano quando un cartamodello, un negozio di stoffe o una tabella usa un'altra unità o le taglie di un altro Paese.
+1257|Cómo usar las calculadoras en un proyecto nuevo ¦ Come usare i calcolatori per un nuovo progetto
+1258|**Primero, tu talla.** Escribe tu pecho, cintura y cadera en la calculadora de tallas, así el resto de números parte de la talla correcta. ¦ **Prima la taglia.** Inserisci seno, vita e fianchi nel calcolatore della taglia, così tutti gli altri numeri partono dalla taglia giusta.
+1259|**Mira las unidades.** Si tu patrón, tu cinta métrica o tu tienda de telas usa otra unidad, conviértela antes de seguir. ¦ **Controlla le unità.** Se il cartamodello, il metro o il negozio di stoffe usa un'altra unità, convertila prima di continuare.
+1260|**Calcula la tela.** Usa la calculadora de tela o, para una falda de capa, la suya, y suma un poco por si encoge al lavarla. ¦ **Calcola la stoffa.** Usa il calcolatore stoffa o, per una gonna a ruota, il suo, e aggiungi un po' per il restringimento al prelavaggio.
+1261|**Ajusta el margen de costura** si quieres uno distinto al del patrón, por ejemplo para una costura francesa o si el patrón no lo incluye. ¦ **Correggi il margine di cucitura** se ne vuoi uno diverso dal cartamodello, per esempio per una cucitura francese o se il cartamodello non lo comprende.
+1262|**Apúntalo todo** en el patrón o en tu cuaderno de costura antes de cortar. ¦ **Scrivi tutto** sul cartamodello o sul tuo quaderno di cucito prima di tagliare.
+1263|Qué hace cada calculadora ¦ Cosa fa ogni strumento
+1264|**Calculadora de tela.** Te dice cuánta tela comprar para un vestido, falda, pantalón, camisa o chaqueta, en anchos de 115 cm y 150 cm. Las telas estrechas, las tallas grandes, los estampados con sentido y el terciopelo o la pana necesitan más largo. ¦ **Calcolatore stoffa.** Ti dice quanta stoffa comprare per abito, gonna, pantaloni, camicia o giacca, con altezza 115 cm e 150 cm. Stoffe strette, taglie grandi, fantasie a verso unico, velluto e velluto a coste vogliono più lunghezza.
+1265|**Calculadora de falda de capa.** Da el radio de cintura y del bajo para capa entera, 3/4, media y cuarto. En una capa entera con 70 cm de cintura, el radio de cintura es de unos 11,1 cm. Con 60 cm de largo, el círculo mide unos 142 cm de lado a lado, así que cabe en una tela de 150 cm de ancho. ¦ **Calcolatore gonna a ruota.** Dà il raggio della vita e dell'orlo per ruota intera, 3/4, mezza e un quarto. Per una ruota intera con 70 cm di vita, il raggio della vita è circa 11,1 cm. Con 60 cm di lunghezza il cerchio misura circa 142 cm, quindi sta in una stoffa alta 150 cm.
+1266|**Calculadora de tallas de patrones.** Encuentra tu talla con tu pecho, cintura y cadera, y te dice qué medida seguir si estás entre dos tallas. Es un buen primer paso antes de cualquier patrón nuevo. ¦ **Calcolatore taglia cartamodello.** Trova la taglia da seno, vita e fianchi e ti dice quale misura seguire se sei tra due taglie. È un buon primo passo prima di ogni nuovo cartamodello.
+1267|**Conversor de pulgadas a cm.** Convierte fracciones como 5/8″ (1,59 cm) y 3/8″ (0,95 cm), o una lista entera de medidas. Muy útil con patrones vintage y americanos. ¦ **Convertitore pollici in cm.** Converte frazioni come 5/8″ (1,59 cm) e 3/8″ (0,95 cm), o un intero elenco di misure. Utile per cartamodelli vintage e americani.
+1268|**Conversor de tallas de ropa.** Compara tallas US, UK, europeas, españolas, francesas, italianas y japonesas. Una US 8 de mujer suele ser una UK 12 y una 40 española, pero mira siempre la tabla del patrón. ¦ **Convertitore di taglie.** Confronta taglie US, UK, europee, francesi, italiane e giapponesi. Una US 8 da donna è di solito una UK 12 e una 44 italiana, ma controlla sempre la tabella del cartamodello.
+1269|**Calculadora de margen de costura.** Añade margen a un patrón que no lo tiene, o lo cambia. Pasar de 1,5 cm a 1 cm significa recortar 5 mm en cada borde cosido. ¦ **Calcolatore margine di cucitura.** Aggiunge il margine a un cartamodello che non ce l'ha, o lo cambia. Passare da 1,5 cm a 1 cm significa togliere 5 mm da ogni bordo cucito.
+1270|Consejos para un resultado exacto ¦ Consigli per un risultato preciso
+1271|Mide sobre ropa fina con una cinta métrica flexible, ajustada pero sin apretar. Mira [cómo tomar tus medidas](1). ¦ Misura sopra vestiti leggeri, con un metro da sarta aderente ma non stretto. Vedi [come prendere le misure](1).
+1272|Usa siempre la misma unidad: no mezcles centímetros y pulgadas en un proyecto. ¦ Usa sempre la stessa unità: non mescolare centimetri e pollici in un progetto.
+1273|Compra un poco más de tela que el resultado, normalmente 10 a 20 cm, por el encogimiento y para enderezar el hilo. ¦ Compra un po' più di stoffa del risultato, di solito 10–20 cm, per il restringimento e per pareggiare il drittofilo.
+1274|Compara el resultado con la tabla de tallas y de tela de tu patrón, que siempre mandan. ¦ Confronta il risultato con la tabella taglie e quella della stoffa del cartamodello, che contano sempre di più.
+1275|¿Estas calculadoras de costura son gratis? ¦ Questi calcolatori di cucito sono gratuiti?
+1276|Sí. Todas son gratis, funcionan en el móvil y en el ordenador, y no hay que registrarse ni descargar nada. ¦ Sì. Sono tutti gratuiti, funzionano su telefono e computer e non serve registrarsi né scaricare nulla.
+1277|¿Las calculadoras incluyen el margen de costura? ¦ I calcolatori comprendono il margine di cucitura?
+1278|Las de falda de capa y de tela dan las formas y los largos terminados y te dicen cuándo sumar margen y dobladillo. La de margen de costura lo añade o lo cambia por ti. ¦ Quelli della gonna a ruota e della stoffa danno forme e lunghezze finite e ti dicono quando aggiungere margine e orlo. Quello del margine di cucitura lo aggiunge o lo cambia per te.
+1279|¿Cuál uso primero? ¦ Quale uso per primo?
+1280|Empieza por la calculadora de tallas de patrones y después usa la de tela antes de comprar. ¦ Parti dal calcolatore della taglia, poi usa quello della stoffa prima di comprare.
+1281|¿Puedo usarlas en pulgadas? ¦ Posso usarli in pollici?
+1282|Sí. Todas funcionan en centímetros o en pulgadas, y el conversor de pulgadas a cm entiende fracciones como 5/8″. ¦ Sì. Funzionano tutti in centimetri o in pollici, e il convertitore gestisce frazioni come 5/8″.
+1283|Aprende lo básico en nuestros [tutoriales de costura gratis](1). ¦ Impara le basi con i nostri [tutorial di cucito gratuiti](1).
+1284|Calculadoras de costura gratis ¦ Calcolatori di cucito gratuiti

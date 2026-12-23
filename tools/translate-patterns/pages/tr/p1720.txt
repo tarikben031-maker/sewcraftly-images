@@ -1,0 +1,29 @@
+1629|¿Compras ropa o patrones de otro país? Este conversor gratis de tallas de ropa pasa las tallas de mujer y hombre entre España y Francia, Estados Unidos, Reino Unido y Australia, UE (Alemania, Países Bajos), Italia y Japón, con tallas en letras y medidas aproximadas del cuerpo. ¦ Compri vestiti o cartamodelli di un altro Paese? Questo convertitore gratuito di taglie passa le taglie donna e uomo tra Italia, Stati Uniti, Regno Unito e Australia, UE (Germania, Paesi Bassi), Francia e Spagna e Giappone, con taglie in lettere e misure indicative del corpo.
+1630|**Sistemas** 7 países ¦ **Sistemi** 7 Paesi
+1631|**Para** mujer y hombre ¦ **Per** donna e uomo
+1632|**Extra** medidas del cuerpo ¦ **In più** misure del corpo
+1633|También sirve para pasar de talla americana a española y te da la equivalencia entre UK y US con un clic. ¦ Funziona anche per passare dalla taglia americana a quella italiana e ti dà l'equivalenza tra UK e US con un clic.
+1634|**En resumen:** la US 8 de mujer = UK 12 = 40 en España y Francia = 38 en Alemania = 44 en Italia. Entre Alemania y España hay 2 números de diferencia, e Italia suma 4 a la talla española. ¦ **In breve:** la US 8 da donna = UK 12 = 44 in Italia = 40 in Francia = 38 in Germania. Tra Germania e Francia ci sono 2 numeri di differenza, e l'Italia ne aggiunge 4 alla taglia francese.
+1635|Cómo usar el conversor de tallas ¦ Come usare il convertitore di taglie
+1636|Elige mujer u hombre. ¦ Scegli donna o uomo.
+1637|**Elige el país** cuya talla conoces. ¦ **Scegli il Paese** di cui conosci la taglia.
+1638|**Elige tu talla**: aparecen todas las equivalencias y tu fila queda marcada en la tabla. ¦ **Scegli la tua taglia**: compaiono tutte le equivalenze e la tua riga è evidenziata nella tabella.
+1639|Tabla de equivalencia de tallas de mujer ¦ Tabella di conversione delle taglie donna
+1640|UK / AU ¦ UK / AU
+1641|DE / NL ¦ DE / NL
+1642|ES / FR ¦ FR / ES
+1643|IT ¦ IT
+1644|Las tallas de ropa cambian de una marca a otra. Si la marca da medidas del cuerpo, fíate de ellas más que de la etiqueta. ¦ Le taglie dell'abbigliamento cambiano da marca a marca. Se la marca indica le misure del corpo, fidati di quelle più che dell'etichetta.
+1645|Tallas de tienda y tallas de patrones de costura ¦ Taglie dei negozi e taglie dei cartamodelli
+1646|Este conversor es para ropa confeccionada. Los patrones de costura usan sus propias tablas, basadas en medidas del cuerpo, y suelen salir más grandes que las tallas de tienda. Para elegir una talla de patrón, mídete y usa nuestra [calculadora de tallas de patrones](1). ¦ Questo convertitore è per l'abbigliamento confezionato. I cartamodelli usano tabelle proprie, basate sulle misure del corpo, e di solito risultano più grandi delle taglie dei negozi. Per scegliere la taglia di un cartamodello, misurati e usa il nostro [calcolatore della taglia](1).
+1647|¿Qué talla española es la US 8? ¦ A quale taglia italiana corrisponde la US 8?
+1648|Una US 8 de mujer equivale más o menos a la 40 en España y Francia, la 38 en Alemania y Países Bajos, la 44 en Italia y la 12 en Reino Unido. ¦ Una US 8 da donna corrisponde circa alla 44 in Italia, alla 40 in Francia e Spagna, alla 38 in Germania e Paesi Bassi e alla 12 nel Regno Unito.
+1649|¿Cómo paso una talla de vestido de UK a US? ¦ Come passo da una taglia UK a una US?
+1650|Resta 4: una UK 12 es una US 8 y una UK 16 es una US 12. ¦ Togli 4: una UK 12 è una US 8, una UK 16 è una US 12.
+1651|¿La 38 es una M? ¦ La 44 italiana è una M?
+1652|Una 38 alemana suele ser una M. Una 38 española o francesa se acerca más a una S. ¦ Di solito sì: la 44 italiana corrisponde alla 38 tedesca e alla 40 francese, quindi a una M.
+1653|¿Las tallas de patrones son iguales que las de la ropa? ¦ Le taglie dei cartamodelli sono uguali a quelle dei vestiti?
+1654|No. Las de los patrones se basan en medidas del cuerpo y suelen ser una o dos tallas mayores que tu talla de tienda. ¦ No. Quelle dei cartamodelli si basano sulle misure del corpo e sono spesso una o due taglie più grandi di quella dei negozi.
+1655|¿Coses tu propia ropa? Encuentra tu talla con la [calculadora de tallas de patrones](1). ¦ Cuci da sola? Trova la tua taglia con il [calcolatore della taglia](1).
+1656|Conversor de tallas de ropa ¦ Convertitore di taglie abbigliamento
+1657|Convierte tallas de ropa de mujer y hombre entre España, Francia, US, UK, UE, Italia, Australia y Japón, con tallas en letras y medidas aproximadas del cuerpo. ¦ Converti le taglie di abbigliamento donna e uomo tra Italia, US, UK, UE, Francia, Australia e Giappone, con taglie in lettere e misure indicative del corpo.

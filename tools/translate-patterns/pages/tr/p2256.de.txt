@@ -1,0 +1,109 @@
+1136|Jeder Webstoff franst aus, und eine offenkantige Naht löst sich in der Wäsche langsam auf. Erst versäuberte Nahtzugaben sorgen dafür, dass ein selbst genähtes Kleidungsstück jahrelang hält und innen genauso schön aussieht wie außen. Diese Anleitung zeigt dir, wie du Nähte mit einer normalen Nähmaschine versäuberst, mit oder ohne Overlock, und welche Methode zu welchem Stoff passt.
+1137|**Zeit** 5 bis 15 Min. pro Naht
+96|**Niveau** Anfänger
+1138|**Für** Alle Webstoffe
+1139|**Werkzeug** Nähmaschine, Zackenschere (optional), Overlock (optional)
+1140|**Kurz gesagt:** die Naht nähen → eine passende Versäuberung für den Stoff wählen → die Kanten versäubern, bevor eine andere Naht darüberläuft → bügeln.
+1141|1. Die richtige Versäuberung wählen
+1142|Methode
+1143|Maschine
+104|Ideal für
+1144|Nicht für
+1145|Zickzack
+1146|Jede Maschine
+1147|Baumwolle, Leinen, Köper, Denim
+1148|Sehr feine, transparente Stoffe
+1149|Zackenschnitt
+1150|Zackenschere
+1151|Feste Baumwolle, Wolle, Filz
+1152|Stark ausfransende Stoffe
+1153|Umgebügelt und abgesteppt
+1154|Leichte bis mittlere Baumwolle, Hemdenstoff
+1155|Dicke Stoffe (trägt zu stark auf)
+1156|Französische Naht
+1157|Transparente Stoffe, Voile, Batist, Seide, Kinderkleidung
+1158|Rundungen, dicke Stoffe
+1159|Kappnaht
+1160|Hemden, Jeans, Arbeitskleidung, Wendeteile
+1161|Rundungen, feine Stoffe
+1162|Eingefasst (Hongkong-Naht)
+1163|Jede Maschine + Schrägstreifen
+1164|Ungefütterte Jacken und Mäntel, Wolle
+1165|Leichte Kleidungsstücke
+1166|Overlock-Naht
+1167|Overlock
+1168|Fast jeden Stoff, auch Jersey
+1169|Transparente Stoffe, bei denen man die Fäden sieht
+1170|Nicht sicher? Zickzack passt zu den meisten Anfängerstoffen, und die französische Naht ist die beste Wahl, wenn man die Innenseite sehen kann. Siehe auch [den richtigen Stoff wählen](1).
+1171|2. Versäubern mit Zickzack (ohne Overlock)
+1172|Versäubern mit Zickzack: Der Zickzackstich läuft an der Schnittkante entlang, rechts sticht die Nadel knapp neben dem Stoff ein
+1173|Breite 3 bis 5 mm
+1174|Länge 1,5 bis 2,5 mm
+1175|Rechts neben der Kante
+1176|umschließt die Fäden, franst nicht
+1177|Ein Zickzackstich an der Kante ist auf jeder Nähmaschine die schnellste Versäuberung.
+1178|**Näh die Naht** und bügle sie so, wie sie genäht ist, damit sich die Stiche setzen.
+1179|**Stell einen Zickzackstich ein**, etwa 3 bis 5 mm breit und 1,5 bis 2,5 mm lang. Teste ihn zuerst auf einem Stoffrest.
+1180|**Näh an jeder Schnittkante entlang**, sodass die Nadel rechts knapp neben dem Stoff einsticht. Wenn sich dein Stoff einrollt, näh den Zickzack 5 mm neben der Kante und schneide knapp neben den Stichen ab.
+1181|**Bügle die Naht auseinander** (jede Zugabe einzeln versäubern) oder zu einer Seite (beide zusammen versäubern).
+1182|**Tipp:** Viele Maschinen haben einen Overlockstich und einen Overlockfuß. Das Ergebnis kommt einer echten Overlock sehr nahe.
+1183|3. Versäubern mit der Zackenschere
+1184|Schneide die Nahtzugaben mit der Zackenschere etwa 3 mm neben der Kante zurück. Der Zackenschnitt bremst das Ausfransen, ohne aufzutragen. Er reicht für feste Stoffe und für die Innenseite gefütterter Teile, ist aber für lockere Gewebe und oft gewaschene Kleidung nicht stabil genug. Für mehr Halt nähst du vorher einen Geradstich 6 mm neben der Kante.
+1185|4. Umgebügelte und abgesteppte Kanten
+1110|Bügle die Naht auseinander.
+1186|**Klapp jede Schnittkante** 3 bis 6 mm um und bügle sie.
+1187|**Steppe knapp neben der Falte**, nur durch die Nahtzugabe, nicht durch das Kleidungsstück.
+1188|So wird die Innenseite bei Hemdenstoff und leichter Baumwolle sehr sauber. Nimm diese Methode für gerade Nähte mit mindestens 1,5 cm Nahtzugabe.
+1189|5. Französische Naht
+1190|Französische Naht in zwei Schritten: zuerst links auf links genäht und zurückgeschnitten, dann rechts auf rechts gefaltet und noch einmal genäht, sodass die Schnittkanten eingeschlossen sind
+13|Schritt 1
+1191|Links auf links, 6 mm nähen,
+1192|auf 3 mm zurückschneiden
+18|Schritt 2
+1193|Rechts auf rechts falten, bügeln,
+1194|1 cm nähen: Kanten eingeschlossen
+1195|Nahtzugabe insgesamt: 1,5 cm
+1196|Bei 1 cm Zugabe: erst 4 mm, dann 6 mm nähen.
+1197|Eine französische Naht wird zweimal genäht und versteckt die Schnittkanten in einem kleinen Tunnel.
+1198|**Steck die Teile links auf links zusammen** (umgekehrt wie bei einer normalen Naht).
+1199|**Näh 6 mm neben der Kante** und schneide die Zugabe dann auf 3 mm zurück.
+1200|**Bügle die Naht auseinander und falte** die Teile an der Naht rechts auf rechts, dann flach bügeln.
+1201|**Näh noch einmal 1 cm neben der Falte.** Jetzt sind die Schnittkanten eingeschlossen.
+1202|**Bügle die Naht zu einer Seite** und prüf von rechts, ob keine Fäden herausschauen.
+1203|Hat dein Schnittmuster 1 cm statt 1,5 cm Nahtzugabe, näh die erste Naht mit 4 mm und die zweite mit 6 mm.
+1204|6. Kappnaht
+1205|**Näh die Naht** links auf links mit der vollen Nahtzugabe.
+1206|**Schneide eine Zugabe** auf etwa 3 mm zurück.
+1207|**Leg die breitere Zugabe über die schmale**, schlag ihre Schnittkante ein und bügle sie flach auf das Kleidungsstück.
+1208|**Steppe knapp neben der Falte** durch alle Lagen. Auf der rechten Seite siehst du jetzt zwei parallele Stichreihen.
+1209|Das ist die stabile Naht, die du von Jeans und klassischen Hemden kennst. Ein Kappnahtfuß macht es schneller, aber mit normalem Fuß und gutem Bügeln klappt es genauso.
+1210|7. Eingefasste Naht (Hongkong-Naht)
+1211|Schneide etwa 3 cm breite Schrägstreifen aus leichtem Futterstoff oder Baumwolle. Näh an jede Nahtzugabe einen Streifen, rechts auf rechts, 6 mm neben der Kante. Leg den Streifen um die Schnittkante nach hinten und steppe von vorn genau im Nahtschatten. Das ist die schönste Versäuberung für ungefütterte Jacken und Mäntel und bringt innen einen Farbtupfer.
+1212|8. Versäubern mit der Overlock
+1213|Eine Overlock schneidet, näht und umschließt die Kante in einem Durchgang. Sie ist deshalb die schnellste Methode und eignet sich für fast jeden Stoff, auch für Jersey. Versäubere jede Zugabe einzeln, wenn du die Naht auseinanderbügelst, oder beide zusammen, wenn sie zu einer Seite liegt. Das Messer soll die Kante nur streifen, damit du nicht in die Nahtzugabe schneidest.
+196|Probleme lösen
+197|Problem
+198|Lösung
+1214|Der Zickzack bildet einen Tunnel (Stoff zieht sich zusammen)
+1215|Stell den Stich schmaler, näh den Zickzack etwas weiter innen und schneide danach zurück.
+1216|Fäden schauen aus der französischen Naht
+1217|Schneide die erste Naht vor dem Falten knapper zurück (3 mm oder weniger) und bügle gut.
+1218|Die Naht zeichnet sich außen dick ab
+1219|Nimm bei dicken Stoffen eine flachere Methode (Zickzack, Zackenschere oder Overlock) und bügle mit einem Bügeltuch.
+1220|Die Kanten fransen nach dem Waschen weiter aus
+1221|Die Zackenschere allein reicht nicht: Näh eine Stichreihe dazu oder nimm Zickzack.
+1222|Das Schrägband verdreht sich
+1223|Schneide die Streifen genau im 45°-Winkel zum Fadenlauf und bügle sie vor dem Nähen.
+859|So übst du
+1224|Näh drei Probenähte auf Resten deines Stoffes, eine mit Zickzack, eine französische Naht und eine Kappnaht, und wasch sie einmal, um zu sehen, wie sie halten. Danach geht es an ein ganzes Projekt: Stöbere in unseren kostenlosen [Oberteil-Schnittmustern](1), [Kleider-Schnittmustern](2) und [Hosen-Schnittmustern](3).
+78|Häufige Fragen
+1225|Brauche ich eine Overlock, um Nähte zu versäubern?
+1226|Nein. Zickzackstich, französische Naht oder umgebügelte Kanten mit einer normalen Nähmaschine ergeben ein sauberes, haltbares Ergebnis. Eine Overlock ist schneller, aber nicht nötig.
+1227|Wann versäubere ich die Nahtkanten?
+1228|Meist direkt nach jeder Naht, bevor eine andere Naht darüberläuft. Bei stark ausfransenden Stoffen kannst du die Kanten auch gleich nach dem Zuschneiden versäubern.
+1229|Welche Versäuberung passt zu transparenten oder zarten Stoffen?
+1230|Die französische Naht. Sie schließt die Schnittkanten komplett ein, sodass bei Chiffon, Voile oder Batist nichts durchscheint.
+1231|Muss man Jersey versäubern?
+1232|Die meisten Strickstoffe fransen nicht aus, die Kanten können also offen bleiben. Für eine schönere Innenseite nimm einen schmalen Zickzack oder die Overlock, beide halten die Naht dehnbar.
+1233|Nähte versäubert? [Entdecke weitere Nähanleitungen](1).
+1883|Das sind echte Kleidungsstücke, genäht nach unseren Schnittmuster-Designs. Die Fotos und Bewertungen haben Kundinnen unseres Schnittmuster-Shops geteilt. Hast du etwas mit einem unserer kostenlosen Schnittmuster genäht? Schick uns unten ein Foto: Wir prüfen jedes Projekt und nehmen es auf dieser Seite auf.

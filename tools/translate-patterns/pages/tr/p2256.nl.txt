@@ -1,0 +1,109 @@
+1136|Elke geweven stof rafelt, en een naad die je onafgewerkt laat, valt in de was langzaam uit elkaar. Door de naadtoeslagen af te werken gaat een zelfgemaakt kledingstuk jaren mee en ziet het er vanbinnen net zo mooi uit als vanbuiten. In deze handleiding lees je hoe je naden afwerkt met een gewone naaimachine, met of zonder lockmachine, en welke afwerking bij welke stof past.
+1137|**Tijd** 5 tot 15 min per naad
+96|**Niveau** Beginner
+1138|**Voor** Alle geweven stoffen
+1139|**Gereedschap** Naaimachine, kartelschaar (optioneel), lockmachine (optioneel)
+1140|**In het kort:** naai de naad → kies een afwerking voor je stof → werk de randen af voordat er een andere naad overheen gaat → pers.
+1141|1. Kies de juiste naadafwerking
+1142|Afwerking
+1143|Machine
+104|Het best voor
+1144|Niet voor
+1145|Zigzag
+1146|Elke machine
+1147|Katoen, linnen, keper, denim
+1148|Heel dunne, doorschijnende stoffen
+1149|Gekarteld
+1150|Kartelschaar
+1151|Stevig katoen, wol, vilt
+1152|Stoffen die sterk rafelen
+1153|Omgevouwen en gestikt
+1154|Licht tot middelzwaar katoen, overhemdstof
+1155|Dikke stoffen (te bobbelig)
+1156|Franse naad
+1157|Doorschijnende stoffen, voile, batist, zijde, kinderkleding
+1158|Ronde naden, dikke stoffen
+1159|Platte naad
+1160|Overhemden, jeans, werkkleding, omkeerbare kleding
+1161|Rondingen, fijne stoffen
+1162|Afgebiesd met biais (Hongkong)
+1163|Elke machine + biaisstrook
+1164|Ongevoerde jassen en mantels, wol
+1165|Lichte kledingstukken
+1166|Gelockt
+1167|Lockmachine
+1168|Bijna elke stof, ook tricot
+1169|Doorschijnende stoffen waar je de draden ziet
+1170|Twijfel je? Een zigzag past bij de meeste stoffen voor beginners, en een Franse naad is de beste keuze als je de binnenkant van het kledingstuk kunt zien. Zie ook [stof kiezen voor naaipatronen](1).
+1171|2. Afwerken met zigzag (zonder lockmachine)
+1172|Afwerken met zigzag: de zigzagsteek loopt langs de rauwe rand en de naald komt rechts net naast de stof
+1173|Breedte 3 tot 5 mm
+1174|lengte 1,5 tot 2,5 mm
+1175|Naald net naast de rand
+1176|omsluit de draden, rafelt niet
+1177|Een zigzag op de rand is op elke naaimachine de snelste afwerking.
+1178|**Naai de naad** en strijk hem plat zoals hij genaaid is, zodat de steken zich zetten.
+1179|**Stel een zigzag in** van ongeveer 3 tot 5 mm breed en 1,5 tot 2,5 mm lang. Test eerst op een restje.
+1180|**Naai langs elke rauwe rand**, zodat de naald rechts net naast de stof komt. Krult je stof om, naai de zigzag dan 5 mm vanaf de rand en knip dicht langs de steken af.
+1181|**Strijk de naad open** (werk elke naadtoeslag apart af) of naar één kant (werk ze samen af).
+1182|**Tip:** veel machines hebben een overlocksteek en een overlockvoet. Het resultaat lijkt sterk op dat van een lockmachine.
+1183|3. Afwerken met de kartelschaar
+1184|Knip de naadtoeslagen met een kartelschaar ongeveer 3 mm vanaf de rand bij. De gekartelde rand remt het rafelen zonder extra dikte. Prima voor stevige stoffen en voor de binnenkant van gevoerde kleding, maar niet sterk genoeg voor een los weefsel of kleding die je vaak wast. Naai voor meer stevigheid eerst een rechte steek op 6 mm van de rand.
+1185|4. Omgevouwen en gestikte rand
+1110|Strijk de naad open.
+1186|**Vouw elke rauwe rand** 3 tot 6 mm om en strijk hem.
+1187|**Stik vlak langs de vouw**, alleen door de naadtoeslag en niet door het kledingstuk.
+1188|Dit geeft een heel nette binnenkant bij overhemdstof en licht katoen. Gebruik het op rechte naden met een naadtoeslag van minstens 1,5 cm.
+1189|5. Franse naad
+1190|Franse naad in twee stappen: eerst met de verkeerde kanten op elkaar genaaid en bijgeknipt, daarna met de goede kanten op elkaar gevouwen en nog een keer genaaid, zodat de rauwe randen ingesloten zijn
+13|Stap 1
+1191|Verkeerde kanten op elkaar, naai 6 mm,
+1192|knip bij tot 3 mm
+18|Stap 2
+1193|Goede kanten op elkaar, persen,
+1194|naai 1 cm: rauwe randen ingesloten
+1195|Totale naadtoeslag: 1,5 cm
+1196|Bij een patroon met 1 cm: naai 4 mm en dan 6 mm.
+1197|Een Franse naad naai je twee keer, en de rauwe randen zitten verstopt in een klein tunneltje.
+1198|**Speld de delen met de verkeerde kanten op elkaar** (andersom dan bij een gewone naad).
+1199|**Naai op 6 mm van de rand** en knip de naadtoeslag bij tot 3 mm.
+1200|**Strijk de naad open en vouw** de delen langs de naad met de goede kanten op elkaar, en strijk plat.
+1201|**Naai nog een keer op 1 cm van de vouw.** De rauwe randen zijn nu ingesloten.
+1202|**Strijk de naad naar één kant** en controleer aan de goede kant of er geen draadjes uitsteken.
+1203|Heeft je patroon een naadtoeslag van 1 cm in plaats van 1,5 cm, naai de eerste naad dan op 4 mm en de tweede op 6 mm.
+1204|6. Platte naad
+1205|**Naai de naad** met de verkeerde kanten op elkaar en de volle naadtoeslag.
+1206|**Knip één naadtoeslag bij** tot ongeveer 3 mm.
+1207|**Vouw de brede naadtoeslag over de smalle**, vouw de rauwe rand naar binnen en strijk hem plat op het kledingstuk.
+1208|**Stik vlak langs de vouw** door alle lagen. Aan de goede kant zie je nu twee evenwijdige stiksels.
+1209|Dit is de sterke naad van jeans en klassieke overhemden. Met een plattenaadvoet gaat het sneller, maar met een gewone voet en goed persen lukt het ook prima.
+1210|7. Afwerken met biais (Hongkong-naad)
+1211|Knip biaisstroken van ongeveer 3 cm breed uit lichte voering of katoen. Naai op elke naadtoeslag een strook, goede kanten op elkaar, op 6 mm van de rand. Vouw de strook om de rauwe rand naar achteren en stik vanaf de voorkant precies in de naad. Het is de mooiste afwerking voor ongevoerde jassen en mantels, met een leuk kleuraccent aan de binnenkant.
+1212|8. Afwerken met de lockmachine
+1213|Een lockmachine snijdt, naait en omsluit de rand in één keer. Het is dus de snelste afwerking en geschikt voor bijna elke stof, ook tricot. Werk elke naadtoeslag apart af als je de naad openstrijkt, of samen als de naad naar één kant ligt. Laat het mes de rand maar net raken, zodat je niet in de naadtoeslag snijdt.
+196|Problemen oplossen
+197|Probleem
+198|Oplossing
+1214|De zigzag vormt een tunneltje (de stof trekt samen)
+1215|Maak de steek smaller, naai de zigzag iets verder naar binnen en knip daarna bij.
+1216|Er steken draadjes uit een Franse naad
+1217|Knip de eerste naad korter bij (3 mm of minder) voordat je vouwt, en pers goed.
+1218|De naad ziet er aan de buitenkant dik uit
+1219|Gebruik bij dikke stoffen een plattere afwerking (zigzag, kartelschaar of lockmachine) en pers met een persdoek.
+1220|De randen rafelen nog na het wassen
+1221|Alleen kartelen is niet genoeg: voeg een stiksel toe of gebruik een zigzag.
+1222|Het biaisband draait
+1223|Knip de stroken precies schuin op de draad (45°) en strijk ze voordat je naait.
+859|Zo oefen je
+1224|Naai drie proefnaden op restjes van je stof, één zigzag, één Franse naad en één platte naad, en was ze een keer om te zien hoe ze zich houden. Daarna is het tijd voor een echt project: bekijk onze gratis [toppatronen](1), [jurkpatronen](2) en [broekpatronen](3).
+78|Veelgestelde vragen
+1225|Heb ik een lockmachine nodig om naden af te werken?
+1226|Nee. Een zigzagsteek, een Franse naad of een omgevouwen en gestikte rand met een gewone naaimachine geeft een nette, stevige afwerking. Een lockmachine is sneller, maar niet nodig.
+1227|Wanneer werk ik de naadranden af?
+1228|Meestal meteen na elke naad, voordat er een andere naad overheen gaat. Bij stoffen die sterk rafelen kun je de randen van elk deel ook meteen na het knippen afwerken.
+1229|Welke naadafwerking past bij doorschijnende of tere stof?
+1230|Een Franse naad. Die sluit de rauwe randen helemaal in, zodat je niets ziet door chiffon, voile of batist.
+1231|Moet je naden in tricot afwerken?
+1232|De meeste tricots rafelen niet, dus je kunt de randen onafgewerkt laten. Wil je een nettere binnenkant, gebruik dan een smalle zigzag of een lockmachine: zo blijft de naad ook rekbaar.
+1233|Naden afgewerkt? [Bekijk meer naaihandleidingen](1).
+1883|Dit zijn echte kledingstukken, genaaid met onze patroonontwerpen. De foto’s en reviews zijn gedeeld door klanten van onze patronenwinkel. Heb je iets genaaid met een van onze gratis patronen? Stuur ons hieronder een foto: we bekijken elke creatie en zetten die op deze pagina.

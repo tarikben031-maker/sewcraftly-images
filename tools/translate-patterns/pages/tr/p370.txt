@@ -1,0 +1,169 @@
+451|La tela que eliges lo cambia todo: cómo cae la prenda, cómo se siente y lo fácil que es de coser. El mismo patrón puede quedar con cuerpo en sarga de algodón y fluido en viscosa. En esta guía verás cómo distinguir las telas, cómo elegir la adecuada para cada patrón y cómo prepararla antes de cortar. ¦ La stoffa che scegli cambia tutto: come cade il capo, che sensazione dà e quanto è facile da cucire. Lo stesso cartamodello può risultare sostenuto in saia di cotone e fluido in viscosa. Questa guida ti mostra come distinguere le stoffe, come abbinarle a un cartamodello e come prepararle prima di tagliare.
+452|**Tiempo** 10 min de lectura ¦ **Tempo** 10 min di lettura
+453|**Para** vestidos, pantalones, chaquetas, faldas y tops ¦ **Per** abiti, pantaloni, giacche, gonne e top
+454|**Necesitas** la lista de telas de tu patrón ¦ **Ti serve** l'elenco delle stoffe del cartamodello
+455|**En resumen:** mira si el patrón pide tejido plano o punto → acierta con el peso → comprueba la caída → compra un poco de más → lava la tela antes de cortar. ¦ **In breve:** guarda se il cartamodello vuole un tessuto non elastico o una maglina → scegli il peso giusto → controlla come cade → compra un po' di più → lava la stoffa prima di tagliare.
+456|1. ¿Tejido plano o punto? ¦ 1. Tessuto non elastico o maglina?
+457|Es lo primero que hay que mirar, porque se comportan de forma muy distinta. El **tejido plano** está hecho de hilos que se cruzan en ángulo recto: apenas cede y se deshilacha en el corte. El **punto** está hecho de mallas entrelazadas: se estira y no se deshilacha. Un patrón trazado para uno no funciona con el otro. ¦ È la prima cosa da guardare, perché si comportano in modo molto diverso. Il **tessuto non elastico** è fatto di fili che si incrociano ad angolo retto: quasi non cede e si sfilaccia al taglio. La **maglina** è fatta di maglie intrecciate: si tende e non si sfilaccia. Un cartamodello costruito per l'uno non funziona con l'altra.
+458|Tejido plano con hilos cruzados comparado con tejido de punto hecho de mallas ¦ Tessuto a fili incrociati a confronto con una maglina fatta di maglie
+459|Tejido plano ¦ Tessuto
+460|hilos cruzados en ángulo recto ¦ fili incrociati ad angolo retto
+461|cede poco · se deshilacha ¦ cede poco · si sfilaccia
+462|Punto ¦ Maglina
+463|mallas entrelazadas ¦ maglie intrecciate
+464|se estira · no se deshilacha ¦ si tende · non si sfilaccia
+465|Tejido plano (izquierda) y punto (derecha), de cerca. ¦ Tessuto (a sinistra) e maglina (a destra) da vicino.
+466|**Prueba rápida:** tira suavemente de la tela en los dos sentidos. Si casi no cede, es tejido plano. Si se estira y vuelve a su sitio, es punto. Nuestros patrones gratis indican para cuál están hechos en el apartado _Materiales_: léelo siempre antes de comprar. ¦ **Prova veloce:** tira delicatamente la stoffa nei due sensi. Se quasi non cede, è un tessuto non elastico. Se si tende e torna indietro, è una maglina. I nostri cartamodelli gratuiti dicono per quale sono fatti nella sezione _Occorrente_: leggila sempre prima di comprare.
+467|2. El peso de la tela: ligera, media o gruesa ¦ 2. Il peso della stoffa: leggera, media o pesante
+468|El peso dice cuánto pesa la tela para su superficie y suele indicarse en g/m² (gramos por metro cuadrado). Te dice cómo caerá la prenda y para qué sirve la tela. ¦ Il peso dice quanto pesa la stoffa rispetto alla superficie e di solito è indicato in g/m² (grammi al metro quadrato). Ti dice come cadrà il capo e a cosa è adatta la stoffa.
+469|Escala de peso de las telas, de ligera a gruesa, con ejemplos ¦ Scala del peso delle stoffe, da leggera a pesante, con esempi
+470|más ligera ¦ più leggera
+471|más gruesa ¦ più pesante
+472|Ligera ¦ Leggera
+473|menos de ~120 g/m² ¦ sotto ~120 g/m²
+474|Media ¦ Media
+475|~120 a 250 g/m² ¦ ~120–250 g/m²
+476|Gruesa ¦ Pesante
+477|más de ~250 g/m² ¦ oltre ~250 g/m²
+478|voile · batista ¦ voile · batista
+479|gasa · georgette ¦ chiffon · georgette
+480|popelina · lino · crepé ¦ popeline · lino · crêpe
+481|sarga · vaquero fino ¦ saia · denim leggero
+482|vaquero · pana ¦ denim · velluto a coste
+483|loneta · paño de lana ¦ canvas · panno di lana
+484|Valores aproximados: se solapan y cambian según la fibra y el tejido. ¦ Valori indicativi: si sovrappongono e cambiano con la fibra e la trama.
+485|Una escala de peso sencilla con telas típicas. ¦ Una semplice scala del peso con stoffe tipiche.
+486|**Ligera:** suave, vaporosa y algo transparente. Buena para blusas, vestidos de verano y forros. Puede resbalar al cortar y coser. ¦ **Leggera:** morbida, svolazzante e un po' trasparente. Ottima per bluse, abiti estivi e fodere. Può scivolare al taglio e alla cucitura.
+487|**Media:** la más fácil de coser. Buena para la mayoría de vestidos, faldas, camisas, pantalones y chaquetas sin forro. ¦ **Media:** la più facile da cucire. Ottima per la maggior parte di abiti, gonne, camicie, pantaloni e giacche sfoderate.
+488|**Gruesa:** con cuerpo y abrigada. Buena para chaquetas, abrigos, vaqueros y pichis. Las costuras gruesas piden una aguja más fuerte y coser despacio. ¦ **Pesante:** sostenuta e calda. Ottima per giacche, cappotti, jeans e scamiciati. Le cuciture spesse vogliono un ago più robusto e una velocità più lenta.
+489|3. Las telas más comunes de un vistazo ¦ 3. Le stoffe più comuni in sintesi
+490|Tipo ¦ Tipo
+491|Tacto ¦ Mano
+492|Ideal para ¦ Ideale per
+493|Ten cuidado con ¦ Attenzione a
+494|Popelina de algodón ¦ Popeline di cotone
+495|Tejido plano, ligero a medio ¦ Tessuto, da leggero a medio
+496|Firme, liso ¦ Fresca, liscia
+497|Camisas, vestidos, faldas ¦ Camicie, abiti, gonne
+498|Se arruga con facilidad ¦ Si stropiccia facilmente
+499|Lino / mezcla de lino ¦ Lino / misto lino
+500|Tejido plano, medio ¦ Tessuto, medio
+501|Seco, fresco, con textura ¦ Asciutto, arioso, materico
+502|Vestidos de verano, pantalones, chaquetas ¦ Abiti estivi, pantaloni, giacche
+503|Se arruga y se deshilacha mucho ¦ Si stropiccia e si sfilaccia molto
+504|Viscosa / rayón ¦ Viscosa / rayon
+505|Suave, con caída fluida ¦ Morbida, caduta fluida
+506|Vestidos maxi, pantalones anchos, blusas ¦ Abiti maxi, pantaloni a gamba larga, bluse
+507|Resbala; encoge al lavar ¦ Scivola; si restringe al lavaggio
+508|Crepé ¦ Crêpe
+509|Mate, con movimiento ¦ Opaco, scorrevole
+510|Vestidos, pantalones, tops ¦ Abiti, pantaloni, top
+511|Puede resbalar al cortar ¦ Può scivolare al taglio
+512|Sarga de algodón ¦ Saia di cotone
+513|Tejido plano, medio a grueso ¦ Tessuto, da medio a pesante
+514|Resistente, con algo de cuerpo ¦ Robusta, leggermente sostenuta
+515|Pantalones, chaquetas, pichis ¦ Pantaloni, giacche, scamiciati
+516|Costuras más gruesas ¦ Cuciture più spesse
+517|Vaquero ¦ Denim
+518|Firme, muy resistente ¦ Compatto, resistente
+519|Vaqueros, chaquetas, faldas ¦ Jeans, giacche, gonne
+520|Necesita aguja para vaquero ¦ Vuole un ago da jeans
+521|Pana ¦ Velluto a coste
+522|Abrigada, con canales ¦ Caldo, a coste
+523|Pichis, chaquetas, pantalones ¦ Scamiciati, giacche, pantaloni
+524|Tiene pelo: corta todas las piezas en el mismo sentido ¦ Ha il pelo: taglia tutti i pezzi nello stesso verso
+525|Franela de lana / paño de traje ¦ Flanella di lana / tessuto da completo
+526|Abrigada, mantiene la forma ¦ Calda, tiene la forma
+527|Chaquetas, chalecos, faldas ¦ Giacche, gilet, gonne
+528|Hay que plancharla con vapor ¦ Va stirata a vapore
+529|Punto jersey ¦ Jersey
+530|Punto, ligero a medio ¦ Maglina, da leggera a media
+531|Suave, elástico ¦ Morbido, elastico
+532|Camisetas, vestidos ajustados ¦ T-shirt, abiti aderenti
+533|Necesita aguja stretch; los bordes se enrollan ¦ Vuole un ago stretch; i bordi si arrotolano
+534|Punto de algodón con elastano ¦ Maglina di cotone ed elastan
+535|Punto, medio, elástico en 4 direcciones ¦ Maglina, media, elastica in 4 direzioni
+536|Elástico, mantiene la forma ¦ Elastica, tiene la forma
+537|Mallas cortas, leggings ¦ Ciclisti, leggings
+538|Mira el porcentaje de elasticidad ¦ Controlla la percentuale di elasticità
+539|4. Elige la tela según la prenda ¦ 4. Abbina la stoffa al capo
+540|Cada patrón se traza pensando en una tela concreta. Sigue su lista de telas y usa la tabla de abajo como punto de partida. ¦ Ogni cartamodello è pensato per una certa stoffa. Segui il suo elenco e usa la tabella qui sotto come punto di partenza.
+541|Mejores telas ¦ Stoffe migliori
+542|Evita ¦ Da evitare
+543|Vestidos ¦ Abiti
+544|Viscosa, crepé, popelina, mezcla de lino, sarga ligera ¦ Viscosa, crêpe, popeline, misto lino, saia leggera
+545|Telas muy rígidas o muy gruesas ¦ Stoffe molto rigide o molto spesse
+546|Pantalones ¦ Pantaloni
+547|Sarga, mezcla de lino, crepé, sarga de viscosa, vaquero fino ¦ Saia, misto lino, crêpe, saia di viscosa, denim leggero
+548|Telas transparentes o muy finas (se ve todo) ¦ Stoffe trasparenti o molto leggere (si vede tutto)
+549|Shorts ¦ Shorts
+550|Punto de algodón con elastano en modelos ajustados; sarga o lino en modelos de tejido plano ¦ Maglina di cotone ed elastan per i modelli aderenti; saia o lino per i modelli non elastici
+551|Punto en un patrón trazado para tejido plano ¦ Maglina con un cartamodello pensato per tessuto non elastico
+552|Chaquetas ¦ Giacche
+553|Sarga, vaquero, franela de lana, paño de traje, lino grueso ¦ Saia, denim, flanella di lana, tessuto da completo, lino pesante
+554|Telas blandas sin cuerpo ¦ Stoffe molli senza sostegno
+555|Faldas ¦ Gonne
+556|Popelina, sarga, crepé, lino, pana ¦ Popeline, saia, crêpe, lino, velluto a coste
+557|Telas que se pegan o pierden la forma ¦ Stoffe che si appiccicano o perdono la forma
+558|Tops ¦ Top
+559|Popelina, viscosa, crepé, batista, lino fino ¦ Popeline, viscosa, crêpe, batista, lino leggero
+560|Telas gruesas que dejan costuras abultadas ¦ Stoffe pesanti che creano cuciture spesse
+561|**Míralo en la práctica:** nuestro [pichi abotonado](1) queda bien en pana fina o sarga, nuestro [pantalón de pierna ancha](2) luce más en una tela con caída y nuestras [mallas cortas de tiro alto](3) necesitan un punto elástico. ¦ **Guardalo in pratica:** il nostro [scamiciato con bottoni](1) rende bene in velluto a coste sottile o saia, i nostri [pantaloni a gamba larga](2) danno il meglio in una stoffa con caduta e i nostri [ciclisti a vita alta](3) richiedono una maglina elastica.
+562|5. Entiende el hilo de la tela ¦ 5. Capire il drittofilo
+563|El **orillo** es el borde firme a cada lado de un tejido plano. Los hilos paralelos a él forman el **hilo de la tela** (urdimbre): la dirección más fuerte y la que menos cede. Los hilos que lo cruzan son el **contrahílo** (trama), que cede un poco más. La diagonal a 45° es el **bies**, la dirección que más se estira. ¦ La **cimosa** è il bordo compatto su ogni lato di un tessuto. I fili paralleli alla cimosa sono il **drittofilo** (ordito): la direzione più forte e meno elastica. I fili che lo attraversano sono la **trama**, che cede un po' di più. La diagonale a 45° è lo **sbieco**, la direzione più elastica.
+564|El hilo de la tela: orillo, hilo, contrahílo y bies ¦ Le direzioni della stoffa: cimosa, drittofilo, trama e sbieco
+565|orillo ¦ cimosa
+566|Hilo de la tela ¦ Drittofilo
+567|paralelo al orillo ¦ parallelo alla cimosa
+568|más fuerte, cede poco ¦ più forte, cede meno
+569|Contrahílo ¦ Trama
+570|a lo ancho de la tela ¦ attraverso la stoffa
+571|cede un poco más ¦ cede un po' di più
+572|Bies (45°) ¦ Sbieco (45°)
+573|lo que más se estira ¦ cede più di tutti
+574|La flecha del hilo de cada pieza debe ir paralela al orillo. ¦ La freccia del drittofilo di ogni pezzo deve essere parallela alla cimosa.
+575|En cada pieza del patrón verás una flecha larga: el **hilo de la tela**. Coloca la pieza con la flecha paralela al orillo (mide de la flecha al orillo en los dos extremos: la distancia debe ser la misma). Una pieza cortada fuera del hilo se tuerce y cae mal después de lavarla. ¦ Su ogni pezzo del cartamodello vedi una freccia lunga: il **drittofilo**. Metti il pezzo con la freccia parallela alla cimosa (misura dalla freccia alla cimosa alle due estremità: la distanza deve essere uguale). Un pezzo tagliato fuori drittofilo si torce e cade male dopo il lavaggio.
+576|6. Cuánta tela comprar ¦ 6. Quanta stoffa comprare
+577|**Mira el ancho.** La tela suele medir 115 cm o 150 cm de ancho. Nuestros patrones indican la cantidad para los dos: elige la que corresponda a tu tela. ¦ **Controlla l'altezza.** La stoffa è di solito alta 115 cm o 150 cm. I nostri cartamodelli indicano la quantità per entrambe: scegli quella della tua stoffa.
+578|**Suma un 8 % por el encogimiento y para enderezar la tela**, si la cantidad no lo incluye ya. ¦ **Aggiungi circa l'8% per il restringimento e per pareggiare la stoffa**, se la quantità non lo comprende già.
+579|**Calcula más si hay pelo o estampado.** La pana, el terciopelo y los estampados de una sola dirección obligan a colocar todas las piezas en el mismo sentido. Las rayas y los estampados grandes necesitan tela extra para casar el dibujo. ¦ **Calcola di più con pelo o fantasia.** Velluto a coste, velluto e fantasie a verso unico richiedono tutti i pezzi nella stessa direzione. Righe e stampe grandi vogliono stoffa in più per far combaciare il disegno.
+580|**No olvides lo demás:** forro, entretela, cremallera, botones e hilo. ¦ **Non dimenticare il resto:** fodera, fliselina, cerniera, bottoni e filo.
+581|7. Prepara la tela antes de cortar ¦ 7. Prepara la stoffa prima di tagliare
+582|Cuatro pasos ¦ Quattro passaggi
+583|**Lava** la tela igual que lavarás la prenda terminada. La mayoría encoge en el primer lavado. ¦ **Lava** la stoffa come laverai il capo finito. Quasi tutte si restringono al primo lavaggio.
+584|**Sécala** como secarás la prenda y sacúdela. ¦ **Asciugala** come asciugherai il capo, poi scuotila.
+585|**Plánchala** bien con la temperatura adecuada para la fibra, así no habrá arrugas al cortar. ¦ **Stirala** bene con la temperatura giusta per la fibra, così non ci sono pieghe quando tagli.
+586|**Endereza el hilo:** dóblala a lo largo con los orillos juntos y comprueba que los extremos cortados coinciden. Si no, tira suavemente en diagonal hasta que coincidan. ¦ **Raddrizza il filo:** piegala nel senso della lunghezza con le cimose unite e controlla che le estremità tagliate combacino. Se non combaciano, tira delicatamente in diagonale finché non si allineano.
+587|8. Aguja e hilo para tu tela ¦ 8. Ago e filo per la tua stoffa
+588|Aguja ¦ Ago
+589|Largo de puntada ¦ Lunghezza del punto
+590|Tejidos ligeros (voile, gasa) ¦ Tessuti leggeri (voile, chiffon)
+591|Universal 60/8 a 70/10 ¦ Universale 60/8–70/10
+592|2 a 2,5 mm ¦ 2–2,5 mm
+593|Tejidos medios (popelina, lino, crepé) ¦ Tessuti medi (popeline, lino, crêpe)
+594|Universal 80/12 ¦ Universale 80/12
+595|Tejidos gruesos (sarga, pana) ¦ Tessuti pesanti (saia, velluto a coste)
+596|Universal 90/14 ¦ Universale 90/14
+597|2,5 a 3 mm ¦ 2,5–3 mm
+598|Vaquero y loneta ¦ Denim e canvas
+599|Aguja para vaquero 90/14 a 100/16 ¦ Ago da jeans 90/14–100/16
+600|Punto elástico ¦ Maglina elastica
+601|Stretch o punta redonda 75/11 a 90/14 ¦ Stretch o punta tonda 75/11–90/14
+602|Zigzag pequeño o puntada elástica ¦ Zigzag piccolo o punto elastico
+603|**Truco:** cose siempre una costura de prueba en un retal de tu tela. Cambia la aguja cada 8 horas de costura más o menos, o cuando empiece a saltarse puntadas. ¦ **Trucco:** cuci sempre una cucitura di prova su un ritaglio della tua stoffa. Cambia l'ago dopo circa 8 ore di cucito o quando inizia a saltare i punti.
+604|**Usar punto en un patrón para tejido plano, o al revés.** El ajuste será completamente distinto. ¦ **Usare una maglina per un cartamodello da tessuto, o il contrario.** La vestibilità sarà del tutto diversa.
+605|**Saltarse el lavado previo.** Un vestido que queda perfecto puede encoger una talla en el primer lavado. ¦ **Saltare il prelavaggio.** Un abito che veste alla perfezione può restringersi di una taglia al primo lavaggio.
+606|**Elegir una tela demasiado transparente o demasiado gruesa.** Mírala a contraluz y déjala caer sobre el brazo para ver cómo cae. ¦ **Scegliere una stoffa troppo trasparente o troppo pesante.** Guardala controluce e lasciala cadere sul braccio per vedere come scende.
+607|**No tener en cuenta el pelo.** Una pieza de pana cortada al revés parece de otro color. ¦ **Ignorare il pelo.** Un pezzo di velluto a coste tagliato al contrario sembra di un altro colore.
+608|**Comprar sin probar.** Empieza con poca cantidad o cose antes una versión de prueba en una tela más barata. ¦ **Comprare senza provare.** Inizia con poca stoffa, oppure cuci prima una versione di prova in una stoffa più economica.
+609|¿Cuál es la mejor tela para principiantes? ¦ Qual è la stoffa migliore per chi inizia?
+610|Un algodón de peso medio, como la popelina o una sarga ligera. Es estable, fácil de cortar y de planchar, y perdona los errores. Para tus primeros proyectos, evita las telas muy resbaladizas, transparentes o elásticas. ¦ Un cotone di peso medio, come la popeline o una saia leggera. È stabile, facile da tagliare e da stirare, e perdona gli errori. Per i primi progetti evita stoffe molto scivolose, trasparenti o elastiche.
+611|¿Puedo usar punto en un patrón para tejido plano? ¦ Posso usare una maglina per un cartamodello da tessuto non elastico?
+612|Normalmente no. Esos patrones no cuentan con elasticidad, así que el punto cambiaría el ajuste y podría deformarse. Sigue la lista de telas del patrón. ¦ Di solito no. Quei cartamodelli non prevedono elasticità, quindi la maglina cambierebbe la vestibilità e potrebbe deformarsi. Segui l'elenco delle stoffe del cartamodello.
+613|¿De verdad hay que lavar la tela antes? ¦ Bisogna davvero lavare la stoffa prima?
+614|Sí. El lavado previo quita el apresto, muestra cuánto encoge la tela y comprueba que no destiñe, antes de dedicar horas a coser. ¦ Sì. Il prelavaggio toglie l'appretto, mostra quanto si restringe la stoffa e verifica che i colori non stingano, prima di dedicare ore al cucito.
+615|¿Cómo reconozco el derecho de la tela? ¦ Come riconosco il dritto della stoffa?
+616|El derecho suele ser más liso, más brillante o con el estampado más vivo. En la pieza de la tienda, la tela suele ir doblada con el derecho hacia dentro. Si no lo distingues, elige un lado y úsalo igual en todas las piezas. ¦ Il dritto è di solito più liscio, più brillante o più stampato. Sul rotolo la stoffa è spesso piegata con il dritto all'interno. Se non lo distingui, scegli un lato e usalo per tutti i pezzi.
+617|¿Qué significa g/m² en una tela? ¦ Cosa significa g/m² su una stoffa?
+618|Son los gramos por metro cuadrado (GSM en inglés). Mide el peso de la tela: cuanto mayor es el número, más gruesa y pesada es. ¦ Sono i grammi al metro quadrato (GSM in inglese). Indicano il peso della stoffa: più alto è il numero, più la stoffa è pesante e spessa.
+619|¿Ya tienes tela? [Toma tus medidas](1), [elige tu talla](2) e [imprime tu patrón](3). ¦ Scelta la stoffa? [Prendi le misure](1), [scegli la taglia](2) e [stampa il cartamodello](3).

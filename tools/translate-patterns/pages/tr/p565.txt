@@ -1,0 +1,106 @@
+764|Aprender a leer un patrón de costura convierte una hoja llena de líneas, flechas y triángulos en un mapa claro. Cada marca de una pieza te dice cómo colocarla en la tela, cuántas cortar y cómo se unen las piezas. Cuando conoces la docena de símbolos básicos, puedes seguir cualquier patrón, nuestro o de otra marca. ¦ Imparare a leggere un cartamodello trasforma un foglio pieno di linee, frecce e triangoli in una mappa chiara. Ogni segno su un pezzo ti dice come metterlo sulla stoffa, quanti tagliarne e come si uniscono i pezzi. Quando conosci la dozzina di simboli di base, puoi seguire qualsiasi cartamodello, nostro o di un'altra marca.
+765|**Para** cualquier patrón PDF ¦ **Per** qualsiasi cartamodello PDF
+766|**Material** patrón impreso, tiza, tijeras ¦ **Strumenti** cartamodello stampato, gesso, forbici
+767|**En resumen:** busca la línea de tu talla → lee el nombre de la pieza y cuántas cortar → coloca el hilo de la tela paralelo al orillo, o el borde de doblez sobre el doblez → corta → traslada piquetes y puntos antes de quitar el papel. ¦ **In breve:** trova la linea della tua taglia → leggi il nome del pezzo e quanti tagliarne → metti il drittofilo parallelo alla cimosa, o il bordo di piega sulla piega → taglia → riporta tacche e punti prima di togliere la carta.
+768|1. Qué hay en una pieza del patrón ¦ 1. Cosa c'è su un pezzo del cartamodello
+769|Todas las piezas llevan la misma información. Busca el **nombre de la pieza** (delantero, espalda, manga, cuello), la **indicación de corte** (por ejemplo _Cut 2_, cortar 2, o _Cut 1 on fold_, cortar 1 al doblez), las **líneas de talla** y las **marcas** que te ayudan a cortar y coser. El dibujo de abajo muestra dónde suelen estar. ¦ Tutti i pezzi riportano lo stesso tipo di informazioni. Cerca il **nome del pezzo** (davanti, dietro, manica, colletto), l'**indicazione di taglio** (per esempio _Cut 2_, taglia 2, o _Cut 1 on fold_, taglia 1 sulla piega), le **linee delle taglie** e i **segni** che ti aiutano a tagliare e cucire. Il disegno qui sotto mostra dove si trovano di solito.
+770|Pieza de patrón con hilo de la tela, doblez, piquetes, puntos, línea de alargar e indicaciones de corte ¦ Pezzo di cartamodello con drittofilo, piega, tacche, punti, linea per allungare e indicazioni di taglio
+771|DELANTERO ¦ DAVANTI
+772|Cortar 1 al doblez ¦ Taglia 1 sulla piega
+773|Colocar al doblez ¦ Sulla piega
+774|flecha doblada en el borde izquierdo ¦ freccia piegata sul bordo sinistro
+775|Piquetes simples y dobles ¦ Tacche singole e doppie
+776|únelos con los de la otra pieza ¦ uniscile a quelle dell'altro pezzo
+777|Línea de alargar / acortar ¦ Linea allunga / accorcia
+778|dos líneas paralelas ¦ due linee parallele
+779|Punto ¦ Punto
+780|bolsillo, pinza o tope ¦ tasca, pince o fine cucitura
+781|El borde grueso de la izquierda es el doblez: no se corta. ¦ Il bordo spesso a sinistra è la piega: non si taglia.
+782|Las marcas principales de una pieza típica. ¦ I segni principali di un pezzo tipico.
+783|2. Los símbolos de un patrón de costura y qué significan ¦ 2. I simboli dei cartamodelli e il loro significato
+784|Símbolo ¦ Simbolo
+785|Cómo es ¦ Com'è fatto
+786|Una flecha larga y recta, con punta en uno o en los dos extremos ¦ Una freccia lunga e dritta, con la punta a una o a entrambe le estremità
+787|Coloca la pieza con la flecha paralela al orillo. Mide desde los dos extremos de la flecha hasta el orillo: la distancia debe ser igual. ¦ Metti il pezzo con la freccia parallela alla cimosa. Misura dalle due estremità della freccia alla cimosa: la distanza deve essere uguale.
+788|Una flecha doblada que apunta a un borde, o las palabras _Place on fold_ ¦ Una freccia piegata che indica un bordo, oppure le parole _Place on fold_
+789|Dobla la tela y pon ese borde justo en el doblez. No cortes por ahí. Obtienes una pieza ancha y simétrica. ¦ Piega la stoffa e metti quel bordo esattamente sulla piega. Lì non tagliare. Ottieni un pezzo largo e simmetrico.
+790|Piquetes ¦ Tacche
+791|Triángulos pequeños o rayitas en la línea de corte ¦ Piccoli triangoli o trattini sulla linea di taglio
+792|Hazlos coincidir con los de la otra pieza al sujetar con alfileres. Un piquete suele ser el delantero y dos, la espalda. ¦ Falle combaciare con quelle dell'altro pezzo quando metti gli spilli. Una tacca indica di solito il davanti, due il dietro.
+793|Puntos y círculos ¦ Punti e cerchi
+794|Círculos pequeños, rellenos o vacíos ¦ Piccoli cerchi pieni o vuoti
+795|Márcalos. Indican dónde termina una pinza, dónde dejar de coser o dónde va un bolsillo. ¦ Segnali. Indicano dove finisce una pince, dove fermare la cucitura o dove va una tasca.
+796|Dos líneas paralelas que cruzan la pieza ¦ Due linee parallele che attraversano il pezzo
+797|Corta o dobla aquí para cambiar el largo. Mira [cómo alargar o acortar un patrón de costura](1). ¦ Taglia o piega qui per cambiare la lunghezza. Vedi [come allungare o accorciare un cartamodello](1).
+798|Pinza ¦ Pince
+799|Una V o un rombo dibujado dentro de la pieza ¦ Una V o un rombo disegnato dentro il pezzo
+800|Marca los dos lados y la punta. Dobla para que los lados se junten y cose hasta la punta. ¦ Segna i due lati e la punta. Piega in modo che i lati si incontrino e cuci fino alla punta.
+801|Botón y ojal ¦ Bottone e asola
+802|Una cruz o un circulito para el botón, una línea corta para el ojal ¦ Una croce o un cerchietto per il bottone, una linea corta per l'asola
+803|Marca la posición y el largo de cada ojal por el derecho de la tela. ¦ Segna posizione e lunghezza di ogni asola sul dritto della stoffa.
+804|Pliegue o jareta ¦ Piega o nervatura
+805|Dos líneas con una flecha en medio ¦ Due linee con una freccia in mezzo
+806|Dobla la tela en el sentido de la flecha, llevando una línea sobre la otra. ¦ Piega la stoffa nel senso della freccia, portando una linea sull'altra.
+807|Línea de fruncido ¦ Linea di arricciatura
+808|Una línea ondulada, o dos puntos con _gather between_ (fruncir entre) ¦ Una linea ondulata, o due punti con _gather between_ (arricciare tra)
+809|Cose dos filas de puntadas largas entre las marcas y tira de ellas para fruncir. ¦ Cuci due file di punti lunghi tra i segni e tirali per arricciare.
+810|3. Líneas de talla y margen de costura ¦ 3. Linee delle taglie e margine di cucitura
+811|Muchos patrones imprimen todas las tallas en una hoja, cada una con su tipo de línea o su color. Nuestros patrones PDF van un paso más allá: cada talla tiene su propio archivo, así que solo hay una línea de corte que seguir. Si no sabes qué archivo abrir, lee [cómo elegir la talla de un patrón](1). ¦ Molti cartamodelli stampano tutte le taglie su un foglio, ognuna con il suo tratto o colore. I nostri cartamodelli PDF fanno un passo in più: ogni taglia ha il suo file, quindi c'è una sola linea di taglio da seguire. Se non sai quale file aprire, leggi [come scegliere la taglia del cartamodello](1).
+812|El **margen de costura** es la franja de tela entre la línea de corte y la de costura. Las instrucciones dicen si ya está incluido y cuánto mide. Si lo está, solo tienes que cortar por la línea y coser a esa distancia del borde, con ayuda de las guías de la placa de tu máquina. ¦ Il **margine di cucitura** è la striscia di stoffa tra la linea di taglio e quella di cucitura. Le istruzioni dicono se è già compreso e quanto è largo. Se è compreso, tagli sulla linea e cuci a quella distanza dal bordo, usando le guide sulla placca della macchina.
+813|**Antes de nada:** mide el cuadrado de prueba de la hoja impresa. Si no tiene la medida exacta, todo el patrón está mal. Mira [cómo imprimir y montar patrones de costura PDF](1). ¦ **Prima di tutto:** misura il quadrato di prova sul foglio stampato. Se non ha la misura esatta, tutto il cartamodello è sbagliato. Vedi [come stampare e assemblare i cartamodelli PDF](1).
+814|4. Leer las indicaciones de corte ¦ 4. Leggere le indicazioni di taglio
+815|**Cut 2 (cortar 2):** corta dos piezas en la tela doble. Obtienes una derecha y una izquierda, en espejo, justo lo que quieres para mangas, costados y espaldas con costura en el centro. ¦ **Cut 2 (taglia 2):** taglia due pezzi nella stoffa doppia. Ottieni un destro e un sinistro, speculari, proprio quello che serve per maniche, fianchetti e dietro con cucitura centrale.
+816|**Cut 1 on fold (cortar 1 al doblez):** pon el borde de doblez sobre el doblez de la tela y corta una vez. Obtienes una pieza simétrica. ¦ **Cut 1 on fold (taglia 1 sulla piega):** metti il bordo di piega sulla piega della stoffa e taglia una volta. Ottieni un pezzo simmetrico.
+817|**Cut 1 + 1 reversed (cortar 1 + 1 en espejo):** en una sola capa, corta una vez con el papel boca arriba y otra boca abajo, para que las dos piezas queden en espejo. ¦ **Cut 1 + 1 reversed (taglia 1 + 1 speculare):** su un solo strato, taglia una volta con la carta a faccia in su e una a faccia in giù, così i due pezzi sono speculari.
+818|**Cut in lining o interfacing (cortar en forro o entretela):** algunas piezas se cortan también en otro material. La pieza dice en cuál y cuántas. ¦ **Cut in lining o interfacing (taglia in fodera o fliselina):** alcuni pezzi si tagliano anche in un altro materiale. Il pezzo dice quale e quanti.
+819|Coloca todas las piezas sobre la tela antes de cortar la primera, así sabes que caben. Si la tela tiene pelo o un estampado de una dirección, pon todas las piezas en el mismo sentido. Si dudas con el hilo o el ancho de la tela, lee [cómo elegir la tela para un patrón](1). ¦ Disponi tutti i pezzi sulla stoffa prima di tagliare il primo, così sai che ci stanno. Con pelo o fantasia a verso unico, metti tutti i pezzi nella stessa direzione. Se hai dubbi su drittofilo e altezza della stoffa, leggi [come scegliere la stoffa per un cartamodello](1).
+820|5. Traslada las marcas a la tela ¦ 5. Riporta i segni sulla stoffa
+821|Marca todo mientras el papel sigue sujeto a la tela. Cuando lo quitas, las marcas desaparecen. ¦ Segna tutto mentre la carta è ancora fissata alla stoffa. Una volta tolta, i segni non ci sono più.
+822|Marca ¦ Segno
+823|La mejor forma de trasladarla ¦ Il modo migliore per riportarlo
+824|Da un cortecito en el margen de costura, de 3 mm como máximo, o corta el triángulo hacia fuera. ¦ Fai un taglietto nel margine di cucitura, non più di 3 mm, oppure taglia il triangolo verso l'esterno.
+825|Puntos y puntas de pinza ¦ Punti e punte delle pinces
+826|Atraviesa las dos capas con un alfiler y marca cada lado con tiza o rotulador lavable. ¦ Infila uno spillo nei due strati e segna ogni lato con gesso o pennarello lavabile.
+827|Lados de las pinzas y líneas de pliegue ¦ Lati delle pinces e linee di piega
+828|Tiza y regla, o papel de calco y ruleta por el revés. ¦ Gesso e righello, oppure carta copiativa e rotella sul rovescio.
+829|Ojales y bolsillos ¦ Asole e tasche
+830|Tiza o rotulador lavable por el derecho; compruébalo otra vez con el papel antes de coser. ¦ Gesso o pennarello lavabile sul dritto, ricontrollato con la carta prima di cucire.
+831|Telas delicadas ¦ Stoffe delicate
+832|Puntos flojos: una lazada de hilo por las dos capas, que se corta entre ellas. ¦ Punti molli: un'asola di filo lenta nei due strati, tagliata tra uno strato e l'altro.
+833|6. Palabras y abreviaturas en inglés de las instrucciones ¦ 6. Parole e abbreviazioni inglesi nelle istruzioni
+834|Término ¦ Termine
+835|Significado ¦ Significato
+836|RS / WS ¦ RS / WS
+837|Right side / wrong side: derecho (el lado que se ve) y revés (el interior) de la tela. ¦ Right side / wrong side: dritto (il lato che si vede) e rovescio (l'interno) della stoffa.
+838|RST ¦ RST
+839|Right sides together, derecho con derecho: coloca las dos piezas cara a cara antes de coser. ¦ Right sides together, dritto contro dritto: metti i due pezzi faccia a faccia prima di cucire.
+840|SA ¦ SA
+841|Seam allowance: margen de costura. ¦ Seam allowance: margine di cucitura.
+842|CF / CB ¦ CF / CB
+843|Centre front / centre back: centro delantero y centro de la espalda. ¦ Centre front / centre back: centro davanti e centro dietro.
+844|Staystitch ¦ Staystitch
+845|Costura de sostén: una línea de puntadas dentro del margen que evita que cedan los bordes curvos, como el escote. ¦ Cucitura di sostegno: una linea di punti nel margine che evita ai bordi curvi, come lo scollo, di cedere.
+846|Understitch ¦ Understitch
+847|Pespunte interior: coser el margen a la vista o al forro para que gire hacia dentro. ¦ Sottoimpuntura: cucire il margine alla paramontura o alla fodera perché giri verso l'interno.
+848|Topstitch ¦ Topstitch
+849|Pespunte visible por el derecho, para un acabado limpio. ¦ Impuntura visibile sul dritto, per una finitura pulita.
+850|Baste ¦ Baste
+851|Hilvanar: puntadas largas y provisionales para sujetar las piezas o probar el ajuste. ¦ Imbastire: punti lunghi e provvisori per tenere i pezzi o provare la vestibilità.
+852|Clip / notch a curve ¦ Clip / notch a curve
+853|Dar cortes en el margen de una curva para que quede plana al volverla. ¦ Incidere il margine di una curva perché resti piatta una volta rivoltata.
+854|**No respetar el hilo de la tela.** Una pieza cortada un poco torcida gira y cae mal, sobre todo después de lavarla. ¦ **Ignorare il drittofilo.** Un pezzo tagliato un po' storto gira e cade male, soprattutto dopo il lavaggio.
+855|**Cortar por el borde del doblez.** Acabas con dos medias piezas en lugar de una entera. ¦ **Tagliare lungo il bordo di piega.** Ti ritrovi con due mezzi pezzi invece di uno intero.
+856|**Olvidar los piquetes.** Sin ellos, las mangas se colocan al revés y las costuras no casan. ¦ **Dimenticare le tacche.** Senza, le maniche finiscono al contrario e le cuciture non combaciano.
+857|**Cortar dos piezas idénticas en una sola capa.** Para un par, da la vuelta al papel en la segunda pieza. ¦ **Tagliare due pezzi identici su un solo strato.** Per una coppia, gira la carta per il secondo pezzo.
+858|**Hacer piquetes demasiado profundos.** Un corte que pasa la línea de costura deja un agujero. ¦ **Fare tacche troppo profonde.** Un taglio oltre la linea di cucitura lascia un buco.
+859|Cómo practicar ¦ Come fare pratica
+860|Empieza por una prenda sencilla con pocas piezas, como un pantalón con goma o cordón, o una falda básica. Verás el hilo de la tela, el doblez y los piquetes, sin pinzas ni ojales. Después pasa a una camisa o una chaqueta, que usan casi todos los símbolos de esta guía. Antes de empezar, lee las instrucciones enteras una vez y extiende todas las piezas para comprobar que no falta ninguna. ¿Te animas? Elige uno de nuestros [patrones de pantalones](1) o [patrones de faldas](2) gratis. ¦ Inizia con un capo semplice con pochi pezzi, come pantaloni con elastico o coulisse, o una gonna base. Incontrerai drittofilo, piega e tacche, senza pinces né asole. Poi passa a una camicia o a una giacca, che usano quasi tutti i simboli di questa guida. Prima di iniziare leggi una volta tutte le istruzioni e stendi tutti i pezzi per controllare che ci siano. Pronta a provare? Scegli uno dei nostri [cartamodelli pantaloni](1) o [cartamodelli gonne](2) gratuiti.
+861|¿Qué significa la flecha de un patrón de costura? ¦ Cosa significa la freccia su un cartamodello?
+862|Una flecha larga y recta es el hilo de la tela: debe ir paralela al orillo. Una flecha doblada hacia un borde significa colocar al doblez. ¦ Una freccia lunga e dritta è il drittofilo: va parallela alla cimosa. Una freccia piegata verso un bordo significa mettere sulla piega.
+863|¿Qué son los triángulos de un patrón? ¦ Cosa sono i triangoli su un cartamodello?
+864|Son piquetes. Sirven para hacer coincidir las piezas al sujetarlas con alfileres. Da un cortecito en el margen de costura o córtalos hacia fuera para verlos en la tela. ¦ Sono le tacche. Servono a far combaciare i pezzi quando metti gli spilli. Fai un taglietto nel margine di cucitura o tagliale verso l'esterno, così le vedi sulla stoffa.
+865|¿El margen de costura está incluido en el patrón? ¦ Il margine di cucitura è compreso nel cartamodello?
+866|Depende del patrón. Las instrucciones siempre dicen si está incluido y cuánto mide. Compruébalo antes de cortar. ¦ Dipende dal cartamodello. Le istruzioni dicono sempre se è compreso e quanto è largo. Controlla prima di tagliare.
+867|¿Qué significa «cut 2 on fold»? ¦ Cosa significa «cut 2 on fold»?
+868|Cortar 2 al doblez: pon el borde de doblez de la pieza sobre el doblez de la tela, corta y repítelo otra vez. Obtienes dos piezas simétricas, por ejemplo una exterior y un forro. ¦ Taglia 2 sulla piega: metti il bordo di piega del pezzo sulla piega della stoffa, taglia, poi ripeti. Ottieni due pezzi simmetrici, per esempio uno esterno e una fodera.
+869|¿Patrón leído y marcado? [Elige un patrón gratis](1) y empieza a cortar. ¦ Cartamodello letto e segnato? [Scegli un cartamodello gratuito](1) e inizia a tagliare.

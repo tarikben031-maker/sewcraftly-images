@@ -1,0 +1,16 @@
+{"pill":{"es":"GUÍA DE COSTURA GRATIS","it":"GUIDA DI CUCITO GRATIS","fr":"TUTO COUTURE GRATUIT","de":"KOSTENLOSE NÄHANLEITUNG","nl":"GRATIS NAAIHANDLEIDING"},
+"alt":{"es":"guía de costura gratis","it":"guida di cucito gratis","fr":"tuto couture gratuit","de":"kostenlose Nähanleitung","nl":"gratis naaihandleiding"},
+"file":{"es":"guia-de-costura-gratis","it":"guida-di-cucito-gratis","fr":"tuto-couture-gratuit","de":"kostenlose-naehanleitung","nl":"gratis-naaihandleiding"},
+"sec":{"b":{"es":"PRIMEROS PASOS","it":"PRIMI PASSI"},"f":{"es":"TELAS Y AJUSTE","it":"STOFFE E MODIFICHE"},"t":{"es":"TÉCNICAS DE COSTURA","it":"TECNICHE DI CUCITO","fr":"TECHNIQUES DE COUTURE","de":"NÄHTECHNIKEN","nl":"NAAITECHNIEKEN"}},
+"p":{
+"127":{"m":2336,"s":"b","es":["Cómo tomar|tus medidas","Pecho, cintura, cadera: paso a paso"],"it":["Come prendere|le misure","Seno, vita, fianchi: passo dopo passo"]},
+"128":{"m":2340,"s":"b","es":["Elige la talla|de tu patrón","Lee la tabla de tallas sin fallar"],"it":["Scegli la taglia|del cartamodello","Leggi la tabella taglie senza errori"]},
+"370":{"m":2344,"s":"b","es":["Elige la tela|adecuada","Plana o de punto, ligera o gruesa"],"it":["Scegli la stoffa|giusta","Tessuto o maglina, leggera o pesante"]},
+"117":{"m":2348,"s":"b","es":["Imprime y monta|un patrón PDF","Imprime al 100 % y pega las hojas"],"it":["Stampa e assembla|un cartamodello PDF","Stampa al 100% e unisci i fogli"]},
+"565":{"m":2352,"s":"b","es":["Cómo leer un|patrón de costura","Símbolos, líneas y piquetes explicados"],"it":["Come leggere un|cartamodello","Simboli, linee e tacche spiegati"]},
+"378":{"m":2356,"s":"f","es":["Cómo coser|telas elásticas","Aguja, puntada y trucos para el punto"],"it":["Come cucire i|tessuti elastici","Ago, punto e trucchi per la maglina"]},
+"379":{"m":2360,"s":"f","es":["Alargar o acortar|un patrón","Dónde cortar y cuánto cambiar"],"it":["Allungare o accorciare|un cartamodello","Dove tagliare e quanto modificare"]},
+"571":{"m":2364,"s":"t","es":["Cómo poner|entretela","Elige el grosor y pégala sin burbujas"],"it":["Come applicare|la fliselina","Scegli il peso e stirala senza bolle"]},
+"570":{"m":2368,"s":"t","es":["Coser ojales|y botones","Ojales limpios con tu máquina"],"it":["Cucire asole|e bottoni","Asole pulite con la tua macchina"]},
+"572":{"m":2372,"s":"t","es":["Cómo coser|una cremallera","Invisible y normal, para principiantes"],"it":["Come cucire|una cerniera","Invisibile e normale, per principianti"]},
+"2256":{"m":2376,"s":"t","es":["Cómo rematar|las costuras","8 acabados, con o sin remalladora"],"it":["Come rifinire|le cuciture","8 metodi, con o senza tagliacuci"],"fr":["Finir ses|coutures","8 finitions, avec ou sans surjeteuse"],"de":["Nähte versäubern","8 Methoden, mit und ohne Overlock"],"nl":["Naden afwerken","8 manieren, met of zonder lockmachine"]}}}

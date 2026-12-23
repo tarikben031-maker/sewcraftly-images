@@ -1,0 +1,92 @@
+1|Escuela de costura gratis ¦ Scuola di cucito gratuita
+2|Aprende a coser con patrones PDF, paso a paso ¦ Impara a cucire con i cartamodelli PDF, passo dopo passo
+3|¿Es tu primera vez con patrones de costura PDF? Estas guías ilustradas y gratuitas te acompañan en todo lo que necesitas antes de cortar la tela, desde tomar tus medidas hasta imprimir el patrón a la escala correcta, y después con cremalleras, ojales y telas de punto. Sirven para patrones de mujer, hombre y niños. ¦ È la tua prima volta con i cartamodelli PDF? Queste guide illustrate e gratuite ti accompagnano in tutto quello che serve prima di tagliare la stoffa, dalle misure alla stampa del cartamodello nella scala giusta, e poi con cerniere, asole e maglina. Valgono per i cartamodelli da donna, uomo e bambini.
+4|11 guías gratis ¦ 11 guide gratuite
+5|Dibujos sencillos ¦ Disegni semplici
+6|Para principiantes ¦ Per principianti
+7|Todo en cm ¦ Tutto in cm
+8|[Empieza aquí](1)[Telas y ajuste](2)[Técnicas](3) ¦ [Inizia da qui](1)[Stoffe e vestibilità](2)[Tecniche](3)
+9|Tutoriales de costura gratis para principiantes: manos sujetando con alfileres un patrón de costura PDF junto a cinta métrica, tijeras y tela ¦ Tutorial di cucito gratuiti per principianti: mani che fissano con gli spilli un cartamodello PDF accanto a metro, forbici e stoffa
+10|Primeros pasos: empieza aquí ¦ Le basi: inizia da qui
+11|Lee estas cinco guías en orden antes de tu primer proyecto. Entre todas llevan menos de una hora y te evitan los errores más típicos de quien empieza. ¦ Leggi queste cinque guide in ordine prima del tuo primo progetto. In tutto ci vuole meno di un'ora e ti evitano gli errori più comuni di chi inizia.
+12|Cómo tomar las medidas para coser: cinta métrica, pecho, cintura y cadera ¦ Come prendere le misure per cucire: metro da sarta, seno, vita e fianchi
+13|Paso 1 ¦ Passo 1
+14|Cómo tomar tus medidas ¦ Come prendere le misure
+15|Pecho, cintura, cadera y estatura: dónde colocar la cinta y cómo apuntar tus números de una vez por todas. ¦ Seno, vita, fianchi e statura: dove mettere il metro e come segnare i numeri una volta per tutte.
+16|Leer la guía → ¦ Leggi la guida →
+17|Cómo elegir la talla de un patrón de costura: guía de la tabla de tallas ¦ Come scegliere la taglia del cartamodello: guida alla tabella taglie
+18|Paso 2 ¦ Passo 2
+19|Cómo elegir la talla de un patrón ¦ Come scegliere la taglia del cartamodello
+20|Leer una tabla de tallas, entender la holgura y saber qué hacer entre dos tallas. ¦ Leggere una tabella taglie, capire l'agio e sapere cosa fare tra due taglie.
+21|Cómo elegir la tela para un patrón: tejido plano o punto ¦ Come scegliere la stoffa per un cartamodello: tessuto o maglina
+22|Paso 3 ¦ Passo 3
+23|Cómo elegir la tela para tus patrones ¦ Come scegliere la stoffa per i cartamodelli
+24|Tejido plano o punto, ligera o gruesa: encuentra la tela que pide tu patrón. ¦ Tessuto o maglina, leggera o pesante: trova la stoffa che chiede il cartamodello.
+25|Cómo imprimir y montar patrones de costura PDF al 100 % ¦ Come stampare e assemblare i cartamodelli PDF al 100%
+26|Paso 4 ¦ Passo 4
+27|Cómo imprimir y montar patrones PDF ¦ Come stampare e assemblare i cartamodelli PDF
+28|Imprime al 100 %, comprueba el cuadrado de prueba y pega las hojas sin huecos. ¦ Stampa al 100%, controlla il quadrato di prova e unisci i fogli senza spazi.
+29|Cómo leer un patrón de costura: hilo de la tela, doblez, piquetes y marcas ¦ Come leggere un cartamodello: drittofilo, piega, tacche e segni
+30|Paso 5 ¦ Passo 5
+31|Cómo leer un patrón de costura ¦ Come leggere un cartamodello
+32|Hilo de la tela, doblez, piquetes y pinzas: todos los símbolos de una pieza, explicados. ¦ Drittofilo, piega, tacche e pinces: tutti i simboli di un pezzo spiegati.
+33|Telas y ajuste ¦ Stoffe e vestibilità
+34|Domina las telas difíciles y adapta cualquier patrón a tu estatura. ¦ Gestisci le stoffe difficili e adatta ogni cartamodello alla tua statura.
+35|Cómo coser telas elásticas y de punto: puntada recta frente a zigzag ¦ Come cucire tessuti elastici e maglina: punto dritto o zigzag
+36|Telas ¦ Stoffe
+37|Cómo coser telas elásticas y de punto ¦ Come cucire tessuti elastici e maglina
+38|La aguja, la puntada y el prensatelas adecuados para coser punto con una máquina normal, y cómo arreglar las costuras onduladas. ¦ L'ago, il punto e il piedino giusti per il jersey con una normale macchina da cucire, e come sistemare le cuciture ondulate.
+39|Cómo alargar o acortar un patrón de costura: cortar y abrir una pieza ¦ Come allungare o accorciare un cartamodello: tagliare e aprire un pezzo
+40|Ajuste ¦ Vestibilità
+41|Cómo alargar o acortar un patrón ¦ Come allungare o accorciare un cartamodello
+42|Dónde cortar y cuánto añadir o quitar en vestidos, pantalones, faldas y chaquetas. ¦ Dove tagliare e quanto aggiungere o togliere in abiti, pantaloni, gonne e giacche.
+43|Técnicas de costura ¦ Tecniche di cucito
+44|Guías paso a paso de las técnicas que encontrarás en camisas, vestidos, faldas y chaquetas. ¦ Guide passo dopo passo alle tecniche che trovi in camicie, abiti, gonne e giacche.
+45|Cómo usar la entretela termoadhesiva: planchar la entretela sobre la tela ¦ Come usare la fliselina termoadesiva: applicarla alla stoffa con il ferro
+46|Técnica ¦ Tecnica
+47|Cómo usar la entretela termoadhesiva ¦ Come usare la fliselina termoadesiva
+48|Elige el grosor adecuado y pégala lisa para cuellos, puños y cinturillas impecables. ¦ Scegli il peso giusto e applicala liscia per colletti, polsini e cinturini perfetti.
+49|Cómo coser ojales y botones a máquina: tapeta con ojales ¦ Come cucire asole e bottoni a macchina: abbottonatura con asole
+50|Cómo coser ojales y botones ¦ Come cucire asole e bottoni
+51|Marca, cose y abre ojales limpios, y cose botones que no se caen. ¦ Segna, cuci e apri asole pulite, poi cuci bottoni che non si staccano.
+52|Cómo coser una cremallera: invisible y normal en una costura ¦ Come cucire una cerniera: invisibile e normale in una cucitura
+53|Cómo coser una cremallera ¦ Come cucire una cerniera
+54|Cremalleras invisibles para vestidos y faldas, normales para pantalones y chaquetas. ¦ Cerniere invisibili per abiti e gonne, normali per pantaloni e giacche.
+55|Cómo rematar costuras con o sin remalladora, guía de costura gratis ¦ Come rifinire le cuciture con o senza tagliacuci, guida di cucito gratuita
+56|Cómo rematar costuras ¦ Come rifinire le cuciture
+57|Zigzag, costura francesa, costura inglesa y bies, con o sin remalladora. ¦ Zigzag, cucitura francese, cucitura ribattuta e sbieco, con o senza tagliacuci.
+58|Antes de cortar ¦ Prima di tagliare
+59|Del PDF a la prenda terminada: tu lista ¦ Dal PDF al capo finito: la tua lista
+60|Todos los patrones gratis de SewCraftly siguen el mismo camino. Marca estos pasos en orden y tu primera prenda quedará mucho mejor. ¦ Tutti i cartamodelli gratuiti di SewCraftly seguono lo stesso percorso. Spunta questi passaggi in ordine e il tuo primo capo vestirà molto meglio.
+61|**Mídete** una vez y guarda tus números para cada patrón nuevo. ¦ **Misurati** una volta e conserva i numeri per ogni nuovo cartamodello.
+62|**Elige tu talla** en la tabla del patrón con tu pecho, cintura y cadera. ¦ **Scegli la taglia** nella tabella del cartamodello con seno, vita e fianchi.
+63|**Elige una tela** de la lista del patrón y lávala antes de cortar. ¦ **Scegli una stoffa** dall'elenco del cartamodello e lavala prima di tagliare.
+64|**Imprime al 100 %**: primero la página del cuadrado de prueba; mídelo y después imprime el resto. ¦ **Stampa al 100%**: prima la pagina con il quadrato di prova, misuralo, poi stampa il resto.
+65|**Ajusta el largo** si eres más alta o más baja que la estatura para la que está trazado el patrón. ¦ **Correggi la lunghezza** se sei più alta o più bassa della statura per cui è costruito il cartamodello.
+66|**Corta y marca** siguiendo el hilo de la tela, los piquetes y las líneas de doblez, y empieza a coser. ¦ **Taglia e segna** seguendo drittofilo, tacche e linee di piega, poi inizia a cucire.
+67|Qué necesitas para empezar ¦ Cosa ti serve per iniziare
+68|Nada sofisticado: una máquina de coser doméstica y cuatro cosas básicas bastan para todos nuestros patrones. ¦ Niente di complicato: una normale macchina da cucire e poche cose di base bastano per tutti i nostri cartamodelli.
+69|**Máquina de coser**Puntada recta y zigzag. No hace falta remalladora. ¦ **Macchina da cucire**Punto dritto e zigzag. La tagliacuci non serve.
+70|**Cinta métrica flexible**Para tus medidas y para comprobar el patrón. ¦ **Metro da sarta**Per le tue misure e per controllare il cartamodello.
+71|**Tijeras de tela**Úsalas solo para tela y otras de papel para el patrón. ¦ **Forbici da stoffa**Usale solo per la stoffa e tieni quelle da carta per il cartamodello.
+72|**Alfileres o pinzas**Las pinzas van mejor en punto y telas gruesas. ¦ **Spilli o clip**Le clip sono più comode su maglina e stoffe spesse.
+73|**Plancha**Plancha cada costura: es lo que da un acabado profesional a la ropa hecha en casa. ¦ **Ferro da stiro**Stira ogni cucitura: è quello che dà un aspetto professionale ai capi fatti in casa.
+74|**Impresora y celo**Papel A4 o US Letter para imprimir y montar el PDF. ¦ **Stampante e nastro adesivo**Carta A4 o US Letter per stampare e assemblare il PDF.
+75|¿Lista para practicar? ¦ Pronta a fare pratica?
+76|Pon las guías en práctica con un patrón PDF gratis: vestidos, pantalones, chaquetas, faldas y tops, todos con archivos A4 y US Letter e instrucciones. ¦ Metti in pratica le guide con un cartamodello PDF gratuito: abiti, pantaloni, giacche, gonne e top, tutti con file A4 e US Letter e istruzioni.
+77|[Patrones fáciles para principiantes](1)[Ver todos los patrones gratis](2) ¦ [Cartamodelli facili per principianti](1)[Vedi tutti i cartamodelli gratuiti](2)
+79|¿Por dónde empieza una principiante? ¦ Da dove inizia una principiante?
+80|Por las cinco guías de «Primeros pasos», en orden: medidas, talla, tela, impresión y lectura del patrón. Se leen en menos de una hora y te evitan los errores más comunes. ¦ Dalle cinque guide di «Le basi», in ordine: misure, taglia, stoffa, stampa e lettura del cartamodello. Si leggono in meno di un'ora e ti evitano gli errori più comuni.
+81|¿Estos tutoriales de costura son gratis? ¦ Questi tutorial di cucito sono gratuiti?
+82|Sí. Todos nuestros tutoriales y patrones de costura son gratis para leer y descargar. ¦ Sì. Tutti i nostri tutorial e cartamodelli si leggono e si scaricano gratis.
+83|¿Necesito una remalladora para usar vuestros patrones? ¦ Mi serve una tagliacuci per usare i vostri cartamodelli?
+84|No. Basta con una máquina de coser doméstica. En telas elásticas, usa una aguja stretch y una puntada elástica o un zigzag estrecho, como explicamos en nuestra [guía para coser telas elásticas](1). ¦ No. Basta una normale macchina da cucire. Per i tessuti elastici usa un ago stretch e un punto elastico o uno zigzag stretto, come mostriamo nella nostra [guida ai tessuti elastici](1).
+85|¿Qué patrón coso primero? ¦ Quale cartamodello cucio per primo?
+86|Elige uno marcado como [Fácil](1) en un tejido plano estable, como algodón o lino. No se estira mientras coses, así que es lo más agradecido para un primer proyecto. ¦ Scegline uno segnato come [Facile](1) in un tessuto stabile come cotone o lino. Non si tende mentre cuci, quindi è il più indulgente per un primo progetto.
+87|¿Puedo usar estas guías con patrones de otras marcas? ¦ Posso usare queste guide con i cartamodelli di altre marche?
+88|Sí. Medir, elegir la talla, imprimir patrones PDF y las técnicas de costura funcionan igual con casi cualquier patrón PDF, sea de la marca que sea. ¦ Sì. Misurarsi, scegliere la taglia, stampare i cartamodelli PDF e le tecniche di cucito funzionano allo stesso modo con quasi tutti i cartamodelli PDF, di qualunque marca.
+89|Mi cuadrado de prueba no mide lo que debe. ¿Qué hago? ¦ Il mio quadrato di prova ha la misura sbagliata. Cosa faccio?
+90|Comprueba que la impresora esté en «Tamaño real» o 100 % y no en «Ajustar a la página», e imprime otra vez la página de prueba. Nuestra [guía de impresión](1) muestra los ajustes paso a paso. ¦ Controlla che la stampante sia su «Dimensioni effettive» o 100% e non su «Adatta alla pagina», poi ristampa la pagina di prova. La nostra [guida alla stampa](1) mostra le impostazioni passo dopo passo.
+91|Por las cinco guías de «Primeros pasos», en orden: medidas, talla, tela, impresión y lectura del patrón. Se leen en menos de una hora y te evitan los errores más comunes. ¦ Dalle cinque guide di «Le basi», in ordine: misure, taglia, stoffa, stampa e lettura del cartamodello. Si leggono in meno di un'ora e ti evitano gli errori più comuni.
+92|No. Basta con una máquina de coser doméstica. En telas elásticas, usa una aguja stretch y una puntada elástica o un zigzag estrecho. ¦ No. Basta una normale macchina da cucire. Per i tessuti elastici usa un ago stretch e un punto elastico o uno zigzag stretto.
+93|Comprueba que la impresora esté en «Tamaño real» o 100 % y no en «Ajustar a la página», e imprime otra vez la página de prueba. ¦ Controlla che la stampante sia su «Dimensioni effettive» o 100% e non su «Adatta alla pagina», poi ristampa la pagina di prova.

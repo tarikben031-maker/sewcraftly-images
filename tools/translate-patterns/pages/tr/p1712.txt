@@ -1,0 +1,48 @@
+1549|En los patrones de costura se mezclan las pulgadas con fracciones (⅝″, ⅜″, ¼″) y los centímetros. Este conversor gratis pasa pulgadas y fracciones a centímetros y milímetros, y centímetros a pulgadas redondeadas a ⅛″ o 1/16″, para leerlas directamente en tu cinta métrica. ¦ Nei cartamodelli si mescolano i pollici con le frazioni (⅝″, ⅜″, ¼″) e i centimetri. Questo convertitore gratuito trasforma pollici e frazioni in centimetri e millimetri, e i centimetri in pollici arrotondati a ⅛″ o 1/16″, così li leggi direttamente sul metro.
+1550|**Tiempo** 10 s ¦ **Tempo** 10 s
+1551|**Precisión** hasta 1/16″ ¦ **Precisione** fino a 1/16″
+1552|**Extra** conversor de listas ¦ **In più** converte elenchi
+1553|**Unidades** pulgadas, cm, mm ¦ **Unità** pollici, cm, mm
+1554|Usa este conversor de pulgadas a cm para las medidas de un patrón: escribe una fracción como 5/8 y verás cuánto son 5/8 de pulgada en cm (1,59 cm), además del valor decimal (0,625″). Así puedes leer cualquier patrón americano en centímetros. ¦ Usa questo convertitore da pollici a cm per le misure dei cartamodelli: scrivi una frazione come 5/8 e vedi quanto sono 5/8 di pollice in cm (1,59 cm), con il valore decimale (0,625″). Così leggi qualsiasi cartamodello americano in centimetri.
+1555|**En resumen:** 1 pulgada = 2,54 cm. ⅝″ = 1,59 cm (se redondea a 1,5 cm), ⅜″ = 0,95 cm (1 cm), ¼″ = 0,64 cm (6 mm). ¦ **In breve:** 1 pollice = 2,54 cm. ⅝″ = 1,59 cm (si arrotonda a 1,5 cm), ⅜″ = 0,95 cm (1 cm), ¼″ = 0,64 cm (6 mm).
+1556|Cómo usar el conversor ¦ Come usare il convertitore
+1557|**Elige el sentido**: pulgadas a cm, o cm a pulgadas. ¦ **Scegli la direzione**: da pollici a cm, o da cm a pollici.
+1558|**Escribe las pulgadas enteras y elige la fracción** en la lista (de 1/16″ en 1/16″), o escribe tus centímetros. ¦ **Inserisci i pollici interi e scegli la frazione** dall'elenco (a passi di 1/16″), oppure scrivi i centimetri.
+1559|**De cm a pulgadas, elige el redondeo**: ⅛″ es lo que marcan la mayoría de cintas métricas. ¦ **Da cm a pollici, scegli l'arrotondamento**: ⅛″ è quello che mostra la maggior parte dei metri.
+1560|**¿Muchas conversiones?** Abre el conversor de listas y pega tu tabla de tallas entera, un valor por línea. ¦ **Tante conversioni?** Apri il convertitore di elenchi e incolla l'intera tabella taglie, un valore per riga.
+1561|Tabla de pulgadas a cm para costura ¦ Tabella pollici in cm per il cucito
+1562|Pulgadas ¦ Pollici
+1563|36″ (1 yarda) ¦ 36″ (1 iarda)
+1564|El factor exacto es 2,54: multiplica las pulgadas por 2,54 para obtener centímetros, o divide los centímetros entre 2,54 para obtener pulgadas. ¦ Il fattore esatto è 2,54: moltiplica i pollici per 2,54 per avere i centimetri, o dividi i centimetri per 2,54 per avere i pollici.
+1565|Cuadrados en cm: parches, bloques de patchwork y bolsillos ¦ Quadrati in cm: toppe, blocchi patchwork e tasche
+1566|En patchwork y costura se cortan a menudo cuadrados a partir de una medida en pulgadas. Convierte cada lado por separado, multiplicándolo por 2,54. Así, **6 × 6 pulgadas en cm son 15,24 × 15,24 cm**, que casi todo el mundo redondea a 15 × 15 cm (o 15,5 cm si quieres guardar algo de margen de costura). ¦ Nel patchwork e nel cucito si tagliano spesso quadrati a partire da una misura in pollici. Converti ogni lato separatamente, moltiplicandolo per 2,54. Così **6 × 6 pollici in cm sono 15,24 × 15,24 cm**, che di solito si arrotondano a 15 × 15 cm (o 15,5 cm se vuoi tenere un po' di margine di cucitura).
+1567|Medida en pulgadas ¦ Misura in pollici
+1568|Medida en cm ¦ Misura in cm
+1569|Uso habitual ¦ Uso tipico
+1570|Cuadraditos de patchwork ¦ Quadratini patchwork
+1571|Muestras de tela, parches pequeños ¦ Campioni di stoffa, piccole toppe
+1572|Cuadrados «charm» ¦ Quadrati «charm»
+1573|Bolsillos de parche, bloques de patchwork ¦ Tasche applicate, blocchi patchwork
+1574|Cojines y posavasos ¦ Cuscini e sottobicchieri
+1575|Etiquetas, paneles de aplicaciones ¦ Etichette, pannelli per appliqué
+1576|Cuadrados «layer cake» ¦ Quadrati «layer cake»
+1577|Bloques de patchwork estándar ¦ Blocchi patchwork standard
+1578|¿Cuánto es media pulgada en cm? ¦ Quanto è mezzo pollice in cm?
+1579|Media pulgada son 1,27 cm (12,7 mm). En costura suele redondearse a 1,3 cm, o a 1 cm cuando el patrón usa un margen estrecho. ¦ Mezzo pollice è 1,27 cm (12,7 mm). Nel cucito si arrotonda di solito a 1,3 cm, o a 1 cm quando il cartamodello usa un margine stretto.
+1580|¿Cuánto es un cuarto de pulgada en cm? ¦ Quanto è un quarto di pollice in cm?
+1581|Un cuarto de pulgada son 0,635 cm, unos 6 mm. Es el margen de costura habitual en patchwork y en muchos patrones de punto, así que con 6 mm en una regla métrica vas bien. ¦ Un quarto di pollice è 0,635 cm, circa 6 mm. È il margine di cucitura standard nel patchwork e in molti cartamodelli per maglina, quindi 6 mm su un righello vanno bene.
+1582|Cómo leer las fracciones de una cinta métrica ¦ Come leggere le frazioni sul metro
+1583|La pulgada se divide en medios, cuartos, octavos y dieciseisavos. La línea más larga del centro es ½″, las siguientes son ¼″ y ¾″, y después van los octavos (⅛″, ⅜″, ⅝″, ⅞″). Para pasar una fracción a decimal, divide el número de arriba entre el de abajo: ⅝ = 5 ÷ 8 = 0,625. ¦ Il pollice si divide in mezzi, quarti, ottavi e sedicesimi. La linea più lunga al centro è ½″, le successive sono ¼″ e ¾″, poi vengono gli ottavi (⅛″, ⅜″, ⅝″, ⅞″). Per trasformare una frazione in decimale, dividi il numero sopra per quello sotto: ⅝ = 5 ÷ 8 = 0,625.
+1584|¿Conviene convertir un patrón? ¦ Conviene convertire un cartamodello?
+1585|Evita mezclar unidades en un mismo proyecto. Si el patrón está en pulgadas, mide y cose en pulgadas: las pequeñas diferencias de redondeo se suman costura tras costura. Para elegir tu talla, usa nuestra [calculadora de tallas de patrones](1). ¦ Evita di mescolare le unità in uno stesso progetto. Se il cartamodello è in pollici, misura e cuci in pollici: le piccole differenze di arrotondamento si sommano cucitura dopo cucitura. Per scegliere la taglia usa il nostro [calcolatore della taglia](1).
+1586|¿Cuánto son 5/8 de pulgada en cm? ¦ Quanto sono 5/8 di pollice in cm?
+1587|5/8″ son 1,5875 cm. En costura se redondea a 1,5 cm: es el margen de costura estándar de los patrones americanos. ¦ 5/8″ sono 1,5875 cm. Nel cucito si arrotonda a 1,5 cm: è il margine di cucitura standard dei cartamodelli americani.
+1588|¿Cuánto son 3/8 de pulgada en cm? ¦ Quanto sono 3/8 di pollice in cm?
+1589|3/8″ son 0,95 cm, es decir, 1 cm más o menos. Muchos patrones indie usan un margen de 3/8″ o 1 cm. ¦ 3/8″ sono 0,95 cm, quindi circa 1 cm. Molti cartamodelli indie usano un margine di 3/8″ o 1 cm.
+1590|¿Cómo paso una fracción de pulgada a decimal? ¦ Come trasformo una frazione di pollice in decimale?
+1591|Divide el número de arriba entre el de abajo. Por ejemplo, 3/4 = 0,75 y 7/8 = 0,875. Después multiplica por 2,54 y tendrás los centímetros. ¦ Dividi il numero sopra per quello sotto. Per esempio 3/4 = 0,75 e 7/8 = 0,875. Poi moltiplica per 2,54 per avere i centimetri.
+1592|¿Cuántos cm son una yarda de tela? ¦ Quanti cm sono una iarda di stoffa?
+1593|Una yarda son 36 pulgadas, es decir, 91,44 cm. Media yarda son 45,72 cm. ¦ Una iarda è 36 pollici, cioè 91,44 cm. Mezza iarda è 45,72 cm.
+1594|¿Vas a convertir un margen de costura? Prueba nuestra [calculadora de margen de costura](1). ¦ Devi convertire un margine di cucitura? Prova il nostro [calcolatore del margine di cucitura](1).
+1595|Conversor de pulgadas a cm para costura ¦ Convertitore pollici in cm per il cucito
+1596|Convierte pulgadas a cm para costura, con fracciones como 5/8″, 3/8″ y 1/4″. También cm a pulgadas, un conversor de listas y una chuleta de fracciones. ¦ Converti pollici in cm per il cucito, con frazioni come 5/8″, 3/8″ e 1/4″. Anche cm in pollici, un convertitore di elenchi e una tabella delle frazioni.

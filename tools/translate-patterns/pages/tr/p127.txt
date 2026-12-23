@@ -1,0 +1,123 @@
+216|Unas buenas medidas son el primer paso para coser ropa que quede bien. Solo necesitas 10 minutos y una cinta métrica, y el método es el mismo para mujer, hombre y niños. Toma tus medidas una vez, apúntalas y ya podrás elegir tu talla en cualquier patrón. ¦ Prendere bene le misure è il primo passo per cucire capi che vestono bene. Bastano 10 minuti e un metro da sarta, e il metodo è lo stesso per donna, uomo e bambini. Prendi le misure una volta, segnale e sei pronta a scegliere la taglia in qualsiasi cartamodello.
+217|**Tiempo** 10 min ¦ **Tempo** 10 min
+96|**Nivel** Principiante ¦ **Livello** Principiante
+218|**Para** mujer, hombre y niños ¦ **Per** donna, uomo e bambini
+219|**Material** cinta métrica flexible ¦ **Strumenti** metro da sarta
+220|Qué necesitas ¦ Cosa ti serve
+221|Una cinta métrica flexible (no una metálica) ¦ Un metro da sarta morbido (non quello metallico)
+222|Un espejo o, mejor aún, alguien que te ayude ¦ Uno specchio o, meglio ancora, qualcuno che ti aiuti
+223|Papel y bolígrafo, o la página de notas de tu patrón ¦ Carta e penna, o la pagina delle note del cartamodello
+224|Ropa fina y ajustada, o ropa interior ¦ Vestiti leggeri e aderenti, oppure la biancheria
+225|**Las reglas de oro:** ponte recta y relajada, mantén la cinta horizontal en todo el contorno, ajustada pero sin apretar, y respira con normalidad. ¦ **Le regole d'oro:** stai dritta e rilassata, tieni il metro orizzontale tutto intorno, aderente ma non stretto, e respira normalmente.
+226|Las medidas principales ¦ Le misure principali
+227|Son las medidas que se usan en casi todas las tablas de tallas. Los números corresponden al dibujo de abajo. ¦ Sono le misure usate in quasi tutte le tabelle taglie. I numeri corrispondono al disegno qui sotto.
+228|Dónde medir el pecho, la cintura y la cadera ¦ Dove misurare seno o torace, vita e fianchi
+229|Pecho ¦ Seno / torace
+230|la parte más ancha ¦ punto più ampio
+231|Cintura ¦ Vita
+232|la parte más estrecha ¦ punto più stretto
+233|Cadera ¦ Fianchi
+234|lo más ancho del trasero ¦ il punto più ampio
+235|Estatura ¦ Statura
+236|Mide el contorno del cuerpo en cada línea de puntos, con la cinta horizontal. ¦ Misura il giro del corpo su ogni linea tratteggiata, tenendo il metro orizzontale.
+237|1. Pecho (mujer, hombre y niños) ¦ 1. Seno (donna) o torace (uomo e bambini)
+238|Mide el contorno por la parte más ancha del pecho, pasando la cinta por debajo de los brazos y sobre los omóplatos. Si eres mujer, ponte el sujetador que llevarás con la prenda, porque cambia esta medida. ¦ Misura il giro nel punto più ampio del seno o del torace, passando il metro sotto le braccia e sulle scapole. Per la donna: indossa il reggiseno che porterai con il capo, perché cambia questa misura.
+239|2. Cintura ¦ 2. Vita
+240|Mide el contorno de tu cintura natural: la parte más estrecha del torso, casi siempre justo por encima del ombligo. Si dudas, inclínate hacia un lado: el pliegue que se forma es tu cintura natural. No aguantes la respiración ni metas la tripa. ¦ Misura il giro della tua vita naturale: il punto più stretto del busto, di solito appena sopra l'ombelico. Se hai dubbi, piegati di lato: la piega che si forma è la vita naturale. Non trattenere il respiro e non tirare in dentro la pancia.
+241|3. Cadera ¦ 3. Fianchi (o bacino)
+242|Junta los pies y mide el contorno por la parte más ancha del trasero. Suele estar más abajo de lo que se piensa: unos 18–23 cm por debajo de la cintura en adultos. Comprueba en el espejo que la cinta queda horizontal por detrás. ¦ Unisci i piedi e misura il giro nel punto più ampio del sedere. Spesso è più in basso di quanto si pensi: circa 18–23 cm sotto la vita negli adulti. Controlla allo specchio che il metro resti orizzontale anche dietro.
+243|4. Estatura ¦ 4. Statura
+244|Ponte descalza con la espalda y los talones contra la pared. Coloca un objeto plano, como un libro, sobre la cabeza, marca la pared justo debajo y mide desde el suelo hasta la marca. La estatura te dice si los largos de un patrón te irán bien. ¦ Mettiti scalza con la schiena e i talloni contro il muro. Appoggia sulla testa un oggetto piatto, come un libro, segna il muro subito sotto e misura dal pavimento al segno. La statura ti dice se le lunghezze di un cartamodello vanno bene per te.
+245|Otras medidas para algunas prendas ¦ Altre misure per alcuni capi
+246|Algunos patrones piden alguna medida más. Solo las necesitas cuando el patrón las menciona: ¦ Alcuni cartamodelli chiedono qualche misura in più. Ti servono solo quando il cartamodello le indica:
+247|Medida ¦ Misura
+248|Cómo se toma ¦ Come si prende
+249|Sirve para ¦ A cosa serve
+250|Pecho alto ¦ Sopra seno
+251|El contorno del tórax, justo bajo las axilas y por encima del pecho ¦ Il giro del torace, alto sotto le ascelle e sopra il seno
+252|Elegir la talla en tops de mujer cuando la copa es grande ¦ Scegliere la taglia nei top da donna con una coppa più grande
+253|Entrepierna ¦ Interno gamba
+254|Desde la entrepierna hasta el suelo por el interior de la pierna, sin zapatos ¦ Dal cavallo al pavimento lungo l'interno della gamba, senza scarpe
+255|El largo de pantalones y shorts ¦ La lunghezza di pantaloni e shorts
+256|Cuello ¦ Collo
+257|El contorno de la base del cuello, con un dedo bajo la cinta ¦ Il giro della base del collo, con un dito sotto il metro
+258|Cuellos de camisa ¦ Colletti di camicia
+259|Largo de brazo ¦ Lunghezza braccio
+260|Desde el hombro, pasando por el codo ligeramente doblado, hasta el hueso de la muñeca ¦ Dalla punta della spalla, passando per il gomito leggermente piegato, fino all'osso del polso
+261|El largo de manga ¦ La lunghezza della manica
+262|Largo de talle espalda ¦ Lunghezza vita dietro
+263|Desde el hueso de la base del cuello, por la columna, hasta la cintura ¦ Dall'osso alla base del collo, lungo la schiena, fino alla vita
+264|Tops y vestidos con costura en la cintura ¦ Top e abiti con cucitura in vita
+265|Medir a mujeres, hombres y niños ¦ Misurare donna, uomo e bambini
+266|Medidas clave ¦ Misure chiave
+267|Conviene saber ¦ Da sapere
+268|Mujer ¦ Donna
+269|Pecho, cintura, cadera, estatura ¦ Seno, vita, fianchi, statura
+270|Mide el pecho con el sujetador que vas a llevar. La cadera suele ser el punto más ancho. ¦ Misura il seno con il reggiseno che indosserai. I fianchi sono di solito il punto più ampio.
+271|Hombre ¦ Uomo
+272|Pecho, cintura, cadera, estatura ¦ Torace, vita, fianchi, statura
+273|La cintura natural puede estar más alta que el sitio donde se lleva el pantalón. Mide donde indique el patrón. ¦ La vita naturale può essere più alta del punto in cui si portano i pantaloni. Misura dove indica il cartamodello.
+274|Niños ¦ Bambini
+275|Estatura, pecho, cintura, cadera ¦ Statura, torace, vita, fianchi
+276|Los niños crecen rápido: mide de nuevo antes de cada proyecto. En tallas infantiles, la estatura suele ser la guía principal. ¦ I bambini crescono in fretta: misura di nuovo prima di ogni progetto. Nelle taglie bambini la statura è spesso il riferimento principale.
+277|**Truco para medir a niños:** que sea rápido y divertido. Mide sobre ropa fina, con el niño quieto y los pies juntos, y comprueba cada número dos veces. ¦ **Trucco per misurare i bambini:** fallo in fretta e come un gioco. Misura sopra vestiti sottili, con il bambino fermo e i piedi uniti, e controlla ogni numero due volte.
+278|Errores frecuentes que conviene evitar ¦ Errori comuni da evitare
+279|**Apretar demasiado la cinta.** Debe caber un dedo por debajo. ¦ **Stringere troppo il metro.** Deve passarci sotto un dito.
+280|**Dejar que la cinta baje por detrás.** Usa un espejo o pide ayuda para mantenerla horizontal. ¦ **Lasciare che il metro scenda dietro.** Usa uno specchio o chiedi aiuto per tenerlo orizzontale.
+281|**Medir sobre ropa gruesa.** Un vaquero o un jersey pueden sumar varios centímetros. ¦ **Misurare sopra vestiti pesanti.** Jeans e maglioni possono aggiungere diversi centimetri.
+282|**Usar medidas antiguas.** El cuerpo cambia. Si han pasado unos meses, mide otra vez. ¦ **Usare misure vecchie.** Il corpo cambia. Se è passato qualche mese, misura di nuovo.
+283|**Medirte sentada o encorvada.** Ponte recta y relajada. ¦ **Misurarsi sedute o curve.** Stai dritta e rilassata.
+284|Apúntalas ¦ Segnale
+285|Guarda tus medidas en centímetros, con la fecha. Así, la próxima vez que elijas un patrón podrás ir directa a la tabla de tallas. Nuestra siguiente guía te enseña a usarlas: [cómo elegir la talla de un patrón de costura](1). ¦ Conserva le tue misure in centimetri, con la data. La prossima volta che scegli un cartamodello andrai dritta alla tabella taglie. La guida successiva ti mostra come usarle: [come scegliere la taglia del cartamodello](1).
+286|Medidas para pantalones y shorts ¦ Misure per pantaloni e shorts
+287|El pantalón es la prenda en la que unas pocas medidas extra más se notan. La cintura y la cadera deciden la talla, pero la **altura de tiro** decide si el pantalón queda cómodo o tira por delante y por detrás. ¦ I pantaloni sono il capo in cui poche misure in più fanno la differenza maggiore. Vita e fianchi decidono la taglia, ma l'**altezza del cavallo** decide se i pantaloni sono comodi o se tirano davanti e dietro.
+288|Cintura natural, en el costado ¦ Vita naturale, sul fianco
+289|Altura de tiro ¦ Altezza cavallo
+290|en vertical hasta el asiento ¦ in verticale fino alla sedia
+291|Silla dura y plana ¦ Sedia rigida e piatta
+292|espalda recta, pies apoyados ¦ schiena dritta, piedi a terra
+293|Siéntate en una silla dura y mide en vertical desde la cintura hasta el asiento. ¦ Siediti su una sedia rigida e misura in verticale dalla vita al piano della sedia.
+294|Qué cambia ¦ Cosa cambia
+295|Altura de tiro ¦ Altezza del cavallo
+296|Siéntate en una silla dura y plana. Mide por el costado, en vertical, desde la cintura natural hasta el asiento, con una regla si hace falta. ¦ Siediti su una sedia rigida e piatta. Misura sul fianco, in verticale, dalla vita naturale al piano della sedia, con un righello se serve.
+297|Que el pantalón se clave en la entrepierna o cuelgue ¦ Se i pantaloni tirano al cavallo o pendono
+298|Tiro total ¦ Giro cavallo totale
+299|Pasa la cinta entre las piernas, desde el centro de la cintura por delante hasta el centro por detrás. ¦ Passa il metro tra le gambe, dal centro della vita davanti al centro della vita dietro.
+300|Cómo encajan las curvas de tiro delantera y trasera ¦ Come vestono le curve del cavallo davanti e dietro
+301|Muslo ¦ Coscia
+302|El contorno de la parte más ancha del muslo, justo debajo de la entrepierna. ¦ Il giro nel punto più ampio della coscia, subito sotto il cavallo.
+303|Pantalones ajustados, leggings, shorts ¦ Pantaloni aderenti, leggings, shorts
+304|Rodilla y gemelo ¦ Ginocchio e polpaccio
+305|El contorno de la rodilla y de la parte más ancha del gemelo. ¦ Il giro del ginocchio e del punto più ampio del polpaccio.
+306|Pantalones pitillo y rectos, botas altas ¦ Pantaloni skinny e dritti, stivali alti
+307|Compara tu altura de tiro con la del patrón, si la indica, o con un pantalón que te quede bien: ponlo plano y mide por el costado desde el borde de la cinturilla hasta la costura de tiro. Si la diferencia pasa de 1,5 cm, merece la pena ajustarla en la línea de alargar o acortar, como explicamos en [cómo alargar o acortar un patrón de costura](1). ¦ Confronta la tua altezza cavallo con quella del cartamodello, se è indicata, oppure con un paio di pantaloni che ti sta bene: stendili in piano e misura sul fianco dal bordo del cinturino alla cucitura del cavallo. Se la differenza supera 1,5 cm conviene correggerla sulla linea per allungare o accorciare, come spieghiamo in [come allungare o accorciare un cartamodello](1).
+308|Cómo tomarte las medidas sola ¦ Come prendere le misure da sola
+309|**Átate una goma estrecha a la cintura** y deja que se coloque en tu cintura natural. Marca la cintura para el resto de medidas y puedes medir la cintura justo encima. ¦ **Lega un elastico stretto in vita** e lascia che si sistemi sulla vita naturale. Segna la vita per tutte le altre misure e puoi misurare la vita proprio lì sopra.
+310|**Ponte de lado frente al espejo** para el pecho y la cadera, así ves si la cinta está horizontal por detrás. ¦ **Mettiti di profilo allo specchio** per seno e fianchi, così vedi se il metro è orizzontale dietro.
+311|**Pellizca la cinta donde se juntan los extremos**, suelta el otro lado y lee el número en tus dedos. Si lees mientras sujetas la cinta alrededor del cuerpo, se mueve. ¦ **Pizzica il metro nel punto in cui si incontra**, poi lascia l'altra estremità e leggi il numero tra le dita. Se leggi mentre lo tieni intorno al corpo, si sposta.
+312|**Mide dos veces cada número.** Si las dos lecturas se diferencian en más de 1 cm, mide una tercera vez y quédate con el valor intermedio. ¦ **Misura ogni numero due volte.** Se le due letture differiscono di più di 1 cm, misura una terza volta e tieni il valore intermedio.
+313|**Para los largos** (talle espalda, entrepierna), ayúdate de la pared: pega un papel a la altura adecuada, haz una marca y mide desde el suelo o desde la marca. ¦ **Per le lunghezze** (vita dietro, interno gamba) usa il muro: attacca un foglio all'altezza giusta, fai un segno e misura dal pavimento o dal segno.
+314|Tu ficha de medidas ¦ La tua scheda delle misure
+315|Copia esta ficha en una libreta o imprime la página desde el navegador y rellénala. Escribe la fecha: mide de nuevo cada seis meses o antes de una prenda entallada. ¦ Copia questa scheda su un quaderno o stampa la pagina dal browser e compilala. Scrivi la data: misura di nuovo ogni sei mesi, o prima di un capo aderente.
+316|Se usa para ¦ Si usa per
+317|Tops, vestidos, chaquetas ¦ Top, abiti, giacche
+318|Tops, si tu copa es grande ¦ Top, se la coppa è grande
+319|Todo ¦ Tutto
+320|Pantalones, faldas, vestidos ¦ Pantaloni, gonne, abiti
+321|Largos ¦ Lunghezze
+322|Pantalones, shorts ¦ Pantaloni, shorts
+323|Largo de pantalón ¦ Lunghezza pantaloni
+324|Mangas ¦ Maniche
+325|Fecha ¦ Data
+326|**No añadas holgura por tu cuenta.** Apunta tus medidas reales, sin centímetros extra «por comodidad». El patrón ya incluye la holgura y, si sumas más, elegirás una talla demasiado grande. ¿Necesitas cambiar de unidad? Usa nuestro [conversor de pulgadas a cm](1), o deja que la [calculadora de tallas de patrones](2) encuentre tu talla con estos números. ¦ **Non aggiungere agio da sola.** Scrivi le misure reali del corpo, senza centimetri in più «per stare comoda». Il cartamodello comprende già l'agio e, se ne aggiungi altro, sceglierai una taglia troppo grande. Devi cambiare unità? Usa il nostro [convertitore pollici in cm](1), oppure lascia che il [calcolatore della taglia](2) trovi la tua taglia con questi numeri.
+78|Preguntas frecuentes ¦ Domande frequenti
+327|¿Mido en centímetros o en pulgadas? ¦ Misuro in centimetri o in pollici?
+328|Las dos valen, siempre que uses la misma unidad que la tabla de tallas. La mayoría de nuestras tablas están en centímetros. ¦ Vanno bene entrambi, purché tu usi la stessa unità della tabella taglie. Quasi tutte le nostre tabelle sono in centimetri.
+329|Mis medidas caen en tallas distintas. ¿Qué hago? ¦ Le mie misure cadono in taglie diverse. Che faccio?
+330|Es muy habitual. El patrón te dice qué medida importa más en esa prenda. En nuestra guía para elegir la talla explicamos cómo resolverlo. ¦ È molto comune. Il cartamodello ti dice quale misura conta di più per quel capo. Nella nostra guida alla scelta della taglia spieghiamo come fare.
+331|¿Puedo tomarme las medidas sola? ¦ Posso prendermi le misure da sola?
+332|Sí, con un espejo. Pecho, cintura y cadera son fáciles de medir sin ayuda. Para la estatura y las medidas de la espalda, con otra persona saldrán mucho más exactas. ¦ Sì, con uno specchio. Seno, vita e fianchi sono facili da misurare da sola. Per la statura e le misure della schiena, con l'aiuto di qualcuno il risultato è molto più preciso.
+333|¿Qué medidas del cuerpo necesito para coser? ¦ Quali misure del corpo servono per cucire?
+334|En la mayoría de los patrones bastan cuatro medidas: pecho, cintura, cadera y estatura. Los tops y vestidos se eligen por el pecho, las faldas por la cintura, y los pantalones por la cintura y la cadera. Añade las otras medidas (talle espalda, entrepierna, tiro, largo de brazo) solo cuando el patrón las pida. ¦ Per quasi tutti i cartamodelli bastano quattro misure: seno o torace, vita, fianchi e statura. Top e abiti si scelgono in base al seno, le gonne in base alla vita, i pantaloni in base a vita e fianchi. Aggiungi le altre misure (vita dietro, interno gamba, cavallo, lunghezza braccio) solo quando il cartamodello le chiede.
+335|¿Ya te has medido? [Ahora elige tu talla](1). ¦ Misure prese? [Ora scegli la tua taglia](1).
+336|Es muy habitual. El patrón te dice qué medida importa más en esa prenda. En nuestra guía para elegir la talla explicamos cómo resolverlo. ¦ È molto comune. Il cartamodello ti dice quale misura conta di più per quel capo. Nella nostra guida alla scelta della taglia spieghiamo come fare.

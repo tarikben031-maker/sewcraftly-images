@@ -1,0 +1,153 @@
+1353|Elige la prenda, la talla (mujer, hombre o niños) y tu tela. Obtienes la cantidad exacta de tela que comprar, un plan de corte, la lista de mercería y hasta el coste, en metros o en yardas. ¦ Scegli il capo, la taglia (donna, uomo o bambini) e la stoffa. Ottieni la quantità esatta di stoffa da comprare, il piano di taglio, la lista della merceria e perfino il costo, in metri o in iarde.
+1354|prendas ¦ capi
+1355|tallas: mujer, hombre, niños ¦ taglie: donna, uomo, bambini
+1356|tipos de tela ¦ tipi di stoffa
+1357|m · yd ¦ m · yd
+1358|cm o pulgadas, gratis ¦ cm o pollici, gratis
+1359|Elige la prenda ¦ Scegli il capo
+1360|Elige tu talla ¦ Scegli la taglia
+1361|Describe tu tela ¦ Descrivi la stoffa
+1362|Compra la cantidad indicada ¦ Compra la quantità indicata
+1363|En esta página ¦ In questa pagina
+1364|[Respuestas rápidas](1)[Cómo funciona](2)[Tabla de tela](3)[Ancho de la tela](4)[Encogimiento](5)[Rayas y pelo](6)[Yardas a metros](7)[Antes de comprar](8)[Preguntas](9) ¦ [Risposte rapide](1)[Come funziona](2)[Tabella stoffa](3)[Altezza stoffa](4)[Restringimento](5)[Righe e pelo](6)[Iarde in metri](7)[Prima di comprare](8)[Domande](9)
+1365|Respuestas rápidas ¦ Risposte rapide
+1366|¿Cuánta tela necesito? La talla M de un vistazo ¦ Quanta stoffa serve? La taglia M in sintesi
+1367|Tela de algodón, talla M de mujer (US 8–10), con encogimiento y márgenes incluidos. Toca una tarjeta para abrir la calculadora con esa prenda y cambiar la talla. ¦ Stoffa di cotone, taglia M da donna (US 8–10), con restringimento e margini compresi. Tocca una scheda per aprire il calcolatore con quel capo e cambiare taglia.
+1368|Vestido de manga corta ¦ Abito, maniche corte
+1371|Calcular mi talla → ¦ Calcola la mia taglia →
+1372|Vestido maxi, falda amplia ¦ Abito maxi, gonna ampia
+1375|Falda evasé ¦ Gonna svasata
+1377|Pantalón largo ¦ Pantaloni lunghi
+1378|Camisa de manga larga ¦ Camicia, maniche lunghe
+1380|Camiseta ¦ T-shirt
+1382|Chaqueta ¦ Giacca
+1383|Abrigo de manga larga ¦ Cappotto, maniche lunghe
+1386|El método ¦ Il metodo
+1387|Cómo funciona la calculadora de tela ¦ Come funziona il calcolatore stoffa
+1388|Los mismos pasos que harías en la mesa de corte, en un segundo. ¦ Gli stessi passaggi che faresti sul tavolo da taglio, in un secondo.
+1389|Hace lo mismo que harías tú en la mesa de corte, solo que más rápido. A partir de tus medidas estima el tamaño de cada pieza (delantero, espalda, mangas, cinturilla, cuello…) y las coloca sobre la tela doblada por la mitad, como piden casi todos los patrones. El largo de ese plan de corte es la cantidad base. ¦ Fa quello che faresti sul tavolo da taglio, solo più in fretta. Dalle tue misure stima la grandezza di ogni pezzo (davanti, dietro, maniche, cinturino, colletto…) e li dispone sulla stoffa piegata a metà, come chiede la maggior parte dei cartamodelli. La lunghezza di quel piano di taglio è la quantità di base.
+1390|Después suma lo que se suele olvidar: el encogimiento de tu tipo de tela, un 10 % para terciopelo, pana y estampados con sentido, una repetición del dibujo por fila de piezas en rayas y cuadros, un 5 % de margen de seguridad y 10 cm para enderezar los extremos. El total se redondea a los 10 cm siguientes, porque así cortan las tiendas. Abre _Cómo lo calculamos_ debajo del resultado para ver cada línea. ¦ Poi aggiunge quello che di solito si dimentica: il restringimento del tuo tipo di stoffa, il 10% per velluto, velluto a coste e fantasie a verso unico, una ripetizione del disegno per fila di pezzi con righe e quadri, il 5% di margine di sicurezza e 10 cm per pareggiare le estremità. Il totale si arrotonda ai 10 cm successivi, perché così tagliano i negozi. Apri _Come l'abbiamo calcolato_ sotto il risultato per vedere ogni voce.
+1391|**Conviene saber:** el resultado es una estimación para un diseño estándar. Si coses con un patrón, manda su propia tabla de tela, y la calculadora te sirve para comprobarla con tu talla o con otro ancho. ¦ **Da sapere:** il risultato è una stima per un modello standard. Se cuci con un cartamodello, vale prima la sua tabella della stoffa, e il calcolatore ti serve per verificarla con la tua taglia o con un'altra altezza.
+1392|Ejemplo · Camiseta, talla M, algodón de 150 cm ¦ Esempio · T-shirt, taglia M, cotone alto 150 cm
+1393|Plan de corte **92 cm** ¦ Piano di taglio **92 cm**
+1394|+ Encogimiento, algodón 4 % **4 cm** ¦ + Restringimento, cotone 4% **4 cm**
+1395|+ Margen de seguridad 5 % **5 cm** ¦ + Margine di sicurezza 5% **5 cm**
+1396|+ Enderezar los extremos **10 cm** ¦ + Pareggiare le estremità **10 cm**
+1397|= Tela que comprar (redondeada) **1,2 m** ¦ = Stoffa da comprare (arrotondata) **1,2 m**
+1398|Ver el vídeo: cómo usar la calculadora de tela gratis ¦ Guarda il video: come usare il calcolatore stoffa gratuito
+1399|Cómo usar la calculadora de tela gratis – vídeo de SewCraftly ¦ Come usare il calcolatore stoffa gratuito – video di SewCraftly
+1400|Cómo usar la calculadora de tela gratis ¦ Come usare il calcolatore stoffa gratuito
+1401|Vídeo guía · 0:50 ¦ Video guida · 0:50
+1402|Ver en YouTube ↗ ¦ Guarda su YouTube ↗
+1403|Tabla de tela ¦ Tabella stoffa
+1404|Tabla de cantidad de tela por talla ¦ Tabella della stoffa per taglia
+1405|¿Tienes prisa? Estas son las cantidades que da la calculadora para 13 prendas habituales en tallas de mujer XXS a 4XL, en algodón, con encogimiento y márgenes incluidos. ¿Coses para hombre o niños? Elige _Hombre_ o _Niños_ en el paso 2 de la calculadora. ¦ Hai poco tempo? Ecco le quantità che dà il calcolatore per 13 capi comuni nelle taglie donna XXS–4XL, in cotone, con restringimento e margini compresi. Cuci per uomo o bambini? Scegli _Uomo_ o _Bambini_ al passaggio 2 del calcolatore.
+1406|150 cm (58–60″) ¦ 150 cm (58–60″)
+1407|110–115 cm (44–45″) ¦ 110–115 cm (44–45″)
+1408|Tela de 150 cm de ancho ¦ Stoffa alta 150 cm
+1409|Tela necesaria con 150 cm de ancho ¦ Stoffa necessaria con altezza 150 cm
+1410|Vestido sin mangas, a la rodilla ¦ Abito senza maniche, al ginocchio
+1412|Vestido de manga corta ¦ Abito a maniche corte
+1418|Falda evasé, a la rodilla ¦ Gonna svasata, al ginocchio
+1421|Pantalón de pierna ancha ¦ Pantaloni a gamba larga
+1428|Camiseta de manga corta ¦ T-shirt, maniche corte
+1429|Chaqueta de manga larga ¦ Giacca, maniche lunghe
+1431|Mono sin mangas ¦ Tuta intera, senza maniche
+1434|Chaleco abotonado ¦ Gilet con bottoni
+1439|Tela de 110–115 cm de ancho ¦ Stoffa alta 110–115 cm
+1440|Tela necesaria con 115 cm de ancho ¦ Stoffa necessaria con altezza 115 cm
+1444|Usa una tela más ancha ¦ Usa una stoffa più alta
+1455|¿Ves los saltos? Aparecen cuando dos piezas dejan de caber una al lado de la otra y hay que poner una debajo. Por eso una talla mayor o una tela más estrecha puede pedir de golpe 70 cm más. Donde la tabla dice _Usa una tela más ancha_, la pieza más ancha ya no cabe en una tela de 115 cm doblada por la mitad: elige 140 o 150 cm para esa talla. ¦ Noti i salti? Succedono quando due pezzi non stanno più uno accanto all'altro e uno deve scendere sotto. Per questo una taglia più grande o una stoffa più stretta può richiedere all'improvviso 70 cm in più. Dove la tabella dice _Usa una stoffa più alta_, il pezzo più largo non sta più in una stoffa da 115 cm piegata a metà: per quella taglia scegli 140 o 150 cm.
+1456|Ancho de la tela ¦ Altezza della stoffa
+1457|Por qué el ancho de la tela lo cambia todo ¦ Perché l'altezza della stoffa cambia tutto
+1458|La mayoría de las prendas se cortan con la tela doblada por la mitad a lo largo. En una tela ancha, delantero y espalda caben juntos, así que necesitas más o menos un largo de prenda más las mangas. En una tela estrecha van uno detrás del otro y hacen falta casi dos largos. Por eso, para el mismo vestido, una tela de 115 cm suele pedir un 30–50 % más que una de 150 cm. ¦ Quasi tutti i capi si tagliano con la stoffa piegata a metà nel senso della lunghezza. Su una stoffa alta, davanti e dietro stanno uno accanto all'altro, quindi serve circa una lunghezza del capo più le maniche. Su una stoffa stretta vanno uno dopo l'altro e servono quasi due lunghezze. Per questo, per lo stesso abito, una stoffa da 115 cm richiede spesso il 30–50% in più di una da 150 cm.
+1459|**90 cm**_36″_ ¦ **90 cm**_36″_
+1460|**Típico de:** algunas sedas, telas vintage, entretelas ¦ **Tipica di:** alcune sete, stoffe vintage, fliselina
+1461|**Ideal para:** piezas pequeñas, forros ¦ **Ideale per:** pezzi piccoli, fodere
+1462|**110–115 cm**_44–45″_ ¦ **110–115 cm**_44–45″_
+1463|**Típico de:** algodón de patchwork, algunas viscosas, popelina ¦ **Tipica di:** cotone da patchwork, alcune viscose, popeline
+1464|**Ideal para:** faldas, tops, ropa infantil ¦ **Ideale per:** gonne, top, capi per bambini
+1465|**137–140 cm**_54″_ ¦ **137–140 cm**_54″_
+1466|**Típico de:** lino, telas de decoración, paño de traje ¦ **Tipica di:** lino, stoffe d'arredo, tessuto da completo
+1467|**Ideal para:** pantalones, chaquetas, vestidos ¦ **Ideale per:** pantaloni, giacche, abiti
+1468|**147–152 cm**_58–60″ · la que más cunde_ ¦ **147–152 cm**_58–60″ · la più conveniente_
+1469|**Típico de:** algodón de confección, viscosa, vaquero, casi todo el punto ¦ **Tipica di:** cotone per abbigliamento, viscosa, denim, quasi tutta la maglina
+1470|**Ideal para:** casi todo ¦ **Ideale per:** quasi tutto
+1471|**Más de 152 cm**_60″ +_ ¦ **Oltre 152 cm**_60″ +_
+1472|**Típico de:** algunos jerséis y polares (punto tubular) ¦ **Tipica di:** alcuni jersey e pile (maglina tubolare)
+1473|**Ideal para:** vestidos, ropa de estar en casa ¦ **Ideale per:** abiti, capi da casa
+1474|Encogimiento ¦ Restringimento
+1475|¿Cuánto encoge la tela? ¦ Quanto si restringe la stoffa?
+1476|El encogimiento es el motivo más habitual de quedarse sin tela. La calculadora suma estas cantidades sola cuando eliges el tipo de tela. ¦ Il restringimento è il motivo più comune per cui la stoffa non basta. Il calcolatore aggiunge queste quantità da solo quando scegli il tipo di stoffa.
+1477|Algodón, popelina, algodón de patchwork<small>Lava y usa la secadora antes de cortar</small> ¦ Cotone, popeline, cotone da patchwork<small>Lava e asciuga in asciugatrice prima di tagliare</small>
+1478|Lino<small>Lávalo dos veces si lo quieres suave</small> ¦ Lino<small>Lavalo due volte se lo vuoi morbido</small>
+1479|Viscosa / rayón<small>Lava en frío, seca en plano</small> ¦ Viscosa / rayon<small>Lava a freddo, asciuga in piano</small>
+1480|Vaquero, sarga<small>Lava una vez en caliente para fijar el tamaño</small> ¦ Denim, saia<small>Lava una volta a caldo per fissare la misura</small>
+1481|Lana<small>Vaporízala en vez de lavarla</small> ¦ Lana<small>Vaporizzala invece di lavarla</small>
+1482|Jersey / punto<small>Puede encoger más de largo que de ancho</small> ¦ Jersey / maglina<small>Può restringersi più in lunghezza che in larghezza</small>
+1483|Seda, satén<small>Lava antes a mano un cuadradito de prueba</small> ¦ Seta, raso<small>Lava prima a mano un quadratino di prova</small>
+1484|Poliéster, sintéticos<small>El lavado previo es opcional</small> ¦ Poliestere, sintetici<small>Il prelavaggio è facoltativo</small>
+1485|Telas especiales ¦ Stoffe particolari
+1486|Rayas, cuadros y telas con pelo ¦ Righe, quadri e stoffe con pelo
+1487|Pelo y estampados con sentido ¦ Pelo e fantasie a verso unico
+1488|El terciopelo, la pana, el pelo sintético y los estampados con sentido obligan a poner todas las piezas en la misma dirección, así que no se pueden girar para encajar mejor. Marca «Estampado con sentido o pelo» y se suma un 10 %. ¦ Velluto, velluto a coste, pelliccia sintetica e fantasie a verso unico vogliono tutti i pezzi nella stessa direzione, quindi non si possono girare per incastrarli meglio. Spunta «Fantasia a verso unico o pelo» e si aggiunge il 10%.
+1489|+1 repetición por fila ¦ +1 ripetizione per fila
+1490|Rayas y cuadros ¦ Righe e quadri
+1491|Mide la repetición (la distancia hasta que el dibujo vuelve a empezar) y escríbela: se suma una repetición por cada fila de piezas, para que las líneas casen en las costuras laterales. ¦ Misura la ripetizione (la distanza prima che il disegno ricominci) e inseriscila: si aggiunge una ripetizione per ogni fila di pezzi, così le linee combaciano sui fianchi.
+1492|Conversión ¦ Conversione
+1493|De yardas a metros de tela ¦ Da iarde a metri di stoffa
+1494|En Estados Unidos la tela se vende por yardas y en casi todo el resto del mundo, por metros. Cambia las unidades arriba en la calculadora o usa esta lista rápida. ¿Otras conversiones mientras coses? Prueba el [conversor de pulgadas a cm](1). ¦ Negli Stati Uniti la stoffa si vende a iarde, quasi ovunque nel resto del mondo a metri. Cambia le unità in alto nel calcolatore, o usa questo elenco rapido. Altre conversioni mentre cuci? Prova il [convertitore pollici in cm](1).
+1495|Lista ¦ Promemoria
+1496|Antes de ir a la tienda de telas ¦ Prima di andare al negozio di stoffe
+1497|Mídete primero ¦ Prima misurati
+1498|Una tabla de tallas es un punto de partida; tus números son mejores. Mira [cómo tomar tus medidas](1). ¦ Una tabella taglie è un punto di partenza; i tuoi numeri sono meglio. Vedi [come prendere le misure](1).
+1499|Comprueba el largo ¦ Controlla la lunghezza
+1500|¿Más alta o más baja que la media? Cambia el largo terminado en el paso 2 o lee [cómo alargar o acortar un patrón](1). ¦ Più alta o più bassa della media? Cambia la lunghezza finita al passaggio 2, o leggi [come allungare o accorciare un cartamodello](1).
+1501|Compra todo de la misma pieza ¦ Compra tutto dallo stesso rotolo
+1502|Dos cortes de piezas distintas pueden tener un color algo diferente. ¦ Due tagli da rotoli diversi possono avere un colore leggermente diverso.
+1503|Lleva la lista de mercería ¦ Porta la lista della merceria
+1504|Toca _Imprimir / PDF_ o _Copiar_ debajo del resultado y tendrás la cremallera, los botones y la entretela en una hoja. ¦ Tocca _Stampa / PDF_ o _Copia_ sotto il risultato e hai cerniera, bottoni e fliselina in una pagina.
+1505|¿No sabes qué talla coser? ¦ Non sai quale taglia cucire?
+1506|La [calculadora de tallas de patrones](1) te lo dice en un minuto. ¦ Il [calcolatore della taglia](1) te lo dice in un minuto.
+1507|¿Todavía eliges la tela? ¦ Devi ancora scegliere la stoffa?
+1508|Nuestra guía de [cómo elegir la tela](1) explica la caída, el peso y la elasticidad. ¦ La nostra guida su [come scegliere la stoffa](1) parla di caduta, peso ed elasticità.
+1509|Preguntas sobre la cantidad de tela ¦ Domande sulla quantità di stoffa
+1510|¿Cuánta tela necesito para un vestido? ¦ Quanta stoffa serve per un abito?
+1511|Un vestido de manga corta a la rodilla en talla M gasta unos 1,6 m de tela de 150 cm, o unos 1,8 m de tela de 110–115 cm. Un vestido maxi con falda amplia necesita entre 2 y 4 m según tu talla y el ancho de la tela. Elige el vestido en la calculadora para ver la cantidad de tu talla. ¦ Un abito al ginocchio a maniche corte in taglia M vuole circa 1,6 m di stoffa alta 150 cm, o circa 1,8 m di stoffa alta 110–115 cm. Un abito maxi con gonna ampia ne vuole da 2 a 4 m, a seconda della taglia e dell'altezza. Scegli l'abito nel calcolatore per vedere la quantità della tua taglia.
+1512|¿Cuánta tela necesito para un pantalón? ¦ Quanta stoffa serve per i pantaloni?
+1513|Un pantalón largo necesita entre 1,6 y 1,8 m de tela de 150 cm en tallas XXS a L, y entre 2,5 y 2,8 m de tela de 115 cm. El de pierna ancha gasta más porque cada pernera es más ancha: calcula unos 2,5 m incluso en tela ancha. ¦ Un paio di pantaloni lunghi vuole 1,6–1,8 m di stoffa alta 150 cm nelle taglie XXS–L, e 2,5–2,8 m di stoffa alta 115 cm. Quelli a gamba larga ne vogliono di più perché ogni gamba è più ampia: calcola circa 2,5 m anche su una stoffa alta.
+1514|¿Cuántos metros de tela necesito para una falda? ¦ Quanti metri di stoffa servono per una gonna?
+1515|Una falda evasé a la rodilla gasta unos 1,6 m de tela de 150 cm y unos 2 m de tela de 115 cm. Una recta necesita algo menos; una fruncida o de capa, más: para esa usa la [calculadora de falda de capa](1). ¦ Una gonna svasata al ginocchio vuole circa 1,6 m di stoffa alta 150 cm e circa 2 m di stoffa alta 115 cm. Una gonna dritta ne vuole un po' meno; una arricciata o a ruota di più: per quella usa il [calcolatore gonna a ruota](1).
+1516|¿Cuánta tela necesito para una camisa o blusa? ¦ Quanta stoffa serve per una camicia o una blusa?
+1517|Una camisa de manga larga en talla M necesita unos 1,8 m de tela de 150 cm y unos 2,5 m de tela de 115 cm. Con manga corta, un poco menos. ¦ Una camicia a maniche lunghe in taglia M vuole circa 1,8 m di stoffa alta 150 cm e circa 2,5 m di stoffa alta 115 cm. Con le maniche corte un po' meno.
+1518|¿Cuánta tela necesito para un abrigo o un chaleco? ¦ Quanta stoffa serve per un cappotto o un gilet?
+1519|Un abrigo de manga larga en talla M de mujer gasta unos 2,2 m de tela de 150 cm, o unos 3,3 m de tela de 110–115 cm. Un chaleco abotonado es mucho más pequeño: unos 0,9 m de tela de 150 cm, o 1,7 m de tela de 115 cm. Marca «Calcular también el forro» para saber cuánto forro necesitas. ¦ Un cappotto a maniche lunghe in taglia M da donna vuole circa 2,2 m di stoffa alta 150 cm, o circa 3,3 m di stoffa alta 110–115 cm. Un gilet con bottoni è molto più piccolo: circa 0,9 m di stoffa alta 150 cm, o 1,7 m di stoffa alta 115 cm. Spunta «Calcola anche la fodera» per avere anche la quantità di fodera.
+1520|¿Compro tela de más? ¦ Devo comprare stoffa in più?
+1521|Sí, un poco. La calculadora ya suma el encogimiento de tu tela, un 5 % de margen de seguridad y 10 cm para enderezar los extremos, y redondea a los 10 cm siguientes. Para rayas, cuadros y telas con pelo, añade más con las opciones del paso 3. ¦ Sì, un po'. Il calcolatore aggiunge già il restringimento della stoffa scelta, il 5% di margine di sicurezza e 10 cm per pareggiare le estremità, poi arrotonda ai 10 cm successivi. Per righe, quadri e stoffe con pelo aggiungi di più con le opzioni al passaggio 3.
+1522|¿Qué ancho de tela me conviene? ¦ Quale altezza di stoffa conviene?
+1523|Para ropa, la tela de 140–150 cm es la que más cunde: delantero y espalda suelen caber juntos, así que necesitas más o menos un largo de prenda más las mangas. El algodón de patchwork suele medir solo 110–115 cm, y eso puede suponer un 30–50 % más de tela. ¦ Per i vestiti la stoffa alta 140–150 cm è la più conveniente: davanti e dietro di solito stanno affiancati, quindi serve circa una lunghezza del capo più le maniche. Il cotone da patchwork è spesso alto solo 110–115 cm, e può voler dire il 30–50% di stoffa in più.
+1524|¿La tela encoge al lavarla? ¦ La stoffa si restringe al lavaggio?
+1525|La mayoría de las telas naturales, sí. El algodón encoge un 3–5 %, el lino y la viscosa un 5–8 %, y el poliéster casi nada. Lava la tela igual que lavarás la prenda terminada y después corta. Si la tuya ya está lavada, elige esa opción y la calculadora no suma el encogimiento. ¦ Quasi tutte le stoffe naturali sì. Il cotone si restringe del 3–5%, lino e viscosa del 5–8%, il poliestere quasi per niente. Lava la stoffa come laverai il capo finito, poi taglia. Se la tua è già lavata, scegli quell'opzione e il calcolatore non aggiunge il restringimento.
+1526|¿Puedo usar la calculadora para ropa de hombre o de niños? ¦ Posso usare il calcolatore per capi da uomo o da bambini?
+1527|Sí. En el paso 2 cambia entre Mujer (XXS–4XL), Hombre (XS–3XL) y Niños (2 a 14 años). El largo terminado se adapta a la talla que elijas, y también puedes usar «Mis medidas» y escribir el pecho, la cintura, la cadera y el largo de cualquier persona. ¦ Sì. Al passaggio 2 scegli tra Donna (XXS–4XL), Uomo (XS–3XL) e Bambini (2–14 anni). La lunghezza finita si adatta alla taglia scelta, e puoi sempre usare «Le mie misure» per inserire torace, vita, fianchi e lunghezza di chiunque.
+1528|¿Lista para coser? Mira nuestros patrones de costura PDF gratis y aprende [cómo imprimir y montar un patrón PDF](1). ¦ Pronta a cucire? Sfoglia i nostri cartamodelli PDF gratuiti e impara [come stampare e assemblare un cartamodello PDF](1).
+1529|Un abrigo de manga larga en talla M de mujer gasta unos 2,2 m de tela de 150 cm, o unos 3,3 m de tela de 110–115 cm. Un chaleco abotonado es mucho más pequeño: unos 0,9 m de tela de 150 cm, o 1,7 m de tela de 115 cm. ¦ Un cappotto a maniche lunghe in taglia M da donna vuole circa 2,2 m di stoffa alta 150 cm, o circa 3,3 m di stoffa alta 110–115 cm. Un gilet con bottoni è molto più piccolo: circa 0,9 m di stoffa alta 150 cm, o 1,7 m di stoffa alta 115 cm.
+1530|Calculadora de tela ¦ Calcolatore stoffa
+1531|Calculadora de tela gratis para costura: elige la prenda, la talla y la tela y obtén los metros que comprar, un plan de corte, la lista de mercería y el coste. ¦ Calcolatore stoffa gratuito per il cucito: scegli capo, taglia e stoffa e ottieni i metri da comprare, il piano di taglio, la lista della merceria e il costo.
+1532|Vestidos, faldas, pantalones, shorts, monos, camisas, camisetas, chaquetas, chalecos y abrigos ¦ Abiti, gonne, pantaloni, shorts, tute, camicie, t-shirt, giacche, gilet e cappotti
+1533|Mujer XXS–4XL, hombre XS–3XL y niños 2–14 años, o medidas propias ¦ Donna XXS–4XL, uomo XS–3XL e bambini 2–14 anni, o misure personali
+1534|Metros o yardas ¦ Metri o iarde
+1535|Plan de corte y medidas de las piezas ¦ Piano di taglio e misure dei pezzi
+1536|Encogimiento por tipo de tela, pelo y repetición del dibujo ¦ Restringimento per tipo di stoffa, pelo e ripetizione del disegno
+1537|Cantidad de forro ¦ Quantità di fodera
+1538|Lista de mercería ¦ Lista della merceria
+1539|Coste estimado ¦ Costo stimato
+1540|Lista de la compra en PDF para imprimir ¦ Lista della spesa in PDF da stampare
+1541|Cómo calcular cuánta tela necesitas ¦ Come calcolare quanta stoffa serve
+1542|Elige la prenda, la forma y las mangas. ¦ Scegli il capo, la linea e le maniche.
+1543|Escribe tu talla ¦ Inserisci la taglia
+1544|Elige una talla de mujer (XXS–4XL), hombre (XS–3XL) o niños (2–14 años), o escribe tu pecho, cintura, cadera y el largo terminado. ¦ Scegli una taglia da donna (XXS–4XL), uomo (XS–3XL) o bambini (2–14 anni), oppure inserisci seno, vita, fianchi e lunghezza finita.
+1545|Elige el ancho y el tipo de tela y marca pelo, repetición o forro si hace falta. ¦ Scegli altezza e tipo di stoffa e spunta pelo, ripetizione o fodera se servono.
+1546|Compra la cantidad redondeada e imprime la lista de mercería para la tienda. ¦ Compra la quantità arrotondata e stampa la lista della merceria per il negozio.
+1547|Calculadora de tela gratis: ¿cuánta tela necesito? ¦ Calcolatore stoffa gratuito: quanta stoffa mi serve?
+1548|Cómo usar la calculadora de tela gratis de SewCraftly: elige la prenda, tu talla y tu tela y verás cuánta tela comprar, con plan de corte, lista de mercería y coste. ¦ Come usare il calcolatore stoffa gratuito di SewCraftly: scegli il capo, la taglia e la stoffa e vedi quanta stoffa comprare, con piano di taglio, lista della merceria e costo.

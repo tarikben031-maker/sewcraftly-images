@@ -1,0 +1,68 @@
+1285|Escribe tu cintura y el largo que quieres, y esta calculadora gratis de falda de capa te da el radio de cintura que tienes que cortar, el radio del bajo, cuánta tela comprar y un plan de corte para el ancho de tu tela. Sirve para falda de capa entera, 3/4, media capa y cuarto de capa, en centímetros o pulgadas. ¦ Inserisci il giro vita e la lunghezza che vuoi: questo calcolatore gratuito per la gonna a ruota ti dà il raggio della vita da tagliare, il raggio dell'orlo, quanta stoffa comprare e il piano di taglio per la tua altezza di stoffa. Funziona per ruota intera, 3/4, mezza ruota e un quarto di ruota, in centimetri o pollici.
+1286|**Tiempo** 1 min ¦ **Tempo** 1 min
+1287|**Necesitas** cintura y largo ¦ **Ti servono** vita e lunghezza
+1288|**En resumen:** elige el tipo de falda → escribe tu cintura y el largo → elige el ancho de tu tela → corta la cintura con el radio indicado y el bajo con el radio exterior. ¦ **In breve:** scegli il tipo di gonna → inserisci vita e lunghezza → scegli l'altezza della stoffa → taglia la vita al raggio indicato e l'orlo al raggio esterno.
+1289|Cómo usar la calculadora de falda de capa ¦ Come usare il calcolatore per la gonna a ruota
+1290|**Elige el tipo de falda:** capa entera para el máximo vuelo, media capa para una caída más suave, cuarto de capa para una línea evasé. ¦ **Scegli il tipo di gonna:** ruota intera per il massimo volume, mezza ruota per una svasatura più morbida, un quarto di ruota per una linea ad A.
+1291|**Mide tu cintura** donde irá la falda (cintura alta o natural). ¿No sabes cómo? Mira [cómo tomar tus medidas](1). ¦ **Misura la vita** dove cadrà la gonna (vita alta o naturale). Non sai come? Vedi [come prendere le misure](1).
+1292|**Escribe el largo terminado**, de la cintura al bajo. ¦ **Inserisci la lunghezza finita**, dalla vita all'orlo.
+1293|**Elige el ancho de tu tela.** La calculadora busca el mejor corte: en una pieza, en dos o en cuatro. ¦ **Scegli l'altezza della stoffa.** Il calcolatore trova il taglio migliore: in un pezzo, in due o in quattro.
+1294|**Abre «Márgenes, dobladillo, holgura, cinturilla»** si quieres cambiar los valores (1,5 cm de costura, 2 cm de dobladillo, un poco de holgura en la cintura) o quitar la cinturilla. ¦ **Apri «Margini, orlo, agio, cinturino»** se vuoi cambiare i valori (1,5 cm di cucitura, 2 cm di orlo, un po' di agio in vita) o togliere il cinturino.
+1295|**Copia o imprime el resultado** y llévalo a la mesa de corte. ¦ **Copia o stampa il risultato** e portalo al tavolo da taglio.
+1296|¿Capa entera, 3/4, media o cuarto? ¦ Ruota intera, 3/4, mezza o un quarto?
+1297|El tipo cambia el vuelo de la falda y la tela que necesita. Cuanto más vuelo, menor es el radio de cintura y más tela hace falta. ¦ Il tipo cambia l'ampiezza della gonna e la stoffa necessaria. Più la gonna è ampia, più piccolo è il raggio della vita e più stoffa serve.
+1298|Efecto ¦ Effetto
+1299|Capa entera ¦ Ruota intera
+1300|Mucho vuelo, gira, mucha caída ¦ Molto ampia, volteggia, tanta caduta
+1301|La que más ¦ La quantità maggiore
+1302|3/4 de capa ¦ 3/4 di ruota
+1303|Con vuelo, pero menos volumen en la cadera ¦ Ampia, ma con meno volume sui fianchi
+1304|Bastante ¦ Parecchia
+1305|Media capa ¦ Mezza ruota
+1306|Vuelo suave, fácil de llevar a diario ¦ Svasatura morbida, facile da portare ogni giorno
+1307|Más o menos la mitad ¦ Circa la metà
+1308|Cuarto de capa ¦ Un quarto di ruota
+1309|Evasé suave, pegada a la cadera ¦ Leggermente ad A, vicina ai fianchi
+1310|La que menos ¦ La quantità minore
+1311|La fórmula de la falda de capa ¦ La formula della gonna a ruota
+1312|Una falda de capa es un anillo de tela. El borde interior debe medir lo mismo que tu cintura, así que el radio de cintura sale de la fórmula del círculo: circunferencia = 2 × π × radio. La calculadora lo hace por ti, pero estas son las cuentas: ¦ Una gonna a ruota è un anello di stoffa. Il bordo interno deve essere lungo quanto la tua vita, quindi il raggio si ricava dalla formula del cerchio: circonferenza = 2 × π × raggio. Il calcolatore lo fa per te, ma ecco i conti:
+1313|Tipo de falda ¦ Tipo di gonna
+1314|Radio de cintura ¦ Raggio della vita
+1315|Radio del bajo ¦ Raggio dell'orlo
+1316|cintura ÷ 6,28 ¦ vita ÷ 6,28
+1317|radio de cintura + largo + dobladillo ¦ raggio della vita + lunghezza + orlo
+1318|cintura ÷ 4,71 ¦ vita ÷ 4,71
+1319|cintura ÷ 3,14 ¦ vita ÷ 3,14
+1320|cintura ÷ 1,57 ¦ vita ÷ 1,57
+1321|Ejemplo: falda de capa entera, cintura de 72 cm ¦ Esempio: gonna a ruota intera, vita 72 cm
+1322|Cintura de 72 cm + 1 cm de holgura = 73 cm. Radio de cintura = 73 ÷ 6,28 = 11,6 cm. Quita el margen de costura de 1,5 cm y corta la cintura a **10,1 cm** del centro. Para una falda de 55 cm con 2 cm de dobladillo, el radio exterior es 11,6 + 55 + 2 = **68,6 cm**. En una tela de 150 cm el círculo entero cabe en una pieza, así que necesitas más o menos **1,4 m**. ¦ Vita 72 cm + 1 cm di agio = 73 cm. Raggio della vita = 73 ÷ 6,28 = 11,6 cm. Togli il margine di cucitura di 1,5 cm e taglia la vita a **10,1 cm** dal centro. Per una gonna di 55 cm con 2 cm di orlo, il raggio esterno è 11,6 + 55 + 2 = **68,6 cm**. Su una stoffa alta 150 cm il cerchio intero sta in un pezzo, quindi ti serve circa **1,4 m**.
+1323|El mismo cálculo con 70 cm de cintura ¦ Lo stesso calcolo con 70 cm di vita
+1324|Falda de capa entera para una cintura de 70 cm: suma 1 cm de holgura y tienes 71 cm. Radio de cintura = 71 ÷ 6,28 = 11,3 cm. Quita 1,5 cm de margen de costura y corta la cintura a 9,8 cm del centro. Para una falda de 55 cm con 2 cm de dobladillo, el radio exterior es 11,3 + 55 + 2 = 68,3 cm, así que el círculo mide 136,6 cm de lado a lado. En una tela de 150 cm de ancho cabe en una pieza: compra 1,4 m y un poco más para la cinturilla. ¦ Gonna a ruota intera per una vita di 70 cm: aggiungi 1 cm di agio e ottieni 71 cm. Raggio della vita = 71 ÷ 6,28 = 11,3 cm. Togli 1,5 cm di margine di cucitura e taglia la vita a 9,8 cm dal centro. Per una gonna di 55 cm con 2 cm di orlo, il raggio esterno è 11,3 + 55 + 2 = 68,3 cm, quindi il cerchio misura 136,6 cm. Su una stoffa alta 150 cm sta in un pezzo: compra circa 1,4 m, più un po' per il cinturino.
+1325|Cuando tengas los números, cose la versión con más vuelo de nuestro [patrón de falda de capa para niña](1) gratis, o calcula la tela de cualquier otra prenda con la [calculadora de tela](2). ¦ Quando hai i numeri, cuci la versione che volteggia del nostro [cartamodello gonna a ruota bambina](1) gratuito, oppure calcola la stoffa per qualsiasi altro capo con il [calcolatore stoffa](2).
+1326|¿Cuánta tela para una falda de capa? ¦ Quanta stoffa per una gonna a ruota?
+1327|Estas son estimaciones rápidas para una cintura de unos 71 cm y tela de 150 cm de ancho. Usa la calculadora para tus números exactos: unos centímetros más de largo o de ancho de tela pueden cambiar el corte. ¦ Ecco delle stime veloci per una vita di circa 71 cm e una stoffa alta 150 cm. Usa il calcolatore per i tuoi numeri esatti: qualche centimetro in più di lunghezza o di altezza può cambiare il piano di taglio.
+1328|45 cm (sobre la rodilla) ¦ 45 cm (sopra il ginocchio)
+1329|60 cm (rodilla) ¦ 60 cm (ginocchio)
+1330|75 cm (midi) ¦ 75 cm (midi)
+1331|**¿Por qué una capa entera más larga pasa a casi 4 metros?** Cuando el círculo es más ancho que la tela, hay que cortarlo en dos mitades, una detrás de otra. Eso duplica el largo que necesitas. Una tela más ancha o una media capa ahorran mucha tela. ¦ **Perché una ruota intera più lunga arriva a quasi 4 metri?** Quando il cerchio è più largo della stoffa, va tagliato in due metà, una dopo l'altra. Così la lunghezza necessaria raddoppia. Una stoffa più alta o una mezza ruota fanno risparmiare molta stoffa.
+1332|Consejos para una falda de capa perfecta ¦ Consigli per una gonna a ruota perfetta
+1333|**Déjala colgada 24 horas** antes de hacer el bajo. Las partes al bies del círculo ceden y el bajo cae desigual. Cuelga la falda y después iguala el bajo. ¦ **Lasciala appesa 24 ore** prima di fare l'orlo. Le parti in sbieco del cerchio cedono e l'orlo scende in modo irregolare. Appendi la gonna, poi pareggia l'orlo.
+1334|**Haz un dobladillo estrecho:** un bajo curvo no se deja doblar mucho. Un dobladillo enrollado de 6 a 12 mm o un bies es lo que mejor queda. ¦ **Fai un orlo stretto:** un orlo curvo non si lascia piegare molto. Un orlo arrotolato di 6–12 mm o uno sbieco funzionano meglio.
+1335|**Haz una costura de sostén en la cintura** nada más cortar, para que la curva no se deforme. ¦ **Fai una cucitura di sostegno in vita** subito dopo il taglio, così la curva non si deforma.
+1336|**Elige una tela con caída** para que gire (viscosa, crepé, algodón fino) o una con más cuerpo para dar volumen (popelina, tafetán). Mira [cómo elegir la tela](1). ¦ **Scegli una stoffa con caduta** per il movimento (viscosa, crêpe, cotone leggero) o una più sostenuta per il volume (popeline, taffetà). Vedi [come scegliere la stoffa](1).
+1337|**Los estampados con sentido y las telas con pelo** quedan del revés en parte de una capa entera. Córtala en varias piezas para que el dibujo vaya derecho y compra más tela. ¦ **Le fantasie a verso unico e le stoffe con pelo** risultano al contrario su parte di una ruota intera. Tagliala in più pezzi perché il disegno resti dritto e compra più stoffa.
+1338|¿Prefieres un patrón ya hecho? ¦ Vuoi un cartamodello già pronto?
+1339|Prueba nuestro [patrón gratis de falda de capa para niña](1), con archivos A4 y US Letter para imprimir e instrucciones paso a paso. ¦ Prova il nostro [cartamodello gratuito gonna a ruota bambina](1), con file A4 e US Letter da stampare e istruzioni passo dopo passo.
+1340|¿Cómo se calcula el radio de una falda de capa? ¦ Come si calcola il raggio di una gonna a ruota?
+1341|Divide tu cintura entre 6,28 (2 × π) para una capa entera, entre 3,14 para media capa y entre 1,57 para un cuarto. Suma el largo de la falda y el dobladillo y tendrás el radio exterior. ¦ Dividi il giro vita per 6,28 (2 × π) per una ruota intera, per 3,14 per mezza ruota e per 1,57 per un quarto. Poi aggiungi la lunghezza della gonna e l'orlo per ottenere il raggio esterno.
+1342|¿Cuánta tela necesito para una falda de capa? ¦ Quanta stoffa mi serve per una gonna a ruota?
+1343|Depende de tu cintura, del largo y del ancho de la tela. Una falda de capa entera hasta la rodilla para una cintura de 71 cm necesita unos 1,6 m de tela de 150 cm. Con largo midi hacen falta casi 4 m, porque el círculo ya no cabe a lo ancho. ¦ Dipende dalla vita, dalla lunghezza e dall'altezza della stoffa. Una gonna a ruota intera al ginocchio per una vita di 71 cm vuole circa 1,6 m di stoffa alta 150 cm. Per una lunghezza midi servono quasi 4 m, perché il cerchio non sta più nella stoffa.
+1344|¿Tengo que añadir el margen de costura al radio de cintura? ¦ Devo aggiungere il margine di cucitura al raggio della vita?
+1345|Sí, pero restándolo: corta la cintura más pequeña, según tu margen, para que la línea de costura quede en el radio correcto. La calculadora ya lo hace en el resultado «Corta la cintura a». ¦ Sì, ma togliendolo: taglia la vita più piccola del margine di cucitura, così la linea di cucitura cade sul raggio giusto. Il calcolatore lo fa già nel risultato «Taglia la vita a».
+1346|¿Añado holgura en la cintura? ¦ Devo aggiungere agio in vita?
+1347|En una falda de tejido plano con cremallera, suma 1 cm para que quede cómoda. Con goma o tela elástica, pon la holgura a 0. ¦ Per una gonna in tessuto non elastico con la zip, aggiungi circa 1 cm perché sia comoda. Con vita elastica o stoffa elastica, imposta l'agio a 0.
+1348|¿Por qué queda desigual el bajo de mi falda de capa? ¦ Perché l'orlo della mia gonna a ruota è irregolare?
+1349|Partes del círculo quedan al bies y ceden por su propio peso. Deja la falda colgada un día y recorta el bajo recto antes de coserlo. ¦ Alcune parti del cerchio sono in sbieco e cedono con il loro peso. Lascia la gonna appesa un giorno, poi pareggia l'orlo prima di cucirlo.
+1350|¿Te faltan tus medidas? Lee [cómo tomar tus medidas](1) y vuelve a la calculadora. ¦ Ti mancano le misure? Leggi [come prendere le misure](1), poi torna al calcolatore.
+1351|Calculadora de falda de capa ¦ Calcolatore gonna a ruota
+1352|Calculadora de falda de capa gratis: escribe tu cintura y el largo y obtén el radio de cintura, el radio del bajo y la tela que necesitas, con plan de corte. En cm o pulgadas. ¦ Calcolatore gratuito per gonna a ruota: inserisci vita e lunghezza e ottieni raggio della vita, raggio dell'orlo e stoffa necessaria, con il piano di taglio. In cm o pollici.

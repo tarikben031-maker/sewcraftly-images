@@ -1,0 +1,114 @@
+337|Elegir bien la talla es la diferencia entre una prenda que te encanta y otra que se queda en el cajón. Las tallas de los patrones no son las de las tiendas, así que elige siempre con tus medidas y no con la talla que sueles comprar. Esta guía sirve para patrones de mujer, hombre y niños. ¦ Scegliere la taglia giusta fa la differenza tra un capo che ami e uno che resta nel cassetto. Le taglie dei cartamodelli non sono quelle dei negozi: scegli sempre in base alle tue misure, non alla taglia che compri di solito. Questa guida vale per i cartamodelli da donna, uomo e bambini.
+338|**Necesitas** tus medidas ¦ **Ti servono** le tue misure
+339|**En resumen:** mídete → busca la medida clave de tu prenda → elige la talla en la tabla del cuerpo → comprueba las medidas terminadas y el largo → ajusta si estás entre dos tallas. ¦ **In breve:** misurati → trova la misura chiave del tuo capo → scegli la taglia nella tabella del corpo → controlla le misure del capo finito e la lunghezza → correggi se sei tra due taglie.
+340|1. Toma tus medidas ¦ 1. Prendi le misure
+341|Necesitas el pecho, la cintura, la cadera y la estatura. Si todavía no te has medido, sigue nuestra guía: [cómo tomar tus medidas](1). ¦ Ti servono seno o torace, vita, fianchi e statura. Se non ti sei ancora misurata, segui la nostra guida: [come prendere le misure](1).
+342|2. Olvida tu talla de tienda ¦ 2. Dimentica la taglia dei negozi
+343|Una 40 en una tienda y una 40 en un patrón de costura casi nunca son iguales. Cada marca y cada casa de patrones usa su propia tabla. Por eso la única forma fiable es comparar tus medidas con la tabla del patrón que vas a coser. ¦ Una 44 in negozio e una 44 in un cartamodello non sono quasi mai uguali. Ogni marca e ogni casa di cartamodelli usa la sua tabella. Per questo l'unico modo affidabile è confrontare le tue misure con la tabella del cartamodello che stai cucendo.
+344|3. Busca la medida clave de tu prenda ¦ 3. Trova la misura chiave del tuo capo
+345|Es habitual que tus medidas caigan en tallas distintas. No pasa nada. Elige la talla por la medida que más importa en esa prenda, porque es la parte más difícil de modificar: ¦ Spesso le tue misure cadono in taglie diverse. È normale. Scegli la taglia in base alla misura che conta di più per quel capo, perché è la parte più difficile da modificare:
+346|Prenda ¦ Capo
+347|Elige por ¦ Scegli in base a
+348|Tops, vestidos, chaquetas (mujer) ¦ Top, abiti, giacche (donna)
+349|Pecho ¦ Seno
+350|Los hombros y las sisas se trazan a partir del pecho ¦ Spalle e giromanica sono costruiti a partire dal seno
+351|Camisas, tops, chaquetas (hombre) ¦ Camicie, top, giacche (uomo)
+352|Pecho ¦ Torace
+353|Los hombros y el pecho son lo más difícil de modificar ¦ Spalle e torace sono le parti più difficili da modificare
+354|Pantalones, shorts, faldas ¦ Pantaloni, shorts, gonne
+355|Cadera ¦ Fianchi
+356|La cadera suele ser la parte más ancha; la cintura es más fácil de ajustar ¦ I fianchi sono di solito la parte più ampia; la vita è più facile da regolare
+357|Prendas infantiles ¦ Capi per bambini
+358|Estatura y después pecho ¦ Statura, poi torace
+359|Las tallas infantiles siguen el crecimiento; comprueba el pecho o la cadera para el ancho ¦ Le taglie bambini seguono la crescita; controlla torace o fianchi per la larghezza
+360|Patrón con indicación propia ¦ Cartamodello con indicazioni proprie
+361|Lo que diga el patrón ¦ Quello che dice il cartamodello
+362|Algunos diseños dependen de una medida concreta: síguela siempre ¦ Alcuni modelli richiedono una misura precisa: seguila sempre
+363|4. Lee la tabla de medidas del cuerpo ¦ 4. Leggi la tabella delle misure del corpo
+364|Todos los patrones tienen una tabla de **medidas del cuerpo**. Indica para qué cuerpo está trazada cada talla. Busca tu medida clave y elige la talla en la que encaja. ¦ Ogni cartamodello ha una tabella delle **misure del corpo**. Indica per quale corpo è costruita ogni taglia. Cerca la tua misura chiave e scegli la taglia in cui rientra.
+365|Ejemplo con un patrón de mujer ¦ Esempio con un cartamodello da donna
+366|Ana va a coser un pantalón. Mide 94 cm de pecho, 78 cm de cintura y 104 cm de cadera. En la tabla, su cadera cae entre la talla US 10 (102,75 cm) y la US 12 (106,5 cm). ¦ Anna vuole cucire un paio di pantaloni. Misura 94 cm di seno, 78 cm di vita e 104 cm di fianchi. Nella tabella i suoi fianchi cadono tra la taglia US 10 (102,75 cm) e la US 12 (106,5 cm).
+367|En los pantalones, la medida clave es la **cadera**. ¦ Per i pantaloni la misura chiave sono i **fianchi**.
+368|Con un tejido plano elige la **US 12**, la talla siguiente, para que el pantalón no apriete. ¦ Con un tessuto non elastico sceglie la **US 12**, la taglia superiore, così i pantaloni non stringono.
+369|Con un punto elástico pensado con holgura negativa también le sirve la **US 10**, porque la tela cede. ¦ Con una maglina elastica pensata con agio negativo va bene anche la **US 10**, perché la stoffa cede.
+370|Su cintura (78 cm) está más cerca de la US 10: puede meter un poco la cintura al coser. ¦ La sua vita (78 cm) è più vicina alla US 10: può stringere un po' la vita mentre cuce.
+371|Nuestros patrones de mujer suelen ir de la talla US 00 a la 22 (36 a 56), pero las tallas cambian de un patrón a otro. Los de hombre y niños tienen las suyas, así que lee siempre la tabla del patrón que vas a coser. ¦ I nostri cartamodelli da donna vanno di solito dalla taglia US 00 alla 22 (dalla 40 alla 60), ma le taglie cambiano da un cartamodello all'altro. Quelli da uomo e da bambini hanno le loro, quindi leggi sempre la tabella del cartamodello che stai cucendo.
+372|5. Comprueba las medidas terminadas ¦ 5. Controlla le misure del capo finito
+373|La mayoría de los patrones indica también las **medidas de la prenda terminada**. La diferencia entre la prenda y tu cuerpo se llama **holgura**, y te dice cómo quedará la prenda. ¦ Quasi tutti i cartamodelli indicano anche le **misure del capo finito**. La differenza tra il capo e il tuo corpo si chiama **agio** e ti dice come vestirà il capo.
+374|Holgura negativa, ajustada y amplia comparada con el cuerpo ¦ Agio negativo, aderente e comodo rispetto al corpo
+375|cuerpo ¦ corpo
+376|prenda terminada ¦ capo finito
+377|Holgura negativa ¦ Agio negativo
+378|leggings, mallas cortas ¦ leggings, ciclisti
+379|Ajustada ¦ Aderente
+380|tops entallados, vaqueros ¦ top sfiancati, jeans
+381|Holgada ¦ Comoda
+382|tops, pantalón ancho ¦ top, pantaloni larghi
+383|Holgura = medida terminada menos medida del cuerpo ¦ Agio = misura finita meno misura del corpo
+384|El mismo cuerpo con tres tipos de holgura. ¦ Lo stesso corpo con tre tipi di agio.
+385|Tipo de holgura ¦ Tipo di agio
+386|Qué significa ¦ Cosa significa
+387|Prendas típicas ¦ Capi tipici
+388|La prenda es más pequeña que el cuerpo y se estira ¦ Il capo è più piccolo del corpo e si tende
+389|Leggings, mallas cortas, bañadores ¦ Leggings, ciclisti, costumi da bagno
+390|Apenas más grande que el cuerpo ¦ Appena più grande del corpo
+391|Tops entallados, vaqueros, faldas lápiz ¦ Top sfiancati, jeans, gonne a tubino
+392|Claramente más grande que el cuerpo ¦ Decisamente più grande del corpo
+393|Camisas sueltas, tops oversize, pantalones de pierna ancha ¦ Camicie morbide, top oversize, pantaloni a gamba larga
+394|**Truco:** mide una prenda que te encante y te quede bien, y compárala con las medidas terminadas. Es la forma más fácil de saber cómo te quedará un patrón nuevo. ¦ **Trucco:** misura un capo che ami e che ti sta bene, poi confrontalo con le misure del capo finito. È il modo più semplice per sapere come ti starà un nuovo cartamodello.
+395|6. Comprueba el largo ¦ 6. Controlla la lunghezza
+396|Los patrones se trazan para una estatura estándar. Los nuestros de mujer, por ejemplo, para 1,68 m. Si eres bastante más alta o más baja, compara los largos terminados de la tabla con una prenda tuya y alarga o acorta el patrón antes de cortar. En niños, comprueba el largo siempre: crecen rápido. ¦ I cartamodelli sono costruiti per una statura standard. I nostri da donna, per esempio, per 1,68 m. Se sei molto più alta o più bassa, confronta le lunghezze finite della tabella con un tuo capo e allunga o accorcia il cartamodello prima di tagliare. Per i bambini controlla la lunghezza ogni volta: crescono in fretta.
+397|7. ¿Entre dos tallas? ¦ 7. Tra due taglie?
+398|**Sigue la medida clave** de la prenda (pecho en la parte de arriba, cadera en la de abajo). ¦ **Segui la misura chiave** del capo (seno o torace per i top, fianchi per la parte sotto).
+399|**Mira la tela:** en tejido plano, elige la talla mayor. En punto elástico con holgura negativa, la menor puede servirte. ¦ **Guarda la stoffa:** con un tessuto non elastico scegli la taglia più grande. Con una maglina elastica ad agio negativo può andare bene la più piccola.
+400|**Mira la holgura:** a un diseño amplio le sobra espacio, así que la talla menor suele ir bien. ¦ **Guarda l'agio:** un modello comodo ha spazio in più, quindi spesso basta la taglia più piccola.
+401|**Combina tallas:** si tienes una talla de pecho y otra de cadera, imprime las dos y dibuja una línea suave de una a otra en la cintura. ¦ **Unisci le taglie:** se hai una taglia di seno e un'altra di fianchi, stampa entrambe e disegna una linea morbida dall'una all'altra in vita.
+402|Haz antes una prueba ¦ Fai prima una prova
+403|Si la prenda es entallada o el patrón es nuevo para ti, cose una versión de prueba rápida (la «toile» o glasilla) en una tela barata. Lleva un poco de tiempo, pero protege tu tela buena y te enseña exactamente qué ajustar. ¦ Per un capo aderente o un cartamodello nuovo, cuci una versione di prova veloce (la «tela») in una stoffa economica. Ci vuole un po' di tempo, ma salvi la stoffa buona e vedi esattamente cosa correggere.
+404|8. Cómo combinar dos tallas ¦ 8. Come unire due taglie
+405|Casi nadie tiene la misma talla de arriba abajo. Con los patrones PDF multitalla es fácil: pasas de una línea de corte a otra justo donde cambia tu cuerpo. ¦ Quasi nessuna ha la stessa taglia da capo a piedi. Con i cartamodelli PDF multitaglia è facile: passi da una linea di taglio all'altra dove cambia il tuo corpo.
+406|Pecho: línea US 10 ¦ Seno: linea US 10
+407|Cintura: empieza el cambio ¦ Vita: inizia il passaggio
+408|curva suave, sin esquinas ¦ curva morbida, senza angoli
+409|Cadera: línea US 12 ¦ Fianchi: linea US 12
+410|Rojo = tu nueva línea de corte ¦ Rosso = la tua nuova linea di taglio
+411|Dibuja una línea suave desde tu talla de pecho hasta tu talla de cadera, pasando por la cintura. ¦ Disegna una linea morbida dalla taglia del seno a quella dei fianchi, passando per la vita.
+412|**Imprime las dos tallas** que necesitas. Si el PDF tiene capas, activa las dos en tu lector de PDF antes de imprimir. ¦ **Stampa le due taglie** che ti servono. Se il PDF ha i livelli, attivali entrambi nel lettore PDF prima di stampare.
+413|**Marca tus tallas** en la costura lateral: un punto en la línea de la talla menor a la altura del pecho y otro en la línea de la talla mayor a la altura de la cadera. ¦ **Segna le tue taglie** sulla cucitura laterale: un punto sulla linea della taglia più piccola all'altezza del seno, uno sulla linea della più grande all'altezza dei fianchi.
+414|**Únelos con una línea suave** que empiece a cambiar en la cintura. Una regla curva o flexible ayuda, pero basta con un buen pulso. ¦ **Uniscili con una linea morbida** che inizia a cambiare in vita. Un curvilinee o un righello flessibile aiuta, ma basta la mano ferma.
+415|**Haz el cambio en todas las piezas que comparten la costura**: delantero y espalda, y también las vistas o la cinturilla si pasan por esa zona. Los dos lados de una costura deben medir lo mismo. ¦ **Ripeti il passaggio su tutti i pezzi che condividono la cucitura**: davanti e dietro, e anche paramonture o cinturino se attraversano quella zona. I due lati di una cucitura devono avere la stessa lunghezza.
+416|**Mantén la sisa, el escote y la manga de una sola talla.** Combina solo en las costuras laterales, así la manga seguirá encajando en la sisa. ¦ **Tieni giromanica, scollo e manica di una sola taglia.** Unisci le taglie solo sui fianchi, così la manica entra ancora nel giromanica.
+417|9. Copa más grande o más pequeña: usa el pecho alto ¦ 9. Coppa più grande o più piccola: usa il sopra seno
+418|La mayoría de los patrones de mujer se trazan para una copa B. Si tu contorno de pecho es mucho mayor que tu pecho alto, una talla elegida por el pecho te servirá ahí, pero quedará ancha en los hombros, el escote y las sisas. Compara los dos números de [tus medidas](1): ¦ Quasi tutti i cartamodelli da donna sono costruiti per una coppa B. Se il giro seno è molto più grande del sopra seno, una taglia scelta sul seno andrà bene lì, ma sarà larga su spalle, scollo e giromanica. Confronta i due numeri delle [tue misure](1):
+419|Pecho menos pecho alto ¦ Seno meno sopra seno
+420|Qué hacer ¦ Cosa fare
+421|Hasta unos 5 cm ¦ Fino a circa 5 cm
+422|Elige por el contorno de pecho, como siempre. ¦ Scegli in base al giro seno, come sempre.
+423|Más de 5 cm ¦ Più di 5 cm
+424|Elige la talla cuyo pecho coincida con tu **pecho alto + 5 cm**, para que los hombros queden bien, y añade espacio en el pecho con un ajuste de busto (FBA). ¦ Scegli la taglia il cui seno corrisponde al tuo **sopra seno + 5 cm**, così le spalle vestono bene, poi aggiungi spazio sul seno con una modifica del seno (FBA).
+425|Diseño suelto u oversize ¦ Modello morbido o oversize
+426|La holgura extra suele cubrir la diferencia: prueba primero la talla de tu contorno de pecho en una versión de prueba. ¦ L'agio in più copre spesso la differenza: prova prima la taglia del giro seno in una versione di prova.
+427|10. Comprueba antes de cortar ¦ 10. Controlla prima di tagliare
+428|Comprobar ¦ Controllo
+429|Cómo ¦ Come
+430|Medida clave ¦ Misura chiave
+431|Tu talla coincide con el pecho (parte de arriba) o la cadera (parte de abajo) en la tabla del cuerpo. ¦ La taglia corrisponde a seno o torace (top) o ai fianchi (parte sotto) nella tabella del corpo.
+432|Holgura ¦ Agio
+433|Medida terminada menos tu cuerpo: ¿es el ajuste que quieres? ¦ Misura finita meno il tuo corpo: è la vestibilità che vuoi?
+434|Largo ¦ Lunghezza
+435|Ponte la pieza de papel por encima o compárala con una prenda tuya. ¦ Appoggia il pezzo di carta su di te o confrontalo con un tuo capo.
+436|Tela ¦ Stoffa
+437|Tejido plano o elástico, según pida el patrón. Una tela elástica cambia la elección de la talla. ¦ Non elastica o elastica, come chiede il cartamodello. Una stoffa elastica cambia la scelta della taglia.
+438|Líneas combinadas ¦ Linee unite
+439|Las costuras que se unen miden lo mismo después del cambio. ¦ Le cuciture da unire hanno la stessa lunghezza dopo il passaggio.
+440|Cuadrado de prueba ¦ Quadrato di prova
+441|El cuadrado impreso mide exactamente lo que indica la página 1. ¦ Il quadrato stampato misura esattamente quanto indicato a pagina 1.
+442|**Más rápido:** escribe tus medidas en nuestra [calculadora de tallas de patrones](1) y usa el [conversor de tallas de ropa](2) si solo conoces tu talla de tienda en otro país. Después comprueba el resultado con los pasos de arriba. ¦ **Più veloce:** inserisci le tue misure nel [calcolatore della taglia](1) e usa il [convertitore di taglie](2) se conosci solo la tua taglia di negozio in un altro Paese. Poi controlla il risultato con i passaggi qui sopra.
+443|¿Por qué mi talla de patrón es mayor que mi talla de tienda? ¦ Perché la mia taglia di cartamodello è più grande di quella dei negozi?
+444|Los patrones de costura usan sus propias tablas de medidas, que a menudo no coinciden con las de las tiendas. Elige siempre por tus medidas, no por el número. ¦ I cartamodelli usano tabelle di misure proprie, spesso diverse da quelle dei negozi. Scegli sempre in base alle misure, non al numero.
+445|¿Elijo un vestido por el pecho o por la cadera? ¦ Per un abito scelgo in base al seno o ai fianchi?
+446|En la mayoría de los vestidos, por el pecho, porque la parte de arriba es más difícil de modificar. Si la falda va ajustada en la cadera, comprueba también la cadera y combina tallas si hace falta. ¦ Per quasi tutti gli abiti in base al seno, perché la parte sopra è più difficile da modificare. Se la gonna è aderente sui fianchi, controlla anche quelli e unisci le taglie se serve.
+447|¿Cómo elijo la talla para un niño? ¦ Come scelgo la taglia per un bambino?
+448|Empieza por la estatura y comprueba después el pecho y la cintura para que la prenda no quede ni justa ni enorme. Si está entre dos tallas, elige la mayor: le durará más. ¦ Parti dalla statura, poi controlla torace e vita perché il capo non sia né stretto né troppo largo. Se è tra due taglie, scegli la più grande: durerà di più.
+449|¿Ya tienes tu talla? Ahora aprende a [imprimir y montar tu patrón PDF](1). ¦ Trovata la taglia? Ora impara a [stampare e assemblare il cartamodello PDF](1).
+450|Empieza por la estatura y comprueba después el pecho y la cintura para que la prenda no quede ni justa ni enorme. Si está entre dos tallas, elige la mayor: le durará más. ¦ Parti dalla statura, poi controlla torace e vita perché il capo non sia né stretto né troppo largo. Se è tra due taglie, scegli la più grande: durerà di più.

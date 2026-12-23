@@ -1,0 +1,64 @@
+{
+"es": {
+"/category/women/dresses/": "/es/category/mujer/vestidos/",
+"/category/women/tops/": "/es/category/mujer/tops-y-blusas/",
+"/category/women/pants/": "/es/category/mujer/pantalones-mujer/",
+"/category/women/shorts/": "/es/category/mujer/shorts-mujer/",
+"/category/women/skirts/": "/es/category/mujer/faldas/",
+"/category/women/jumpsuits/": "/es/category/mujer/monos/",
+"/category/women/jackets/": "/es/category/mujer/chaquetas-y-abrigos/",
+"/category/women/": "/es/category/mujer/",
+"/category/men/": "/es/category/hombre/",
+"/category/kids/": "/es/category/ninos/",
+"/category/men/men-tops/": "/es/category/hombre/camisetas-hombre/",
+"/category/men/men-shirts/": "/es/category/hombre/camisas-hombre/",
+"/category/men/men-shorts/": "/es/category/hombre/shorts-hombre/",
+"/category/kids/kids-girls/": "/es/category/ninos/ninas/",
+"/category/kids/kids-boys/": "/es/category/ninos/chicos/",
+"/category/women/two-piece-sets/": "/es/category/mujer/conjuntos/",
+"/tag/easy/": "/es/tag/facil/"
+},
+"it": {
+"/category/women/dresses/": "/it/category/donna/abiti/",
+"/category/women/tops/": "/it/category/donna/top-e-bluse/",
+"/category/women/pants/": "/it/category/donna/pantaloni-donna/",
+"/category/women/shorts/": "/it/category/donna/shorts-donna-cartamodelli/",
+"/category/women/skirts/": "/it/category/donna/gonne/",
+"/category/women/jumpsuits/": "/it/category/donna/tute-intere/",
+"/category/women/jackets/": "/it/category/donna/giacche-e-cappotti/",
+"/category/women/": "/it/category/donna/",
+"/category/men/": "/it/category/uomo/",
+"/category/kids/": "/it/category/bambini/",
+"/category/men/men-tops/": "/it/category/uomo/t-shirt-e-maglie-uomo/",
+"/category/men/men-shirts/": "/it/category/uomo/camicie-uomo/",
+"/category/men/men-shorts/": "/it/category/uomo/bermuda-uomo/",
+"/category/kids/kids-girls/": "/it/category/bambini/bambina/",
+"/category/kids/kids-boys/": "/it/category/bambini/bambino/",
+"/category/women/two-piece-sets/": "/it/category/donna/completi/",
+"/tag/easy/": "/it/tag/livello-facile/"
+},
+"fr": {
+"/category/women/dresses/": "/fr/category/femme/robes/",
+"/category/women/pants/": "/fr/category/femme/pantalons/",
+"/category/women/tops/": "/fr/category/femme/hauts/",
+"/category/women/": "/fr/category/femme/",
+"/tutorials/": "/fr/tutoriels-couture/",
+"/tutorials/how-to-choose-fabric-for-sewing-patterns/": "/fr/tutoriels-couture/choisir-tissu-couture/"
+},
+"de": {
+"/category/women/dresses/": "/de/category/damen/kleider/",
+"/category/women/pants/": "/de/category/damen/hosen/",
+"/category/women/tops/": "/de/category/damen/oberteile/",
+"/category/women/": "/de/category/damen/",
+"/tutorials/": "/de/naehanleitungen/",
+"/tutorials/how-to-choose-fabric-for-sewing-patterns/": "/de/naehanleitungen/den-richtigen-stoff-waehlen/"
+},
+"nl": {
+"/category/women/dresses/": "/nl/category/dames/jurken/",
+"/category/women/pants/": "/nl/category/dames/broeken/",
+"/category/women/tops/": "/nl/category/dames/tops-nl/",
+"/category/women/": "/nl/category/dames/",
+"/tutorials/": "/nl/naaihandleidingen/",
+"/tutorials/how-to-choose-fabric-for-sewing-patterns/": "/nl/naaihandleidingen/stof-kiezen-voor-naaipatronen/"
+}
+}

@@ -1,0 +1,82 @@
+620|Coser telas elásticas es más fácil de lo que creen la mayoría de principiantes. El jersey, el canalé, el punto roma y el algodón con elastano son cómodos, perdonan en el ajuste y no se deshilachan. Solo piden la aguja adecuada, la puntada adecuada y una mano suave. Esta guía te enseña la configuración que funciona en una máquina de coser doméstica, con o sin remalladora. ¦ Cucire tessuti elastici è più facile di quanto pensi chi inizia. Jersey, costina, punto Milano e cotone con elastan sono comodi, perdonano nella vestibilità e non si sfilacciano. Vogliono solo l'ago giusto, il punto giusto e una mano leggera. Questa guida ti mostra le impostazioni che funzionano su una normale macchina da cucire, con o senza tagliacuci.
+621|**Para** jersey, punto roma, canalé, elastano ¦ **Per** jersey, punto Milano, costina, elastan
+622|**Material** aguja stretch, hilo de poliéster ¦ **Strumenti** ago stretch, filo di poliestere
+623|**En resumen:** aguja stretch o de punta redonda → hilo de poliéster → puntada elástica o zigzag estrecho → prensatelas de doble arrastre o menos presión → no tires de la tela → prueba antes en un retal. ¦ **In breve:** ago stretch o a punta tonda → filo di poliestere → punto elastico o zigzag stretto → piedino doppio trasporto o meno pressione → non tirare la stoffa → prova prima su un ritaglio.
+624|1. Conoce la elasticidad de tu tela ¦ 1. Conosci l'elasticità della tua stoffa
+625|No todas las telas elásticas son iguales. Las **elásticas en 2 direcciones** ceden solo en un sentido, casi siempre a lo ancho. Las **elásticas en 4 direcciones** ceden a lo ancho y a lo largo. El jersey de algodón se estira un poco y se recupera poco, mientras que una tela con elastano (spandex, lycra) vuelve a su sitio. Mira qué pide tu patrón, porque está trazado para una elasticidad concreta. ¦ Non tutti i tessuti elastici sono uguali. Quelli **elastici in 2 direzioni** cedono in un solo senso, quasi sempre in larghezza. Quelli **elastici in 4 direzioni** cedono in larghezza e in lunghezza. Il jersey di cotone si tende un po' e recupera poco, mentre una stoffa con elastan (spandex, lycra) torna subito indietro. Controlla cosa chiede il cartamodello, perché è costruito per una certa elasticità.
+626|**Prueba de elasticidad:** dobla la tela y marca 10 cm. Estírala con suavidad, sin forzar, por la línea marcada. Si llega a unos 12,5 cm, tiene más o menos un 25 % de elasticidad. Si llega a unos 15 cm, un 50 %. Si tu patrón indica una elasticidad mínima, tu tela debe alcanzarla. ¦ **Prova di elasticità:** piega la stoffa e segna 10 cm. Tirala con delicatezza, senza forzare, lungo la linea segnata. Se arriva a circa 12,5 cm, ha più o meno il 25% di elasticità. Se arriva a circa 15 cm, il 50%. Se il cartamodello indica un'elasticità minima, la tua stoffa deve raggiungerla.
+627|Corta el punto con la mayor elasticidad alrededor del cuerpo ¦ Taglia la maglina con la massima elasticità intorno al corpo
+628|Mayor elasticidad ¦ Massima elasticità
+629|alrededor del cuerpo ¦ intorno al corpo
+630|(a lo ancho de la tela) ¦ (nella larghezza della stoffa)
+631|Hilo de la tela ¦ Drittofilo
+632|baja por el cuerpo, según ¦ scende lungo il corpo,
+633|las columnas del punto ¦ seguendo le coste
+634|Coloca las piezas con la mayor elasticidad alrededor del cuerpo, salvo que el patrón diga otra cosa. ¦ Disponi i pezzi con la massima elasticità intorno al corpo, salvo diversa indicazione del cartamodello.
+635|2. Elige la aguja y el hilo adecuados ¦ 2. Scegli l'ago e il filo giusti
+636|Hilo ¦ Filo
+637|Jersey ligero a medio ¦ Jersey da leggero a medio
+638|Stretch o punta redonda 75/11 a 80/12 ¦ Stretch o punta tonda 75/11–80/12
+639|Poliéster multiusos ¦ Poliestere universale
+640|Punto roma, felpa ¦ Punto Milano, felpa
+641|Stretch o punta redonda 90/14 ¦ Stretch o punta tonda 90/14
+642|Elastano, baño, ropa deportiva ¦ Elastan, costumi, abbigliamento sportivo
+643|Stretch 75/11 o aguja para bañador ¦ Stretch 75/11 o ago per costumi
+644|Poliéster, o hilo elástico en la canilla ¦ Poliestere, o filo elastico nella spolina
+645|Una **aguja stretch o de punta redonda** se desliza entre las mallas en vez de cortarlas. Una aguja universal afilada puede cortar hilos y dejar agujeritos o puntadas saltadas. El hilo de poliéster cede un poco, así que las costuras se rompen menos que con hilo de algodón. ¦ Un **ago stretch o a punta tonda** scivola tra le maglie invece di tagliarle. Un ago universale appuntito può tagliare i fili e lasciare buchini o punti saltati. Il filo di poliestere cede un po', quindi le cuciture si rompono meno che con il cotone.
+646|3. Elige una puntada elástica ¦ 3. Scegli un punto elastico
+647|Puntada recta, zigzag y puntada elástica comparadas ¦ Punto dritto, zigzag e punto elastico a confronto
+648|Puntada recta ¦ Punto dritto
+649|no cede: el hilo se rompe al estirar ¦ non cede: tirando il filo si rompe
+650|Zigzag estrecho ¦ Zigzag stretto
+651|ancho 1–1,5 mm, largo 2,5–3 mm ¦ largo 1–1,5 mm, lungo 2,5–3 mm
+652|Puntada elástica o de rayo ¦ Punto elastico o a fulmine
+653|en casi todas las máquinas ¦ c’è su quasi tutte le macchine
+654|Usa una puntada que pueda estirarse con la tela. Una puntada recta normal no puede. ¦ Usa un punto che si tenda insieme alla stoffa. Un semplice punto dritto non può.
+655|**Remalladora:** la mejor opción, porque cose, recorta y remata el borde de una sola pasada y cede muy bien. ¦ **Tagliacuci:** la scelta migliore, perché cuce, rifila e rifinisce il bordo in un solo passaggio e cede molto bene.
+656|**Puntada elástica en máquina doméstica:** busca la puntada con forma de rayo o una marcada para punto. ¦ **Punto elastico su macchina domestica:** cerca il punto a forma di fulmine o uno indicato per la maglina.
+657|**Zigzag estrecho:** funciona en todas las máquinas. Ajusta el ancho a 1–1,5 mm y el largo a 2,5–3 mm. ¦ **Zigzag stretto:** funziona su tutte le macchine. Imposta la larghezza a 1–1,5 mm e la lunghezza a 2,5–3 mm.
+658|**Puntada recta:** solo en costuras que no se estiran, como los hombros reforzados con cinta. ¦ **Punto dritto:** solo sulle cuciture che non si tendono, come le spalle rinforzate con una fettuccia.
+659|4. Prepara la máquina ¦ 4. Prepara la macchina
+660|**Usa un prensatelas de doble arrastre** si lo tienes. Arrastra la capa de arriba y la de abajo a la vez, así la costura no se estira ni se ondula. ¦ **Usa un piedino a doppio trasporto** se ce l'hai. Trascina insieme lo strato sopra e quello sotto, così la cucitura non si allunga e non ondula.
+661|**Reduce un poco la presión del prensatelas** si tu máquina lo permite, para que no estire la tela mientras cose. ¦ **Riduci un po' la pressione del piedino** se la macchina lo permette, così non tira la stoffa mentre cuce.
+662|**No tires de la tela ni la empujes.** Guíala con suavidad y deja que los dientes de arrastre hagan el trabajo. ¦ **Non tirare e non spingere** la stoffa. Guidala con leggerezza e lascia lavorare la griffa.
+663|**Cose una costura de prueba** en un retal doble y estírala. Si saltan puntadas, afloja un poco la tensión o alarga la puntada. ¦ **Fai una cucitura di prova** su un ritaglio doppio, poi tirala. Se i punti saltano, allenta un po' la tensione o allunga il punto.
+664|5. Corta el punto con precisión ¦ 5. Taglia la maglina con precisione
+665|El punto se mueve y resbala, así que córtalo con calma. Deja reposar la tela extendida unas horas y no permitas que cuelgue de la mesa mientras cortas. Si puedes, corta en **una sola capa** y usa pesas y cúter rotatorio, o unas tijeras bien afiladas. Marca la parte de arriba de cada pieza, porque el punto con pelo o rayas tiene dirección. Si el hilo de la tela y los planes de corte son nuevos para ti, lee [cómo elegir la tela para un patrón](1). ¦ La maglina si sposta e scivola, quindi tagliala con calma. Lascia riposare la stoffa distesa per qualche ora e non farla pendere dal tavolo mentre tagli. Se puoi, taglia in **un solo strato** e usa pesi e taglierina rotante, oppure forbici ben affilate. Segna la parte alta di ogni pezzo, perché la maglina con pelo o righe ha un verso. Se drittofilo e piani di taglio sono nuovi per te, leggi [come scegliere la stoffa per un cartamodello](1).
+666|6. Remata escotes, bajos y costuras ¦ 6. Rifinisci scolli, orli e cuciture
+667|Dónde ¦ Dove
+668|Costuras de los hombros ¦ Cuciture delle spalle
+669|Cose una tira de silicona elástica o cinta de refuerzo en la costura para que los hombros no cedan. ¦ Cuci nella cucitura una striscia di elastico trasparente o una fettuccia, così le spalle non cedono.
+670|Escotes y sisas ¦ Scolli e giromanica
+671|Usa una tira estrecha, una vista o una tira doblada más corta que la abertura para que quede plana. Sigue tu patrón. ¦ Usa una fascetta stretta, una paramontura o una fascia piegata più corta dell'apertura, così resta piatta. Segui il cartamodello.
+672|Bajos ¦ Orli
+673|Usa aguja doble, zigzag o recubridora. Una puntada recta saltará cuando el bajo se estire. ¦ Usa l'ago gemello, uno zigzag o la copertura. Un punto dritto salta quando l'orlo si tende.
+674|Cinturillas ¦ Cinturini
+675|Cose goma a la cinturilla o usa una cinturilla de tela con la holgura negativa que indique tu patrón. ¦ Cuci l'elastico al cinturino, oppure usa una fascia di stoffa con l'agio negativo indicato dal cartamodello.
+676|Planchado ¦ Stiratura
+677|Usa poco calor y un paño, y apoya la plancha subiendo y bajando. No la arrastres, porque estira la tela. ¦ Usa poco calore e un panno, appoggiando e sollevando il ferro. Non farlo scorrere, perché allunga la stoffa.
+678|**Elegir la talla:** los patrones para punto suelen tener holgura negativa: la prenda es más pequeña que tu cuerpo y se estira para adaptarse. Mira [cómo elegir la talla de un patrón](1) para entender la holgura. ¦ **Scegliere la taglia:** i cartamodelli per maglina hanno spesso agio negativo: il capo è più piccolo del corpo e si tende per adattarsi. Leggi [come scegliere la taglia del cartamodello](1) per capire l'agio.
+679|Costuras onduladas y estiradas ¦ Cuciture ondulate e allungate
+680|Baja la presión del prensatelas, usa el de doble arrastre y deja de tirar de la tela. ¦ Abbassa la pressione del piedino, usa il doppio trasporto e smetti di tirare la stoffa.
+681|Puntadas saltadas ¦ Punti saltati
+682|Pon una aguja stretch o de punta redonda nueva y prueba un número algo mayor. ¦ Monta un ago stretch o a punta tonda nuovo e prova un numero un po' più grande.
+683|La costura salta al estirarla ¦ La cucitura salta quando la tendi
+684|Usa una puntada elástica o un zigzag estrecho, con la puntada más larga. ¦ Usa un punto elastico o uno zigzag stretto, con il punto più lungo.
+685|La máquina se traga la tela ¦ La macchina risucchia la stoffa
+686|Empieza con unas puntadas en un retal o pon papel de seda debajo y arráncalo después. ¦ Inizia con qualche punto su un ritaglio, oppure metti della carta velina sotto e strappala alla fine.
+687|El bajo se ondula o hace túnel ¦ L'orlo ondula o fa il tunnel
+688|Usa aguja doble con menos tensión, o un zigzag, y plancha antes el bajo con suavidad. ¦ Usa l'ago gemello con meno tensione, o uno zigzag, e stira prima l'orlo con delicatezza.
+689|El escote se abre ¦ Lo scollo si apre
+690|Corta la tira más corta o añade silicona elástica o cinta antes de coserla. ¦ Taglia la fascetta più corta, oppure aggiungi elastico trasparente o fettuccia prima di cucirla.
+691|Patrones gratis para practicar con telas elásticas ¦ Cartamodelli gratuiti per provare i tessuti elastici
+692|Empieza con nuestro [patrón de mallas cortas de tiro alto](1), pensado para punto elástico en 4 direcciones. Cuando quieras más, [mira todos nuestros patrones de costura gratis](2). ¦ Inizia con il nostro [cartamodello ciclisti a vita alta](1), pensato per una maglina elastica in 4 direzioni. Quando vuoi altro, [sfoglia tutti i nostri cartamodelli gratuiti](2).
+693|¿Puedo coser punto sin remalladora? ¦ Posso cucire la maglina senza tagliacuci?
+694|Sí. Una máquina doméstica con aguja stretch, puntada elástica o zigzag estrecho e hilo de poliéster cose bien el punto. La remalladora es más rápida y deja un acabado limpio, pero no es obligatoria. ¦ Sì. Una normale macchina con ago stretch, punto elastico o zigzag stretto e filo di poliestere cuce bene la maglina. La tagliacuci è più veloce e dà una finitura pulita, ma non è obbligatoria.
+695|¿Hay que lavar antes las telas elásticas? ¦ Bisogna lavare prima i tessuti elastici?
+696|Sí. Lávalas y sécalas como harás con la prenda terminada, porque el punto puede encoger y cambiar su elasticidad. ¦ Sì. Lavali e asciugali come farai con il capo finito, perché la maglina può restringersi e cambiare elasticità.
+697|¿Qué puntada es mejor para coser tela elástica? ¦ Qual è il punto migliore per cucire i tessuti elastici?
+698|La mejor es la de remalladora. En una máquina doméstica, usa una puntada elástica o un zigzag estrecho de 2,5 a 3 mm de largo. Una puntada recta se rompe cuando la costura se estira. ¦ Il migliore è quello della tagliacuci. Su una macchina domestica usa un punto elastico o uno zigzag stretto lungo 2,5–3 mm. Un punto dritto si rompe quando la cucitura si tende.
+699|¿Por qué se me ondula la tela elástica al coser? ¦ Perché la stoffa elastica si ondula quando cucio?
+700|Porque se está estirando al pasar por la máquina. Baja la presión del prensatelas, usa el de doble arrastre y deja que la máquina avance la tela sin tirar de ella. ¦ Perché si allunga mentre passa nella macchina. Abbassa la pressione del piedino, usa il doppio trasporto e lascia che la macchina faccia avanzare la stoffa senza tirarla.
+701|¿Lista para coser? [Imprime tu patrón](1) y empieza por un proyecto pequeño. ¦ Pronta a cucire? [Stampa il cartamodello](1) e inizia con un progetto piccolo.

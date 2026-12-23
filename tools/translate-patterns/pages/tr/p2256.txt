@@ -1,0 +1,98 @@
+1136|Todos los tejidos planos se deshilachan, y una costura sin rematar se va deshaciendo en la lavadora. Rematar los márgenes es lo que hace que una prenda hecha a mano dure años y quede tan bonita por dentro como por fuera. Esta guía te enseña a rematar costuras con una máquina de coser normal, con o sin remalladora, y qué acabado elegir para cada tela. ¦ Ogni tessuto non elastico si sfilaccia, e una cucitura lasciata grezza si disfa lentamente in lavatrice. Rifinire i margini è quello che fa durare anni un capo fatto a mano e lo rende bello dentro come fuori. Questa guida ti mostra come rifinire le cuciture con una normale macchina da cucire, con o senza tagliacuci, e quale finitura scegliere per ogni stoffa.
+1137|**Tiempo** 5 a 15 min por costura ¦ **Tempo** 5–15 min per cucitura
+1138|**Para** todos los tejidos planos ¦ **Per** tutti i tessuti non elastici
+1139|**Material** máquina de coser, tijeras zigzag (opcional), remalladora (opcional) ¦ **Strumenti** macchina da cucire, forbici zigzag (facoltative), tagliacuci (facoltativa)
+1140|**En resumen:** cose la costura → elige un acabado para tu tela → remata los bordes antes de cruzar la costura con otra → plancha. ¦ **In breve:** cuci la cucitura → scegli una finitura per la tua stoffa → rifinisci i bordi prima di incrociarla con un'altra → stira.
+1141|1. Elige el acabado adecuado ¦ 1. Scegli la finitura giusta
+1142|Acabado ¦ Finitura
+1143|Máquina ¦ Macchina
+1144|No sirve para ¦ Non adatta a
+1145|Zigzag ¦ Zigzag
+1146|Cualquier máquina ¦ Qualsiasi macchina
+1147|Algodón, lino, sarga, vaquero ¦ Cotone, lino, saia, denim
+1148|Telas muy finas y transparentes ¦ Stoffe trasparenti molto sottili
+1149|Tijeras zigzag ¦ Forbici zigzag
+1150|Tijeras zigzag ¦ Forbici zigzag
+1151|Algodones estables, lana, fieltro ¦ Cotoni stabili, lana, feltro
+1152|Telas que se deshilachan mucho ¦ Stoffe che si sfilacciano molto
+1153|Doblado y pespunteado ¦ Piegata e cucita
+1154|Algodones ligeros a medios, telas de camisa ¦ Cotoni da leggeri a medi, tessuti da camicia
+1155|Telas gruesas (abulta demasiado) ¦ Stoffe spesse (troppo volume)
+1156|Costura francesa ¦ Cucitura francese
+1157|Telas transparentes, voile, batista, seda, ropa infantil ¦ Stoffe trasparenti, voile, batista, seta, capi per bambini
+1158|Costuras curvas, telas gruesas ¦ Cuciture curve, stoffe spesse
+1159|Costura inglesa (sobrecargada) ¦ Cucitura ribattuta
+1160|Camisas, vaqueros, ropa de trabajo, prendas reversibles ¦ Camicie, jeans, abiti da lavoro, capi double-face
+1161|Curvas, telas finas ¦ Curve, stoffe sottili
+1162|Ribeteado (Hong Kong) ¦ Bordata (Hong Kong)
+1163|Cualquier máquina + bies ¦ Qualsiasi macchina + sbieco
+1164|Chaquetas y abrigos sin forro, lana ¦ Giacche e cappotti sfoderati, lana
+1165|Prendas ligeras ¦ Capi leggeri
+1166|Remallado ¦ Sorfilata
+1167|Remalladora ¦ Tagliacuci
+1168|Casi todas las telas, punto ¦ Quasi tutte le stoffe, maglina
+1169|Telas transparentes que dejan ver los hilos ¦ Stoffe trasparenti che mostrano i fili
+1170|¿Dudas? El zigzag sirve para la mayoría de telas de principiante, y la costura francesa es la mejor opción cuando se ve el interior de la prenda. Mira también [cómo elegir la tela para un patrón](1). ¦ Hai dubbi? Lo zigzag va bene per quasi tutte le stoffe da principiante, e la cucitura francese è la scelta migliore quando si vede l'interno del capo. Vedi anche [come scegliere la stoffa per un cartamodello](1).
+1171|2. Acabado en zigzag (sin remalladora) ¦ 2. Finitura a zigzag (senza tagliacuci)
+1172|Acabado en zigzag: la puntada va por el borde cortado y el lado derecho de la aguja cae justo fuera de la tela ¦ Finitura a zigzag: il punto corre lungo il bordo tagliato e il lato destro dell'ago cade appena fuori dalla stoffa
+1173|Ancho de 3 a 5 mm ¦ Larghezza 3–5 mm
+1174|largo de 1,5 a 2,5 mm ¦ lunghezza 1,5–2,5 mm
+1175|Aguja fuera del borde ¦ Ago fuori dal bordo
+1176|envuelve y frena el deshilachado ¦ avvolge i fili, non sfilaccia
+1177|Un zigzag en el borde es el acabado más rápido en cualquier máquina de coser. ¦ Uno zigzag sul bordo è la finitura più veloce su qualsiasi macchina da cucire.
+1178|**Cose la costura** y plánchala tal como está, para asentar las puntadas. ¦ **Cuci la cucitura** e stirala così com'è, per fissare i punti.
+1179|**Ajusta un zigzag** de 3 a 5 mm de ancho y 1,5 a 2,5 mm de largo. Prueba antes en un retal. ¦ **Imposta uno zigzag** largo 3–5 mm e lungo 1,5–2,5 mm. Prova prima su un ritaglio.
+1180|**Cose por cada borde cortado** de modo que el lado derecho de la aguja caiga justo fuera de la tela. Si la tela se enrolla, cose el zigzag 5 mm hacia dentro y recorta cerca de las puntadas. ¦ **Cuci lungo ogni bordo tagliato** in modo che il lato destro dell'ago cada appena fuori dalla stoffa. Se la stoffa si arrotola, cuci lo zigzag 5 mm all'interno e rifila vicino ai punti.
+1181|**Abre la costura con la plancha** (remata cada margen por separado) o plánchala hacia un lado (remata los dos juntos). ¦ **Apri la cucitura con il ferro** (rifinisci ogni margine separatamente) o stirala da un lato (rifinisci i due insieme).
+1182|**Truco:** muchas máquinas tienen una puntada y un prensatelas de sobrehilado. El resultado se parece mucho al de una remalladora. ¦ **Trucco:** molte macchine hanno un punto e un piedino per sopraggitto. Il risultato è molto simile a quello di una tagliacuci.
+1183|3. Acabado con tijeras zigzag ¦ 3. Finitura con forbici zigzag
+1184|Recorta los márgenes con tijeras zigzag, a unos 3 mm del borde. El corte dentado frena el deshilachado sin añadir volumen. Va bien en telas estables y en el interior de prendas forradas, pero no aguanta en tejidos flojos ni en ropa que se lava a menudo. Para más resistencia, cose antes una línea recta a 6 mm del borde. ¦ Rifila i margini con le forbici zigzag, a circa 3 mm dal bordo. Il taglio dentellato rallenta lo sfilacciamento senza aggiungere volume. Va bene per stoffe stabili e per l'interno dei capi foderati, ma non regge su trame rade o capi lavati spesso. Per più resistenza, fai prima una cucitura dritta a 6 mm dal bordo.
+1185|4. Acabado doblado y pespunteado ¦ 4. Finitura piegata e cucita
+1186|**Dobla cada borde cortado hacia dentro** 3 a 6 mm y plancha. ¦ **Piega ogni bordo tagliato verso l'interno** di 3–6 mm e stira.
+1187|**Pespuntea cerca del doblez** solo por el margen, sin coger la prenda. ¦ **Cuci vicino alla piega** solo sul margine, senza prendere il capo.
+1188|Deja un interior muy limpio en telas de camisa y algodones ligeros. Úsalo en costuras rectas con un margen de 1,5 cm como mínimo. ¦ Dà un interno molto pulito su tessuti da camicia e cotoni leggeri. Usala su cuciture dritte con un margine di almeno 1,5 cm.
+1189|5. Costura francesa ¦ 5. Cucitura francese
+1190|Costura francesa en dos pasos: primero se cose revés con revés y se recorta, después se dobla derecho con derecho y se cose otra vez para encerrar los bordes ¦ Cucitura francese in due passaggi: prima si cuce rovescio contro rovescio e si rifila, poi si piega dritto contro dritto e si cuce di nuovo per chiudere i bordi
+1191|Revés con revés, cose a 6 mm, ¦ Rovescio contro rovescio, 6 mm,
+1192|recorta a 3 mm ¦ rifila a 3 mm
+1193|Dobla derecho con derecho, plancha, ¦ Piega dritto contro dritto, stira,
+1194|cose a 1 cm: bordes encerrados ¦ cuci a 1 cm: bordi chiusi dentro
+1195|Margen total usado: 1,5 cm ¦ Margine totale usato: 1,5 cm
+1196|Con margen de 1 cm, cose a 4 mm y luego a 6 mm. ¦ Con un margine di 1 cm, cuci a 4 mm e poi a 6 mm.
+1197|La costura francesa se cose dos veces y esconde los bordes cortados en un tubito. ¦ La cucitura francese si cuce due volte e nasconde i bordi tagliati in un tubicino.
+1198|**Sujeta las piezas revés con revés** (al contrario que en una costura normal). ¦ **Ferma i pezzi rovescio contro rovescio** (il contrario di una cucitura normale).
+1199|**Cose a 6 mm del borde** y recorta el margen a 3 mm. ¦ **Cuci a 6 mm dal bordo**, poi rifila il margine a 3 mm.
+1200|**Abre la costura con la plancha y dobla** las piezas derecho con derecho por la costura; plancha. ¦ **Apri la cucitura con il ferro, poi piega** i pezzi dritto contro dritto lungo la cucitura e stira.
+1201|**Cose otra vez a 1 cm del doblez.** Los bordes cortados quedan encerrados. ¦ **Cuci di nuovo a 1 cm dalla piega.** Ora i bordi tagliati sono chiusi dentro.
+1202|**Plancha la costura hacia un lado** y comprueba por el derecho que no asoma ningún hilo. ¦ **Stira la cucitura da un lato** e controlla dal dritto che non spuntino fili.
+1203|Si tu patrón tiene 1 cm de margen en lugar de 1,5 cm, cose la primera costura a 4 mm y la segunda a 6 mm. ¦ Se il cartamodello ha 1 cm di margine invece di 1,5 cm, cuci la prima cucitura a 4 mm e la seconda a 6 mm.
+1204|6. Costura inglesa (sobrecargada) ¦ 6. Cucitura ribattuta
+1205|**Cose la costura** revés con revés con todo el margen. ¦ **Cuci la cucitura** rovescio contro rovescio con tutto il margine.
+1206|**Recorta uno de los márgenes** a unos 3 mm. ¦ **Rifila uno dei margini** a circa 3 mm.
+1207|**Dobla el margen ancho sobre el recortado**, mete el borde hacia dentro y plánchalo contra la prenda. ¦ **Piega il margine largo su quello rifilato**, ripiega il bordo tagliato sotto e stiralo contro il capo.
+1208|**Pespuntea cerca del doblez** por todas las capas. Verás dos filas paralelas de puntadas por el derecho. ¦ **Impuntura vicino alla piega** attraverso tutti gli strati. Sul dritto vedi due file parallele di punti.
+1209|Es la costura resistente de los vaqueros y las camisas clásicas. Con un prensatelas para sobrecargar va más rápido, pero con el normal y una buena plancha también es fácil. ¦ È la cucitura robusta di jeans e camicie classiche. Con il piedino per ribattere è più veloce, ma è facile anche con quello normale e una buona stiratura.
+1210|7. Acabado ribeteado (Hong Kong) ¦ 7. Finitura bordata (Hong Kong)
+1211|Corta tiras al bies de unos 3 cm de ancho en un forro o algodón fino. Cose una tira a cada margen, derecho con derecho, a 6 mm del borde. Envuelve el borde con la tira hacia atrás y cose por el derecho, en el surco de la costura. Es el acabado más bonito para chaquetas y abrigos sin forro, y da un toque de color por dentro. ¦ Taglia strisce in sbieco larghe circa 3 cm da una fodera o un cotone leggero. Cuci una striscia a ogni margine, dritto contro dritto, a 6 mm dal bordo. Avvolgi la striscia intorno al bordo verso il retro e cuci dal davanti nel solco. È la finitura più bella per giacche e cappotti sfoderati, e aggiunge un tocco di colore all'interno.
+1212|8. Acabado con remalladora ¦ 8. Finitura con la tagliacuci
+1213|La remalladora recorta, cose y envuelve el borde de una pasada: es el acabado más rápido y sirve para casi todas las telas, punto incluido. Remata cada margen por separado si abres la costura con la plancha, o los dos juntos si la planchas hacia un lado. Deja que la cuchilla solo roce el borde para no comerte el margen de costura. ¦ La tagliacuci rifila, cuce e avvolge il bordo in un solo passaggio: è la finitura più veloce e funziona su quasi tutte le stoffe, maglina compresa. Rifinisci ogni margine separatamente se apri la cucitura con il ferro, o i due insieme se la stiri da un lato. Lascia che la lama sfiori appena il bordo, per non tagliare il margine di cucitura.
+1214|El zigzag hace túnel (la tela se encoge) ¦ Lo zigzag fa il tunnel (la stoffa si arriccia)
+1215|Reduce el ancho de la puntada, cose el zigzag un poco hacia dentro y después recorta. ¦ Riduci la larghezza del punto, cuci lo zigzag un po' all'interno del bordo, poi rifila.
+1216|Asoman hilos en una costura francesa ¦ Spuntano fili da una cucitura francese
+1217|Recorta más la primera costura (3 mm o menos) antes de doblar y plancha bien. ¦ Rifila di più la prima cucitura (3 mm o meno) prima di piegare, e stira bene.
+1218|La costura abulta por fuera ¦ La cucitura si vede spessa da fuori
+1219|Usa un acabado más plano (zigzag, tijeras zigzag o remallado) en telas gruesas y plancha con un paño. ¦ Usa una finitura più piatta (zigzag, forbici zigzag o tagliacuci) sulle stoffe spesse e stira con un panno.
+1220|Los bordes se siguen deshilachando al lavar ¦ I bordi si sfilacciano ancora dopo il lavaggio
+1221|Las tijeras zigzag solas no bastan: añade una línea de puntadas o pásate al zigzag. ¦ Le forbici zigzag da sole non bastano: aggiungi una linea di punti o passa allo zigzag.
+1222|El bies se retuerce ¦ Lo sbieco si attorciglia
+1223|Corta las tiras al bies exacto y plánchalas antes de coser. ¦ Taglia le strisce in sbieco esatto e stirale prima di cucire.
+1224|Cose tres costuras de prueba en retales de tu tela (zigzag, francesa e inglesa) y lávalas una vez para ver cómo aguantan. Después ponlas en práctica en un proyecto completo: mira nuestros [patrones de tops](1), [patrones de vestidos](2) y [patrones de pantalones](3) gratis. ¦ Cuci tre cuciture di prova su ritagli della tua stoffa (zigzag, francese e ribattuta) e lavale una volta per vedere come reggono. Poi mettile in pratica in un progetto completo: sfoglia i nostri [cartamodelli top](1), [cartamodelli abiti](2) e [cartamodelli pantaloni](3) gratuiti.
+1225|¿Necesito una remalladora para rematar costuras? ¦ Mi serve una tagliacuci per rifinire le cuciture?
+1226|No. Un zigzag, una costura francesa o un borde doblado y pespunteado en una máquina normal dejan un acabado limpio y duradero. La remalladora es más rápida, pero no es obligatoria. ¦ No. Uno zigzag, una cucitura francese o un bordo piegato e cucito con una normale macchina danno una finitura pulita e resistente. La tagliacuci è più veloce, ma non è obbligatoria.
+1227|¿Cuándo hay que rematar los bordes? ¦ Quando si rifiniscono i bordi?
+1228|Normalmente justo después de coser cada costura, antes de que otra la cruce. Si la tela se deshilacha mucho, también puedes rematar los bordes de cada pieza nada más cortarla. ¦ Di solito subito dopo ogni cucitura, prima che un'altra la incroci. Se la stoffa si sfilaccia molto, puoi anche rifinire i bordi di ogni pezzo appena tagliato.
+1229|¿Qué acabado es mejor para telas transparentes o delicadas? ¦ Qual è la finitura migliore per stoffe trasparenti o delicate?
+1230|La costura francesa. Encierra por completo los bordes cortados, así que no se transparenta nada en gasa, voile o batista. ¦ La cucitura francese. Chiude completamente i bordi tagliati, quindi non si vede nulla attraverso chiffon, voile o batista.
+1231|¿Hay que rematar las costuras del punto? ¦ La maglina ha bisogno di una finitura?
+1232|La mayoría del punto no se deshilacha, así que puedes dejar los bordes sin rematar. Si quieres un interior más limpio, usa un zigzag estrecho o la remalladora, que además mantienen la elasticidad de la costura. ¦ La maggior parte della maglina non si sfilaccia, quindi puoi lasciare i bordi grezzi. Per un interno più ordinato usa uno zigzag stretto o la tagliacuci, che mantengono anche elastica la cucitura.
+1233|¿Costuras rematadas? [Descubre más tutoriales de costura](1). ¦ Cuciture rifinite? [Scopri altri tutorial di cucito](1).

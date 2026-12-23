@@ -1,0 +1,32 @@
+1597|Tu talla de patrón no es tu talla de tienda. Escribe tu pecho, cintura y cadera, dinos qué vas a coser y con qué tela, y esta calculadora gratis encuentra tu talla en nuestra tabla de mujer (de la US 00 a la 22, XXS a 4XL), con consejos si estás entre dos tallas. ¦ La taglia del cartamodello non è quella dei negozi. Inserisci seno, vita e fianchi, dicci cosa cuci e con quale stoffa, e questo calcolatore gratuito trova la tua taglia nella nostra tabella donna (da US 00 a 22, XXS–4XL), con consigli se sei tra due taglie.
+1598|**Tallas** US 00–22 (XXS–4XL) ¦ **Taglie** US 00–22 (XXS–4XL)
+1599|**Necesitas** cinta métrica ¦ **Ti serve** un metro da sarta
+1600|Esta calculadora de tallas de patrones compara tu pecho, cintura y cadera con una tabla de tallas estándar, así sabes en segundos qué talla de patrón eres, aunque estés entre dos tallas. ¦ Questo calcolatore confronta seno, vita e fianchi con una tabella taglie standard, così sai in pochi secondi qual è la tua taglia di cartamodello, anche se cadi tra due taglie.
+1601|**En resumen:** tops y vestidos → elige por el pecho; faldas y pantalones → por la cadera; entre dos tallas en tejido plano → la mayor. ¦ **In breve:** top e abiti → scegli in base al seno; gonne e pantaloni → in base ai fianchi; tra due taglie con tessuto non elastico → la più grande.
+1602|Cómo usar la calculadora de tallas ¦ Come usare il calcolatore della taglia
+1603|**Mide tu pecho, cintura y cadera** sobre la ropa interior, con la cinta horizontal y ajustada. Sigue [cómo tomar tus medidas](1). ¦ **Misura seno, vita e fianchi** sopra la biancheria, con il metro orizzontale e aderente. Segui [come prendere le misure](1).
+1604|**Elige qué vas a coser**: la calculadora usa la medida clave que corresponde. ¦ **Scegli cosa vuoi cucire**: il calcolatore usa la misura chiave giusta.
+1605|**Elige la tela**: con punto elástico se puede bajar una talla, con tejido plano no. ¦ **Scegli la stoffa**: con una maglina elastica si può scendere di una taglia, con un tessuto non elastico no.
+1606|**Lee el consejo** y mira las tallas marcadas en la tabla. ¦ **Leggi il consiglio** e guarda le taglie evidenziate nella tabella.
+1607|Por qué tu talla de patrón es distinta de la de tienda ¦ Perché la taglia del cartamodello è diversa da quella dei negozi
+1608|Las tiendas «achican» las etiquetas y cada marca tiene su tabla. Los patrones se trazan a partir de medidas del cuerpo, así que suelen salir una o dos tallas más que lo que compras. Es normal: elige siempre por tus medidas. Más en [cómo elegir la talla de un patrón de costura](1). ¦ I negozi «rimpiccioliscono» le etichette e ogni marca ha la sua tabella. I cartamodelli nascono dalle misure del corpo, quindi spesso risultano una o due taglie più grandi di quella che compri. È normale: scegli sempre in base alle misure. Di più in [come scegliere la taglia del cartamodello](1).
+1609|¿Entre dos tallas? ¦ Tra due taglie?
+1610|Sigue la medida clave de la prenda. En tejido plano, elige la talla mayor; en punto elástico, la menor suele quedar bien. Si tu pecho y tu cadera son de tallas distintas, imprime las dos y dibuja una línea suave entre ellas en la cintura. ¦ Segui la misura chiave del capo. Con un tessuto non elastico scegli la taglia più grande; con una maglina elastica di solito va bene la più piccola. Se seno e fianchi sono di taglie diverse, stampa entrambe e disegna una linea morbida tra le due in vita.
+1611|Nuestra tabla de tallas en breve ¦ La nostra tabella taglie in breve
+1612|Talla ¦ Taglia
+1613|Pecho (cm) ¦ Seno (cm)
+1614|Cintura (cm) ¦ Vita (cm)
+1615|Cadera (cm) ¦ Fianchi (cm)
+1616|Letra ¦ Lettera
+1617|¿Quieres comparar con las tallas de tienda de otros países? Usa nuestro [conversor de tallas de ropa](1). ¦ Vuoi confrontarla con le taglie dei negozi di altri Paesi? Usa il nostro [convertitore di taglie](1).
+1618|¿Qué talla de patrón soy? ¦ Che taglia di cartamodello sono?
+1619|Mide tu pecho, cintura y cadera y compáralos con la tabla de medidas del cuerpo del patrón, no con tu talla de tienda. Para tops, mira el pecho; para faldas y pantalones, la cadera. ¦ Misura seno, vita e fianchi e confrontali con la tabella delle misure del corpo del cartamodello, non con la taglia dei negozi. Per i top guarda il seno, per gonne e pantaloni i fianchi.
+1620|¿Por qué mi talla de patrón es mayor que la de mi ropa? ¦ Perché la mia taglia di cartamodello è più grande di quella dei vestiti?
+1621|Las casas de patrones usan medidas estándar del cuerpo, mientras que las tiendas ponen en la etiqueta una talla menor. Una 38 de tienda es a menudo una 40 o una 42 en un patrón. ¦ Le case di cartamodelli usano misure standard del corpo, mentre i negozi mettono in etichetta una taglia più piccola. Una 42 di negozio è spesso una 44 o una 46 in un cartamodello.
+1622|Entre dos tallas, ¿elijo la mayor o la menor? ¦ Tra due taglie, prendo la più grande o la più piccola?
+1623|En tejido plano, la mayor. En punto elástico con holgura negativa, la menor. En un vestido, elige por el pecho y pasa a otra talla en la cadera si hace falta. ¦ Con un tessuto non elastico, la più grande. Con una maglina ad agio negativo, la più piccola. Per un abito scegli in base al seno e passa a un'altra taglia sui fianchi se serve.
+1624|¿Qué tallas son XXS a 4XL en vuestros patrones? ¦ A quali taglie corrispondono XXS–4XL nei vostri cartamodelli?
+1625|Nuestros patrones de mujer van de la US 00 (XXS) a la 22 (4XL): 00 XXS, 0–2 XS, 4–6 S, 8–10 M, 12–14 L, 16 XL, 18 2XL, 20 3XL, 22 4XL. En tallas españolas, de la 36 a la 56. ¦ I nostri cartamodelli da donna vanno da US 00 (XXS) a 22 (4XL): 00 XXS, 0–2 XS, 4–6 S, 8–10 M, 12–14 L, 16 XL, 18 2XL, 20 3XL, 22 4XL. In taglie italiane, dalla 40 alla 60.
+1626|¿Ya tienes tu talla? Ahora calcula [cuánta tela necesitas](1). ¦ Trovata la taglia? Ora calcola [quanta stoffa ti serve](1).
+1627|Calculadora de tallas de patrones de costura ¦ Calcolatore taglia cartamodello
+1628|Encuentra tu talla de patrón con tu pecho, cintura y cadera. Calculadora gratis con nuestra tabla US 00–22 (XXS–4XL), consejos para combinar tallas y tallas europeas. ¦ Trova la tua taglia di cartamodello da seno, vita e fianchi. Calcolatore gratuito con la nostra tabella US 00–22 (XXS–4XL), consigli per unire le taglie e taglie europee.

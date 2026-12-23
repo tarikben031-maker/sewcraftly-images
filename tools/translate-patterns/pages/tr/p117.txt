@@ -1,0 +1,121 @@
+94|¿Acabas de descargar uno de nuestros patrones de costura PDF y no sabes por dónde empezar? Esta guía te explica nuestros archivos paso a paso, desde elegir el archivo correcto hasta tener el patrón de papel a tamaño real sobre la mesa. ¦ Hai appena scaricato uno dei nostri cartamodelli PDF e non sai da dove iniziare? Questa guida ti spiega i nostri file passo dopo passo, dalla scelta del file giusto al cartamodello di carta a grandezza naturale sul tavolo.
+95|**Tiempo** 30–60 min ¦ **Tempo** 30–60 min
+97|**Papel** A4, US Letter o A0 ¦ **Carta** A4, US Letter o A0
+98|**Material** tijeras, celo, regla ¦ **Strumenti** forbici, nastro adesivo, righello
+99|**En resumen:** elige la carpeta de tu papel → abre el PDF de tu talla → imprime la página 1 al 100 % → comprueba el cuadrado de prueba → imprime las hojas del patrón → corta los bordes derechos, pega fila por fila y recorta las piezas. ¦ **In breve:** scegli la cartella della tua carta → apri il PDF della tua taglia → stampa la pagina 1 al 100% → controlla il quadrato di prova → stampa i fogli del cartamodello → taglia i bordi destri, unisci riga per riga e ritaglia i pezzi.
+100|1. Elige la carpeta correcta ¦ 1. Scegli la cartella giusta
+101|Cada patrón viene en tres carpetas. Contienen el mismo patrón, preparado para distintos papeles: ¦ Ogni cartamodello arriva in tre cartelle. Contengono lo stesso cartamodello, preparato per carte diverse:
+102|Carpeta ¦ Cartella
+103|Papel ¦ Carta
+104|Ideal para ¦ Ideale per
+105|A4 SIZES ¦ A4 SIZES
+106|A4 (21 × 29,7 cm) ¦ A4 (21 × 29,7 cm)
+107|Impresoras de casa en Europa y en la mayoría de países ¦ Stampanti di casa in Europa e nella maggior parte dei Paesi
+108|US LETTER SIZES ¦ US LETTER SIZES
+109|US Letter (21,6 × 27,9 cm) ¦ US Letter (21,6 × 27,9 cm)
+110|Impresoras de casa en EE. UU., Canadá y México ¦ Stampanti di casa negli USA e in Canada
+111|A0 SIZES ¦ A0 SIZES
+112|A0 (84 × 119 cm) ¦ A0 (84 × 119 cm)
+113|Copisterías, impresoras de gran formato y proyectores ¦ Copisterie, stampanti di grande formato e proiettori
+114|2. Abre el archivo de tu talla ¦ 2. Apri il file della tua taglia
+115|En cada carpeta hay **un PDF por talla**, por ejemplo de **SIZE 00** a **SIZE 22** en nuestros patrones de mujer. Las tallas cambian de un patrón a otro: los infantiles, por ejemplo, tienen las suyas. Busca tu talla en la tabla de la página del patrón (¿dudas? lee [cómo elegir tu talla](1)) y abre solo ese archivo. Imprimes únicamente tu talla, así que no hay líneas de más. ¦ In ogni cartella c'è **un PDF per taglia**, per esempio da **SIZE 00** a **SIZE 22** nei nostri cartamodelli da donna. Le taglie cambiano da un cartamodello all'altro: quelli per bambini, per esempio, hanno le loro. Cerca la tua taglia nella tabella della pagina del cartamodello (hai dubbi? leggi [come scegliere la taglia](1)) e apri solo quel file. Stampi soltanto la tua taglia, quindi non ci sono linee in più da seguire.
+116|Tres carpetas, un archivo PDF por talla ¦ Tre cartelle, un file PDF per taglia
+117|impresora de casa ¦ stampante di casa
+118|impresora, EE. UU. ¦ stampante, USA
+119|copistería ¦ copisteria
+120|SIZE 00.pdf ¦ SIZE 00.pdf
+121|SIZE 0.pdf ¦ SIZE 0.pdf
+122|SIZE 2.pdf ¦ SIZE 2.pdf
+123|SIZE 4.pdf ¦ SIZE 4.pdf
+124|SIZE 6.pdf ¦ SIZE 6.pdf
+125|SIZE 8.pdf ¦ SIZE 8.pdf
+126|SIZE 10.pdf ¦ SIZE 10.pdf
+127|SIZE 12.pdf ¦ SIZE 12.pdf
+128|SIZE 14.pdf ¦ SIZE 14.pdf
+129|SIZE 16.pdf ¦ SIZE 16.pdf
+130|SIZE 18.pdf ¦ SIZE 18.pdf
+131|SIZE 20.pdf ¦ SIZE 20.pdf
+132|SIZE 22.pdf ¦ SIZE 22.pdf
+133|Ejemplo con un patrón de mujer: un archivo por talla, aquí la talla US 8 (42) en A4. ¦ Esempio con un cartamodello da donna: un file per taglia, qui la taglia US 8 (46) in A4.
+134|Abre el archivo con **Adobe Acrobat Reader** (gratis, versión de ordenador). Los navegadores y las apps del móvil suelen encoger las páginas para que quepan, y la escala cambia sin avisar. ¦ Apri il file con **Adobe Acrobat Reader** (gratis, versione per computer). I browser e le app del telefono spesso rimpiccioliscono le pagine per farle entrare nel foglio, e la scala cambia senza avviso.
+135|**¿Entre dos tallas?** Elige según la medida que recomienda el patrón (por ejemplo, la cadera en pantalones y shorts, el pecho en tops y vestidos). También puedes imprimir los dos archivos y pasar de una línea a otra. ¦ **Tra due taglie?** Scegli in base alla misura consigliata dal cartamodello (per esempio i fianchi per pantaloni e shorts, il seno per top e abiti). Puoi anche stampare i due file e passare da una linea all'altra.
+136|3. Qué contiene el archivo ¦ 3. Cosa contiene il file
+137|Todos los archivos siguen el mismo orden, así siempre sabes dónde mirar: ¦ Tutti i file seguono lo stesso ordine, così sai sempre dove guardare:
+138|Qué contiene cada archivo de talla ¦ Cosa contiene ogni file di taglia
+139|Página 1 ¦ Pagina 1
+140|cuadrado de prueba ¦ quadrato di prova
+141|Página 2 ¦ Pagina 2
+142|piezas e info ¦ pezzi e info
+143|Página 3 ¦ Pagina 3
+144|esquema ¦ schema
+145|Página 4 → ¦ Pagina 4 →
+146|hojas del patrón ¦ fogli cartamodello
+147|Las tres primeras páginas son informativas. El patrón empieza en la página 4. ¦ Le prime tre pagine sono informative. Il cartamodello inizia a pagina 4.
+148|**Página 1**: la página de prueba, con un cuadrado de 4 × 4 pulgadas (101,5 mm) y espacio para notas. ¦ **Pagina 1**: la pagina di prova, con un quadrato di 4 × 4 pollici (101,5 mm) e lo spazio per le note.
+149|**Página 2**: el margen de costura, la lista de piezas, cuántas cortar de cada una y las medidas del patrón. ¦ **Pagina 2**: il margine di cucitura, l'elenco dei pezzi, quanti tagliarne di ciascuno e le misure del cartamodello.
+150|**Página 3**: el esquema de montaje, que muestra cómo encajan todas las hojas. ¦ **Pagina 3**: lo schema di montaggio, che mostra come si uniscono tutti i fogli.
+151|**A partir de la página 4**: las hojas del patrón. ¦ **Da pagina 4 in poi**: i fogli del cartamodello.
+152|4. Imprime la página 1 y comprueba la escala ¦ 4. Stampa la pagina 1 e controlla la scala
+153|Imprime primero solo la página 1, con estos ajustes: ¦ Stampa prima solo la pagina 1, con queste impostazioni:
+154|Ajuste ¦ Impostazione
+155|Elige ¦ Scegli
+156|Por qué ¦ Perché
+157|Páginas ¦ Pagine
+158|Compruebas la escala antes de gastar todo el papel ¦ Controlli la scala prima di usare tutta la carta
+159|Tamaño / Escala ¦ Dimensioni / Scala
+160|**Tamaño real** o **100 %** ¦ **Dimensioni effettive** o **100%**
+161|«Ajustar» o «Reducir» hacen el patrón más pequeño ¦ «Adatta» o «Riduci» rimpiccioliscono il cartamodello
+162|El mismo que tu carpeta ¦ Lo stesso della tua cartella
+163|Archivo A4 en papel A4, archivo Letter en papel Letter ¦ File A4 su carta A4, file Letter su carta Letter
+164|Doble cara ¦ Fronte-retro
+165|No ¦ No
+166|Las hojas se pegan una al lado de la otra ¦ I fogli si uniscono uno accanto all'altro
+167|Mide el cuadrado con una regla. Debe medir exactamente **4 × 4 pulgadas (101,5 mm)** por cada lado. ¦ Misura il quadrato con un righello. Deve essere esattamente di **4 × 4 pollici (101,5 mm)** per lato.
+168|Medir el cuadrado de prueba de 4 pulgadas ¦ Misurare il quadrato di prova di 4 pollici
+169|¿Exacto? Imprime ¦ Esatto? Stampa
+170|el patrón ¦ il cartamodello
+171|El cuadrado de la página 1 debe medir exactamente 101,5 mm (4 pulgadas). ¦ Il quadrato a pagina 1 deve misurare esattamente 101,5 mm (4 pollici).
+172|Incluso 2–3 mm de diferencia se van sumando por todo el patrón y cambian el ajuste. Corrige la configuración antes de seguir: mira la tabla de problemas más abajo. ¦ Anche solo 2–3 mm di differenza si sommano su tutto il cartamodello e cambiano la vestibilità. Correggi le impostazioni prima di continuare: guarda la tabella dei problemi più sotto.
+173|5. Imprime las hojas del patrón ¦ 5. Stampa i fogli del cartamodello
+174|Cuando el cuadrado esté bien, imprime de la **página 4 a la última** con los mismos ajustes. Las páginas 2 y 3 no hacen falta, pero tener la 3 (el esquema de montaje) a mano facilita el paso siguiente. ¦ Quando il quadrato è giusto, stampa da **pagina 4 all'ultima** con le stesse impostazioni. Le pagine 2 e 3 non sono indispensabili, ma tenere vicino la 3 (lo schema di montaggio) rende più facile il passaggio successivo.
+175|Las prendas largas, como los vestidos maxi, pueden tener muchas hojas. En ese caso, el archivo A0 te ahorra mucho papel y mucho celo (lo verás más abajo). ¦ I capi lunghi, come gli abiti maxi, possono avere molti fogli. In quel caso il file A0 ti fa risparmiare tanta carta e tanto nastro (vedi più sotto).
+176|6. Ordena las hojas en filas ¦ 6. Disponi i fogli in righe
+177|Cada hoja del patrón lleva un número en la esquina, como **3/2**. El primer número es la **columna** y el segundo la **fila**. Agrupa las hojas por el segundo número: la fila 1 es 1/1, 2/1, 3/1, etc.; la fila 2 es 1/2, 2/2, 3/2. Usa el esquema de la página 3 para comprobar el orden. ¦ Ogni foglio del cartamodello ha un numero nell'angolo, come **3/2**. Il primo numero è la **colonna**, il secondo la **riga**. Raggruppa i fogli in base al secondo numero: la riga 1 è 1/1, 2/1, 3/1 e così via, la riga 2 è 1/2, 2/2, 3/2. Usa lo schema a pagina 3 per controllare l'ordine.
+178|Hojas agrupadas en filas por el segundo número ¦ Fogli raggruppati in righe in base al secondo numero
+179|Fila 1 ¦ Riga 1
+180|Fila 2 ¦ Riga 2
+181|= columna 3, fila 2 ¦ = colonna 3, riga 2
+182|corta solo el borde derecho ¦ taglia solo il bordo destro
+183|une esquinas y cruces ¦ allinea angoli e croci
+184|Cada hoja se superpone al borde derecho de la anterior ¦ Ogni foglio si sovrappone al bordo destro del precedente
+185|Agrupa las hojas por filas y colócalas de izquierda a derecha. ¦ Raggruppa i fogli per righe e disponili da sinistra a destra.
+186|7. Corta y pega ¦ 7. Taglia e unisci
+187|Corta el **borde derecho** de cada hoja por la línea discontinua. No cortes más allá de esa línea o las hojas no encajarán. ¦ Taglia il **bordo destro** di ogni foglio lungo la linea tratteggiata. Non tagliare oltre la linea, altrimenti i fogli non combaciano.
+188|Coloca la hoja 1/1 sobre la 2/1, superponiendo el borde derecho. Haz coincidir las esquinas y las cruces y sujétala con un alfiler o un trocito de celo. ¦ Appoggia il foglio 1/1 sul 2/1, sovrapponendo il bordo destro. Fai combaciare angoli e croci e fermalo con uno spillo o un pezzetto di nastro.
+189|Cuando todo encaje, pega la unión entera. Termina la fila de la misma manera. ¦ Quando tutto combacia, incolla l'intera giunzione. Completa la riga allo stesso modo.
+190|Monta cada fila y después une las filas entre sí, haciendo coincidir las esquinas y las cruces de los bordes. ¦ Completa ogni riga, poi unisci le righe tra loro facendo combaciare angoli e croci lungo i bordi.
+191|**Truco:** trabaja en el suelo o en una mesa grande y pega fila por fila. Los pequeños errores se ven y se corrigen mejor antes de unir las filas. ¦ **Trucco:** lavora sul pavimento o su un tavolo grande e procedi riga per riga. I piccoli errori si vedono e si correggono meglio prima di unire le righe.
+192|8. Recorta las piezas del patrón ¦ 8. Ritaglia i pezzi del cartamodello
+193|Corta por las líneas del patrón. Mira en la página 2 la lista de piezas y cuántas cortar de cada una, y traslada todas las marcas: hilo de la tela, piquetes, líneas de doblez y puntos. Escribe el nombre del patrón y la talla en cada pieza. ¦ Taglia lungo le linee del cartamodello. Controlla a pagina 2 l'elenco dei pezzi e quanti tagliarne di ciascuno, poi riporta tutti i segni: drittofilo, tacche, linee di piega e punti. Scrivi il nome del cartamodello e la taglia su ogni pezzo.
+194|Imprimir el archivo A0 ¦ Stampare il file A0
+195|En la carpeta **A0 SIZES**, las páginas 1 a 3 son las mismas hojas informativas en A4 y **a partir de la página 4 son hojas A0 completas**. Imprime la página 1 en casa para comprobar los datos de tu talla y lleva el archivo a una copistería: pide que impriman **de la página 4 al final en papel A0, al 100 % de escala**. No hay que cortar ni pegar. El archivo A0 también sirve para proyector de costura. ¿Solo tienes las hojas A4 o US Letter de un patrón? Usa nuestro [conversor gratuito de patrón A4 a A0](1) y tendrás un archivo para copistería. ¦ Nella cartella **A0 SIZES** le pagine da 1 a 3 sono le stesse pagine informative in A4 e **da pagina 4 in poi ci sono fogli A0 interi**. Stampa la pagina 1 a casa per controllare i dati della tua taglia, poi porta il file in copisteria e chiedi di stampare **da pagina 4 alla fine su carta A0, in scala 100%**. Niente da tagliare né da unire. Il file A0 funziona anche con un proiettore da cucito. Hai solo i fogli A4 o US Letter di un cartamodello? Con il nostro [convertitore gratuito da A4 ad A0](1) ottieni un file per la copisteria.
+196|Solución de problemas ¦ Risolvere i problemi
+197|Problema ¦ Problema
+198|Cómo solucionarlo ¦ Come risolverlo
+199|El cuadrado mide menos de 4 pulgadas ¦ Il quadrato misura meno di 4 pollici
+200|La escala estaba en «Ajustar» o «Reducir». Elige «Tamaño real» o 100 % e imprime de nuevo. ¦ La scala era su «Adatta» o «Riduci». Scegli «Dimensioni effettive» o 100% e stampa di nuovo.
+201|El cuadrado se desvía unos milímetros ¦ Il quadrato è sbagliato di qualche millimetro
+202|Puede que tu impresora esté escalando. Desactiva «Sin bordes» o «Ajustar al papel» en los ajustes de la propia impresora. ¦ Forse la stampante sta ridimensionando. Disattiva «Senza bordi» o «Adatta alla carta» nelle impostazioni della stampante.
+203|Salen páginas en blanco o faltan líneas ¦ Escono pagine bianche o mancano delle linee
+204|En Acrobat Reader, abre Avanzado en la ventana de impresión y marca «Imprimir como imagen». ¦ In Acrobat Reader apri Avanzate nella finestra di stampa e spunta «Stampa come immagine».
+205|Las líneas no coinciden en las uniones ¦ Le linee non combaciano nelle giunzioni
+206|Comprueba que has cortado solo el borde derecho, justo por la línea discontinua, y que las cruces se superponen. ¦ Controlla di aver tagliato solo il bordo destro, esattamente sulla linea tratteggiata, e che le croci si sovrappongano.
+207|No sé dónde va cada hoja ¦ Non capisco dove va ogni foglio
+208|Lee los números como columna/fila y compáralos con el esquema de montaje de la página 3. ¦ Leggi i numeri come colonna/riga e confrontali con lo schema di montaggio a pagina 3.
+209|¿Qué carpeta debo usar? ¦ Quale cartella devo usare?
+210|La que corresponda al papel de tu impresora: A4 SIZES para papel A4, US LETTER SIZES para papel Letter. Usa A0 SIZES solo para una copistería o un proyector. ¦ Quella che corrisponde alla carta della tua stampante: A4 SIZES per la carta A4, US LETTER SIZES per la carta Letter. Usa A0 SIZES solo per la copisteria o un proiettore.
+211|¿Necesito una impresora a color? ¦ Mi serve una stampante a colori?
+212|No. En blanco y negro va perfecto, porque cada archivo contiene una sola talla. ¦ No. Il bianco e nero va benissimo, perché ogni file contiene una sola taglia.
+213|¿Puedo volver a usar el patrón en otra talla? ¦ Posso riusare il cartamodello in un'altra taglia?
+214|Sí. Abre e imprime el archivo de la otra talla. Para conservar tu patrón impreso, también puedes calcarlo en papel de patronaje. ¦ Sì. Apri e stampa il file dell'altra taglia. Per conservare il cartamodello stampato, puoi anche ricalcarlo su carta da modelli.
+215|¿Lista para coser? [Mira nuestros patrones de costura](1) y elige tu próximo proyecto. ¦ Pronta a cucire? [Sfoglia i nostri cartamodelli](1) e scegli il prossimo progetto.

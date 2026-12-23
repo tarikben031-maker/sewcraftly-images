@@ -1,0 +1,109 @@
+1136|Tous les tissus tissés s’effilochent, et une couture laissée à vif se défait petit à petit au lavage. C’est la finition des marges de couture qui fait durer un vêtement cousu main et le rend aussi beau à l’intérieur qu’à l’extérieur. Ce guide vous montre comment finir vos coutures avec une machine à coudre ordinaire, avec ou sans surjeteuse, et quelle finition choisir pour chaque tissu.
+1137|**Durée** 5 à 15 min par couture
+96|**Niveau** Débutant
+1138|**Pour** Tous les tissus tissés
+1139|**Outils** Machine à coudre, ciseaux cranteurs (facultatif), surjeteuse (facultatif)
+1140|**En bref :** cousez la couture → choisissez une finition adaptée au tissu → finissez les bords avant de croiser la couture avec une autre → repassez.
+1141|1. Choisir la bonne finition de couture
+1142|Finition
+1143|Machine
+104|Idéale pour
+1144|À éviter pour
+1145|Zigzag
+1146|Toute machine
+1147|Coton, lin, sergé, denim
+1148|Voiles très fins
+1149|Bords crantés
+1150|Ciseaux cranteurs
+1151|Cotons stables, laine, feutrine
+1152|Tissus qui s’effilochent beaucoup
+1153|Bord replié piqué
+1154|Cotons légers à moyens, popeline à chemise
+1155|Tissus épais (trop d’épaisseur)
+1156|Couture anglaise
+1157|Tissus transparents, voile, batiste, soie, vêtements enfant
+1158|Coutures courbes, tissus épais
+1159|Couture rabattue
+1160|Chemises, jeans, vêtements de travail, pièces réversibles
+1161|Courbes, tissus fins
+1162|Bordée de biais (Hong Kong)
+1163|Toute machine + bande de biais
+1164|Vestes et manteaux non doublés, laine
+1165|Vêtements légers
+1166|Surjetée
+1167|Surjeteuse
+1168|Presque tous les tissus, mailles
+1169|Voiles qui laissent voir les fils
+1170|Vous hésitez ? Le zigzag convient à la plupart des tissus pour débutantes, et la couture anglaise est le meilleur choix dès que l’intérieur du vêtement peut se voir. Voir aussi [comment choisir son tissu](1).
+1171|2. Finition au zigzag (sans surjeteuse)
+1172|Finition au zigzag : le point zigzag est cousu le long du bord brut et l’aiguille tombe à droite juste à côté du tissu
+1173|Largeur 3 à 5 mm
+1174|longueur 1,5 à 2,5 mm
+1175|Aiguille juste hors du bord
+1176|le bord ne s’effiloche plus
+1177|Un zigzag cousu sur le bord est la finition la plus rapide sur n’importe quelle machine à coudre.
+1178|**Cousez la couture** et repassez-la telle quelle, pour fixer les points.
+1179|**Réglez un zigzag** d’environ 3 à 5 mm de large et 1,5 à 2,5 mm de long. Faites d’abord un essai sur une chute.
+1180|**Piquez le long de chaque bord brut** pour que l’aiguille tombe à droite juste à côté du tissu. Si votre tissu roulotte, cousez le zigzag à 5 mm du bord et recoupez au ras des points.
+1181|**Ouvrez la couture au fer** (chaque marge finie séparément) ou couchez-la d’un côté (les deux finies ensemble).
+1182|**Astuce :** beaucoup de machines ont un point de surfilage et un pied de surfilage. Le résultat est très proche d’une surjeteuse.
+1183|3. Finition aux ciseaux cranteurs
+1184|Recoupez les marges de couture aux ciseaux cranteurs, à environ 3 mm du bord. La coupe en zigzag ralentit l’effilochage sans ajouter d’épaisseur. Elle convient aux tissus stables et à l’intérieur des vêtements doublés, mais elle n’est pas assez solide pour un tissage lâche ou pour des vêtements souvent lavés. Pour plus de solidité, piquez un point droit à 6 mm du bord avant de cranter.
+1185|4. Finition au bord replié piqué
+1110|Ouvrez la couture au fer.
+1186|**Repliez chaque bord brut** de 3 à 6 mm et repassez.
+1187|**Piquez près du pli** dans la marge de couture seulement, sans prendre le vêtement.
+1188|L’intérieur est très net sur la popeline et les cotons légers. Utilisez-la sur des coutures droites avec une marge d’au moins 1,5 cm.
+1189|5. Couture anglaise
+1190|Couture anglaise en deux étapes : d’abord cousue envers contre envers et recoupée, puis repliée endroit contre endroit et recousue pour enfermer les bords bruts
+13|Étape 1
+1191|Envers contre envers, piquez à 6 mm,
+1192|recoupez à 3 mm
+18|Étape 2
+1193|Endroit contre endroit, repassez,
+1194|piquez à 1 cm : bords enfermés
+1195|Marge de couture totale utilisée : 1,5 cm
+1196|Pour un patron à 1 cm, piquez à 4 mm puis à 6 mm.
+1197|La couture anglaise est cousue deux fois et cache les bords bruts dans un petit tube.
+1198|**Épinglez les pièces envers contre envers** (l’inverse d’une couture normale).
+1199|**Piquez à 6 mm du bord**, puis recoupez la marge à 3 mm.
+1200|**Ouvrez la couture au fer, puis repliez** les pièces endroit contre endroit le long de la couture et repassez à plat.
+1201|**Piquez de nouveau à 1 cm du pli.** Les bords bruts sont maintenant enfermés.
+1202|**Couchez la couture d’un côté au fer** et vérifiez sur l’endroit qu’aucun fil ne dépasse.
+1203|Si votre patron a une marge de couture de 1 cm au lieu de 1,5 cm, piquez la première couture à 4 mm et la seconde à 6 mm.
+1204|6. Couture rabattue
+1205|**Cousez la couture** envers contre envers avec toute la marge de couture.
+1206|**Recoupez une des marges** à environ 3 mm.
+1207|**Repliez la marge la plus large sur la plus étroite**, rentrez son bord brut et repassez-la à plat contre le vêtement.
+1208|**Surpiquez près du pli** à travers toutes les épaisseurs. Vous voyez maintenant deux rangs de piqûre parallèles sur l’endroit.
+1209|C’est la couture solide des jeans et des chemises classiques. Un pied pour couture rabattue va plus vite, mais elle se fait facilement avec un pied ordinaire et un bon repassage.
+1210|7. Finition bordée de biais (Hong Kong)
+1211|Coupez des bandes de biais d’environ 3 cm de large dans une doublure légère ou un coton. Cousez une bande sur chaque marge de couture, endroit contre endroit, à 6 mm du bord. Rabattez la bande autour du bord brut vers l’arrière et piquez dans le sillon depuis l’endroit. C’est la finition la plus soignée pour les vestes et manteaux non doublés, avec une jolie touche de couleur à l’intérieur.
+1212|8. Finition à la surjeteuse
+1213|La surjeteuse coupe, coud et enveloppe le bord en un seul passage : c’est la finition la plus rapide, et elle convient à presque tous les tissus, mailles comprises. Finissez chaque marge séparément pour une couture ouverte au fer, ou les deux ensemble pour une couture couchée. Le couteau doit juste effleurer le bord pour ne pas entamer la marge de couture.
+196|Résoudre les problèmes
+197|Problème
+198|Solution
+1214|Le zigzag forme un tunnel (le tissu se resserre)
+1215|Réduisez la largeur du point, cousez le zigzag un peu à l’intérieur du bord, puis recoupez.
+1216|Des fils dépassent d’une couture anglaise
+1217|Recoupez la première couture plus court (3 mm ou moins) avant de replier, et repassez bien.
+1218|La couture fait une surépaisseur visible sur l’endroit
+1219|Choisissez une finition plus plate (zigzag, crantée ou surjetée) sur les tissus épais et repassez avec une pattemouille.
+1220|Les bords s’effilochent encore après le lavage
+1221|Cranter ne suffit pas : ajoutez une ligne de piqûre ou passez au zigzag.
+1222|Le biais vrille
+1223|Coupez les bandes en plein biais et repassez-les avant de coudre.
+859|Comment s’entraîner
+1224|Cousez trois coutures d’essai sur des chutes de votre tissu, une au zigzag, une anglaise et une rabattue, et lavez-les une fois pour voir comment elles tiennent. Passez ensuite à un vrai projet : découvrez nos [patrons de hauts](1), nos [patrons de robes](2) et nos [patrons de pantalons](3) gratuits.
+78|Questions fréquentes
+1225|Faut-il une surjeteuse pour finir ses coutures ?
+1226|Non. Un point zigzag, une couture anglaise ou un bord replié piqué avec une machine ordinaire donnent une finition nette et solide. La surjeteuse est plus rapide, mais pas indispensable.
+1227|Quand faut-il finir les bords de couture ?
+1228|En général juste après chaque couture, avant qu’elle soit croisée par une autre. Pour les tissus qui s’effilochent beaucoup, vous pouvez aussi finir les bords de chaque pièce juste après la coupe.
+1229|Quelle finition choisir pour un tissu transparent ou délicat ?
+1230|La couture anglaise. Elle enferme complètement les bords bruts : rien ne se voit à travers la mousseline, le voile ou la batiste.
+1231|Faut-il finir les coutures sur la maille ?
+1232|La plupart des mailles ne s’effilochent pas, les bords peuvent donc rester à vif. Pour un intérieur plus net, utilisez un zigzag étroit ou une surjeteuse, qui gardent aussi l’élasticité de la couture.
+1233|Vos coutures sont finies ? [Découvrez d’autres tutoriels de couture](1).
+1883|Voici de vrais vêtements cousus à partir de nos modèles de patrons. Les photos et les avis ont été partagés par des clientes de notre boutique de patrons. Vous avez cousu quelque chose avec l’un de nos patrons gratuits ? Envoyez-nous une photo ci-dessous : nous vérifions chaque création et l’ajoutons à cette page.
