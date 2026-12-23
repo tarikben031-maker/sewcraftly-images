@@ -33,3 +33,18 @@
 271|it|Cartamodelli completi due pezzi donna gratis - SewCraftly|Cartamodelli di completi due pezzi da donna gratis in PDF: top con gonna o pantaloni, in A4 e US Letter, taglie 40–60, con istruzioni passo dopo passo.|Cartamodelli gratuiti di completi due pezzi da donna: un top con gonna o pantaloni, pensati per essere cuciti e indossati insieme o abbinati al resto del guardaroba. Ogni cartamodello è un PDF gratuito in A4 e US Letter, dalla XXS alla 4XL (40–60), con una tabella taglie per ogni pezzo, così puoi cucire una taglia diversa sopra e sotto, la stoffa necessaria per il completo intero e istruzioni illustrate passo dopo passo per scolli, cerniere invisibili, cinturini e orli. Scegli lino o viscosa per l’estate o cotone per tutti i giorni, e controlla livello e stoffe consigliate in ogni cartamodello prima di iniziare.
 17|es|Patrones de costura fáciles y gratis en PDF - SewCraftly|Patrones de costura fáciles y gratis para principiantes: vestidos, pantalones, tops y faldas con pocas piezas, en PDF A4 y US Letter, con instrucciones.|Patrones de costura fáciles para principiantes, todos gratis en PDF. Cada patrón tiene una construcción sencilla, pocas piezas e instrucciones ilustradas paso a paso, para que cosas tu primer vestido, pantalón, top o falda con confianza. Todos los patrones fáciles vienen de la talla XXS a la 4XL, en A4 y US Letter.
 17|it|Cartamodelli facili per principianti, gratis in PDF - SewCraftly|Cartamodelli facili e gratuiti per principianti: abiti, pantaloni, top e gonne con pochi pezzi, in PDF A4 e US Letter, con istruzioni passo dopo passo.|Cartamodelli facili per principianti, tutti gratis in PDF. Ogni cartamodello ha una costruzione semplice, pochi pezzi e istruzioni illustrate passo dopo passo, così cuci il tuo primo abito, pantalone, top o gonna con sicurezza. Tutti i cartamodelli facili vanno dalla taglia XXS alla 4XL, in A4 e US Letter.
+# NL titles (term id of the NL term itself, no text: descriptions exist already)
+=285|nl|Gratis naaipatronen dames – PDF XXS–4XL - SewCraftly||
+=287|nl|Gratis jurkpatronen – PDF naaipatronen XXS–4XL - SewCraftly||
+=289|nl|Gratis naaipatronen tops en blouses (PDF) - SewCraftly||
+=291|nl|Gratis naaipatronen broeken dames (PDF) - SewCraftly||
+=293|nl|Gratis naaipatronen shorts dames (PDF) - SewCraftly||
+=295|nl|Gratis rokpatronen – PDF naaipatronen XXS–4XL - SewCraftly||
+=297|nl|Gratis naaipatronen jassen en mantels (PDF) - SewCraftly||
+=299|nl|Gratis naaipatronen tweedelige sets (PDF) - SewCraftly||
+=371|nl|Gratis naaipatronen kinderen (PDF) - SewCraftly||
+=373|nl|Gratis naaipatronen meisjes (PDF) - SewCraftly||
+=375|nl|Gratis naaipatronen jongens (PDF) - SewCraftly|Gratis naaipatronen voor jongens als PDF: comfortabele kleding op lengte, in A4 en US Letter, met maattabel, stofadvies en stap-voor-stap uitleg.|
+=377|nl|Gratis naaipatronen heren (PDF) - SewCraftly||
+=379|nl|Gratis naaipatronen overhemden heren (PDF) - SewCraftly||
+=301|nl|Makkelijke naaipatronen voor beginners – gratis PDF - SewCraftly||
