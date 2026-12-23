@@ -1,0 +1,75 @@
+t|Patrón de camisa para niño
+la|la camisa para niño
+desc|Patrón de camisa para niño gratis: camisa de estilo vaquero con canesú en pico, cuello con pie, bolsillo y puños. PDF, tallas US 2 a 18.
+kw|patrón camisa niño pdf gratis,patrón camisa niño,patrón camisa infantil
+cov|Camisa|para niño
+sub|Canesú en pico y cuello con pie
+1|Patrón gratis de camisa para niño en PDF, camisa de estilo vaquero con canesú y cuello con pie, tallas US 2 a 18, SC1071
+2|**Prenda** Camisa de niño de manga larga con botones, canesú vaquero, cuello con pie y bolsillo de pecho
+3|**Tela** Franela de algodón, chambray, popelina, oxford, sarga
+4|Este patrón gratis de camisa para niño te da una camisa de verdad, como la de los mayores: canesú vaquero en pico detrás, cuello clásico con pie, abertura con botones, un bolsillo de pecho y puños abotonados. Cósela en franela de cuadros para los días fríos, en chambray para el cole o en popelina para las fotos de familia, en tallas infantiles US 2 a 18.
+5|**Margen de costura de 1 cm** incluido · 0,7 cm en cuello, pie y puños · sin pinzas, sin forro
+7|La espalda se cose entre dos canesús que acaban en pico en el centro, así todas las costuras de hombro quedan limpias por dentro. Los delanteros llevan tapetas integradas: a la izquierda una tapeta visible de 3 cm con los ojales y a la derecha una vista doblada con los botones. Las mangas largas montadas tienen abertura con tapeta en pico, dos pliegues y puño recto de un botón, y el corte relajado deja sitio para jugar y para una camiseta debajo.
+8|Patrón gratis de camisa para niño, vista delantera de una camisa de franela a cuadros verdes y marino con bolsillo
+9|Dibujo técnico del patrón de camisa para niño, delantero con cuello con pie, tapeta, bolsillo de pecho y puños
+10|**Vista delantera.** Cuello clásico con pie, abertura con tapeta visible, un bolsillo de pecho y mangas largas con puños abotonados.
+11|Patrón gratis de camisa para niño, vista trasera con canesú vaquero en pico y puños abotonados
+12|Dibujo técnico de la camisa para niño, espalda con canesú en pico, aberturas de manga y puños
+13|**Vista trasera.** El canesú doble acaba en pico en el centro; por debajo, la espalda es una sola pieza lisa.
+14|Delante, la doble línea del centro es la tapeta visible, el recuadro del lado izquierdo es el bolsillo de parche, y el cuello descansa sobre un pie aparte que cierra con un botón. Las tiras estrechas de las muñecas son los puños.
+15|Detrás, la línea curva que baja en V en el centro es la costura del canesú, y las pequeñas formas en punta sobre los puños son las aberturas de las mangas.
+16|Cuello clásico de pico con pie y un botón
+17|Tapetas delanteras integradas con botones y ojales
+18|Canesú vaquero en pico en la espalda, cortado doble
+19|Un bolsillo de parche en el pecho con esquinas en ángulo
+20|Mangas largas montadas con abertura en pico y dos pliegues
+21|Puños rectos con un botón cada uno, bajo recto
+22|Es un proyecto intermedio. Nada es difícil por separado, pero el canesú, el pie de cuello y las aberturas de las mangas agradecen coser despacio y planchar bien. Cada paso se explica abajo y está ilustrado en el tutorial para imprimir.
+23|Mide el pecho y la estatura y compáralos con la tabla; elige por el pecho y, si está entre dos tallas, coge la mayor. ¿No sabes cómo medir? Mira [cómo tomar las medidas](t:mes) y [cómo elegir la talla](t:size).
+24|Tallas infantiles US 2 a 18 (12 tallas), para estaturas de 91 a 178 cm. Elige por el contorno de pecho; entre dos tallas, coge la mayor: los niños crecen deprisa.
+25|El pecho es el contorno completo de la camisa terminada. El largo de la espalda se mide en el centro, de la costura del cuello al bajo; el de la manga, sin el puño.
+26|La talla 10 necesita 0,4 m de entretela. Con cuadros, rayas y estampados de una dirección, añade un 15–20 % para casar el dibujo en los delanteros, el bolsillo y el canesú.
+27|**Largo.** Añade o quita lo mismo en la espalda y los dos delanteros entre la sisa y el bajo, y en la manga entre el codo y el borde inferior. Guía completa: [cómo alargar o acortar un patrón](t:long).
+28|**Espacio para crecer.** Entre dos tallas, coge la mayor y dobla los puños los primeros meses.
+29|**Niño delgado.** Elige la talla por el pecho y alarga el cuerpo y las mangas si hace falta, en vez de subir de talla.
+30|**Tela principal:** 0,9 a 1,9 m de franela de algodón, chambray, popelina o sarga
+31|**Entretela:** 0,4 a 0,6 m de entretela termoadhesiva ligera para camisas
+32|**Botones:** 6 a 9 botones de camisa de 7 mm, más 2 pequeños para las aberturas de las mangas (opcional)
+33|Hilo a juego; hilo de pespunte opcional
+45|**12 Tira superior de la abertura**: cortar 2 + entretela
+46|**13 Tira inferior de la abertura**: cortar 2
+48|Elige un tejido plano ligero o medio que se planche bien y marque el doblez: franela de algodón cepillada para el aire vaquero, chambray o algodón tipo vaquero para el cole, popelina u oxford para días especiales, o sarga de algodón para una camisa más resistente. Las mezclas de lino y algodón son preciosas en primavera.
+49|Para una primera camisa evita las telas elásticas y las muy gruesas o resbaladizas. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo usar la entretela termoadhesiva](t:fuse).
+50|Corta en una sola capa
+51|La espalda, el canesú, el cuello y el pie están dibujados enteros: córtalos en plano, con el derecho hacia arriba.
+52|Un buen planchado hace que las tapetas, el cuello y los puños parezcan profesionales.
+53|Casa los cuadros
+54|Alinea los cuadros en los delanteros, el bolsillo y la punta del canesú.
+55|Margen de costura de 1 cm en el cuerpo, 0,7 cm en cuello, pie y puños, y 2 cm de dobladillo. Plancha cada costura antes de cruzarla con otra.
+56|**Prepara.** Pega la entretela al cuello, el pie, los puños y las tiras superiores de las aberturas, y pasa todas las marcas.
+57|**Tapetas delanteras.** Dobla y pespuntea la tapeta visible de los ojales en el delantero izquierdo y la vista de los botones en el derecho.
+58|**Bolsillo de pecho.** Haz el dobladillo superior, plancha los bordes hacia dentro y pespuntéalo en el delantero izquierdo.
+59|**Canesú vaquero.** Coloca la espalda entre los dos canesús, cose y une los delanteros con el método «burrito» para costuras limpias.
+60|**Cuello y pie.** Cose y vuelve el cuello, colócalo entre las dos piezas del pie y monta el pie en el escote.
+61|**Aberturas de las mangas.** Corta las aberturas y remátalas con la tira inferior y la superior en pico.
+62|**Monta las mangas.** Cóselas en plano en las sisas haciendo coincidir los piquetes.
+63|**Laterales y mangas.** Cose cada lateral con su manga de una sola vez.
+64|**Pliegues y puños.** Dobla los dos pliegues, prepara los puños y colócalos en los extremos de las mangas.
+65|**Bajo.** Haz un dobladillo doble de 1 cm y cose.
+66|**Botones.** Cose los ojales en la tapeta izquierda, el pie de cuello y los puños, y luego los botones.
+68|Dibujos ilustrados de cada paso, de las tapetas a los ojales
+70|**Una tapeta torcida.** Plancha cada doblez antes de coser y pespuntea desde el mismo extremo en los dos lados.
+71|**Puntas del cuello redondeadas.** Recorta las esquinas cerca de la costura y sácalas con cuidado con un utensilio de punta.
+72|**La punta del canesú descentrada.** Haz coincidir la línea central del canesú con el centro de la espalda antes de poner los alfileres.
+73|**Dos mangas derechas.** Coloca las mangas en espejo antes de cortar las aberturas.
+75|**A diario:** en franela a cuadros verdes y marino con pantalón oscuro y botas de piel, como en las fotos.
+76|**Por capas:** abierta sobre una camiseta lisa con vaqueros los días frescos.
+77|**Conjunto a juego:** añade encima nuestro [patrón de bomber infantil](p:kids-bomber-jacket-sewing-pattern), o cose la prenda de su hermana con el [patrón de sudadera para niña](p:girls-sweatshirt-sewing-pattern).
+78|Lava antes la tela como vayas a lavar la camisa. Lávala del revés y abrochada, y plánchala algo húmeda: primero el cuello, luego puños, tapetas, canesú, mangas y cuerpo.
+79|Sí: 1 cm en el cuerpo, las mangas y el canesú, y 0,7 cm en el cuello, el pie y los puños. El dobladillo es de 2 cm.
+80|Tallas infantiles US 2 a 18 (12 tallas), para estaturas de 91 a 178 cm.
+81|Es un proyecto intermedio: el canesú doble, el cuello con pie y las aberturas de las mangas piden cuidado. Con algo de práctica se puede coser siguiendo los pasos despacio.
+82|¿Puedo hacerla para una niña?
+83|Sí. La camisa tiene un corte relajado y sirve para cualquiera; elige la talla por estatura y pecho.
+84|¿Qué tela va mejor?
+85|Tejidos planos ligeros o medios que se planchen bien: franela de algodón, chambray, popelina, oxford o sarga. Evita las telas elásticas.
