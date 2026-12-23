@@ -1,0 +1,124 @@
+# EN ¦ FR ¦ DE ¦ NL  (md-lite; exact match of a whole segment)
+Front ¦ Devant ¦ Vorne ¦ Voorkant
+Back ¦ Dos ¦ Hinten ¦ Achterkant
+Download A4 ¦ Télécharger A4 ¦ A4 herunterladen ¦ Download A4
+Download US Letter ¦ Télécharger US Letter ¦ US Letter herunterladen ¦ Download US Letter
+Shop now ¦ Acheter ¦ Jetzt kaufen ¦ Nu kopen
+Care ¦ Entretien ¦ Pflege ¦ Onderhoud
+Get the pattern ¦ Télécharger le patron ¦ Schnittmuster herunterladen ¦ Download het naaipatroon
+Materials ¦ Fournitures ¦ Material ¦ Benodigdheden
+Need help completing the project? ¦ Besoin d’aide pour terminer votre projet ? ¦ Brauchst du Hilfe beim Nähen? ¦ Hulp nodig bij je project?
+Pattern pieces ¦ Pièces du patron ¦ Schnittteile ¦ Patroondelen
+Questions ¦ Questions ¦ Fragen ¦ Veelgestelde vragen
+Sewing notes ¦ Notes de couture ¦ Nähhinweise ¦ Naaitips
+Sewing steps ¦ Étapes de couture ¦ Nähschritte ¦ Naaihandleiding
+Sizing guide ¦ Guide des tailles ¦ Größentabelle ¦ Maattabel
+Tips and common mistakes ¦ Conseils et erreurs fréquentes ¦ Tipps und häufige Fehler ¦ Tips en veelgemaakte fouten
+Body measurements ¦ Mesures du corps ¦ Körpermaße ¦ Lichaamsmaten
+Common fit adjustments ¦ Ajustements courants ¦ Häufige Anpassungen ¦ Veelvoorkomende aanpassingen
+Fabric amounts ¦ Métrage de tissu ¦ Stoffbedarf ¦ Stofverbruik
+Fabrics ¦ Tissus ¦ Stoffe ¦ Stoffen
+Fit & style ¦ Coupe & style ¦ Passform & Stil ¦ Pasvorm & stijl
+Fit and style ¦ Coupe et style ¦ Passform und Stil ¦ Pasvorm en stijl
+Cutting & sewing ¦ Coupe & couture ¦ Zuschnitt & Nähen ¦ Knippen & naaien
+New to PDF patterns? Start here ¦ Vous débutez avec les patrons PDF ? Commencez ici ¦ Neu bei PDF-Schnittmustern? Hier starten ¦ Nieuw met PDF-patronen? Begin hier
+Reading the sketch ¦ Lire le croquis ¦ Die technische Zeichnung lesen ¦ De technische tekening lezen
+Invisible zipper ¦ Fermeture invisible ¦ Nahtverdeckter Reißverschluss ¦ Blinde rits
+Finished coat measurements ¦ Mesures du manteau terminé ¦ Fertigmaße des Mantels ¦ Eindmaten van de mantel
+Finished dress measurements ¦ Mesures de la robe terminée ¦ Fertigmaße des Kleides ¦ Eindmaten van de jurk
+Finished hoodie measurements ¦ Mesures du sweat à capuche terminé ¦ Fertigmaße des Hoodies ¦ Eindmaten van de hoodie
+Finished jacket measurements ¦ Mesures de la veste terminée ¦ Fertigmaße der Jacke ¦ Eindmaten van de jas
+Finished jeans measurements ¦ Mesures du jean terminé ¦ Fertigmaße der Jeans ¦ Eindmaten van de jeans
+Finished pants measurements ¦ Mesures du pantalon terminé ¦ Fertigmaße der Hose ¦ Eindmaten van de broek
+Finished shirt measurements ¦ Mesures de la chemise terminée ¦ Fertigmaße des Hemdes ¦ Eindmaten van het overhemd
+Finished shorts measurements ¦ Mesures du short terminé ¦ Fertigmaße der Shorts ¦ Eindmaten van de short
+Finished skirt measurements ¦ Mesures de la jupe terminée ¦ Fertigmaße des Rocks ¦ Eindmaten van de rok
+Finished sweatshirt measurements ¦ Mesures du sweat terminé ¦ Fertigmaße des Sweatshirts ¦ Eindmaten van de sweater
+Finished top measurements ¦ Mesures du haut terminé ¦ Fertigmaße des Oberteils ¦ Eindmaten van de top
+Finished garment measurements ¦ Mesures du vêtement terminé ¦ Fertigmaße ¦ Eindmaten
+Printable sewing tutorial ¦ Tutoriel de couture à imprimer ¦ Druckbare Nähanleitung ¦ Naaihandleiding om te printen
+Happy sewing! ¦ Bonne couture ! ¦ Viel Spaß beim Nähen! ¦ Veel naaiplezier!
+→ [Jump to the free download](#download) ¦ → [Aller au téléchargement gratuit](#download) ¦ → [Direkt zum kostenlosen Download](#download) ¦ → [Direct naar de gratis download](#download)
+**Love our free patterns?** Buy us a coffee to keep them coming, or simply share, pin and comment. Thank you! ¦ **Vous aimez nos patrons gratuits ?** Offrez-nous un café pour que nous puissions continuer, ou simplement partagez, épinglez et commentez. Merci ! ¦ **Du magst unsere kostenlosen Schnittmuster?** Spendiere uns einen Kaffee, damit es weitergeht, oder teile, pinne und kommentiere einfach. Danke! ¦ **Vind je onze gratis patronen leuk?** Trakteer ons op een koffie zodat we door kunnen gaan, of deel, pin en reageer gewoon. Dank je wel!
+Our free step-by-step guides take you from your measurements to a printed pattern: ¦ Nos tutoriels gratuits vous guident de vos mesures jusqu’au patron imprimé : ¦ Unsere kostenlosen Anleitungen führen dich von den Körpermaßen bis zum fertig geklebten Schnittmuster: ¦ Onze gratis handleidingen helpen je stap voor stap, van je maten tot het geprinte patroon:
+[**How to take your body measurements**](t:mes): what to measure and how, in 10 minutes. ¦ [**Prendre ses mesures**](t:mes) : quoi mesurer et comment, en 10 minutes. ¦ [**Körpermaße richtig messen**](t:mes): was du misst und wie, in 10 Minuten. ¦ [**Je lichaamsmaten nemen**](t:mes): wat je meet en hoe, in 10 minuten.
+[**How to choose your size**](t:size): which measurement to follow, and what to do between sizes. ¦ [**Choisir sa taille**](t:size) : quelle mesure suivre, et que faire entre deux tailles. ¦ [**Die richtige Größe bestimmen**](t:size): welchem Maß du folgst und was zwischen zwei Größen gilt. ¦ [**De juiste maat kiezen**](t:size): welke maat telt en wat je doet tussen twee maten.
+[**How to print and assemble your pattern**](t:print): A4 or US Letter, the test box, and taping the pages. Then learn [how to read a sewing pattern](t:read): symbols and markings explained. ¦ [**Imprimer et assembler son patron PDF**](t:print) : A4 ou US Letter, le carré test et l’assemblage des pages. Apprenez ensuite à [lire un patron de couture](t:read) : symboles et repères expliqués. ¦ [**PDF-Schnittmuster drucken und zusammenkleben**](t:print): A4 oder US Letter, das Testquadrat und das Zusammenkleben. Danach lernst du, [ein Schnittmuster zu lesen](t:read): Symbole und Markierungen erklärt. ¦ [**PDF-patronen printen en plakken**](t:print): A4 of US Letter, het testvierkant en het in elkaar plakken. Leer daarna [een naaipatroon lezen](t:read): symbolen en markeringen uitgelegd.
+[**How to print and assemble your pattern**](t:print): A4 or US Letter, the test box, and taping the pages. Then learn [how to sew stretch fabrics](t:stretch): needles, stitches and seams for knits. ¦ [**Imprimer et assembler son patron PDF**](t:print) : A4 ou US Letter, le carré test et l’assemblage des pages. Apprenez ensuite à [coudre les tissus extensibles](t:stretch) : aiguilles, points et coutures pour la maille. ¦ [**PDF-Schnittmuster drucken und zusammenkleben**](t:print): A4 oder US Letter, das Testquadrat und das Zusammenkleben. Danach lernst du, [dehnbare Stoffe zu nähen](t:stretch): Nadeln, Stiche und Nähte für Maschenware. ¦ [**PDF-patronen printen en plakken**](t:print): A4 of US Letter, het testvierkant en het in elkaar plakken. Leer daarna [rekbare stoffen naaien](t:stretch): naalden, steken en naden voor tricot.
+Print page 1 at 100% and check that the test square measures 10 cm (4 in). New to PDF patterns? Read [how to print and assemble a PDF pattern](t:print). ¦ Imprimez la page 1 à 100 % et vérifiez que le carré test mesure 10 cm. Premier patron PDF ? Lisez [comment imprimer et assembler un patron PDF](t:print). ¦ Drucke Seite 1 mit 100 % (ohne Anpassung) und prüfe, dass das Testquadrat 10 cm misst. Dein erstes PDF-Schnittmuster? Lies, [wie du ein PDF-Schnittmuster druckst und zusammenklebst](t:print). ¦ Print pagina 1 op 100 % (werkelijke grootte) en controleer of het testvierkant 10 cm meet. Je eerste PDF-patroon? Lees [hoe je een PDF-naaipatroon print en in elkaar plakt](t:print).
+Free PDF pattern, one file per size, US kids sizes 2 to 18. Share your make with **#sewcraftly**! ¦ Patron PDF gratuit, un fichier par taille, tailles enfant US 2 à 18. Partagez votre réalisation avec **#sewcraftly** ! ¦ Kostenloses PDF-Schnittmuster, eine Datei pro Größe, US-Kindergrößen 2 bis 18. Zeig uns dein Ergebnis mit **#sewcraftly**! ¦ Gratis PDF-naaipatroon, één bestand per maat, Amerikaanse kindermaten 2 tot 18. Laat ons je resultaat zien met **#sewcraftly**!
+Free PDF pattern, one file per size, kids sizes US 2 to 18. Share your make with **#sewcraftly**! ¦ Patron PDF gratuit, un fichier par taille, tailles enfant US 2 à 18. Partagez votre réalisation avec **#sewcraftly** ! ¦ Kostenloses PDF-Schnittmuster, eine Datei pro Größe, US-Kindergrößen 2 bis 18. Zeig uns dein Ergebnis mit **#sewcraftly**! ¦ Gratis PDF-naaipatroon, één bestand per maat, Amerikaanse kindermaten 2 tot 18. Laat ons je resultaat zien met **#sewcraftly**!
+Free PDF pattern, one file per size, US sizes 00 to 22 (XXS to 4XL). Share your make with **#sewcraftly**! ¦ Patron PDF gratuit en A4 et US Letter, un fichier par taille, du 36 au 56 (US 00 à 22). Partagez votre réalisation avec **#sewcraftly** ! ¦ Kostenloses PDF-Schnittmuster in A4 und US Letter, eine Datei pro Größe, Gr. 34 bis 54 (US 00 bis 22). Zeig uns dein Ergebnis mit **#sewcraftly**! ¦ Gratis PDF-naaipatroon in A4 en US Letter, één bestand per maat, maten 34 tot 54 (US 00 tot 22). Laat ons je resultaat zien met **#sewcraftly**!
+Free PDF pattern, one file per size, men's sizes 35 to 52 (XS to 2XL). Share your make with **#sewcraftly**! ¦ Patron PDF gratuit, un fichier par taille, tailles homme 35 à 52 (XS à 2XL). Partagez votre réalisation avec **#sewcraftly** ! ¦ Kostenloses PDF-Schnittmuster, eine Datei pro Größe, Herrengrößen 35 bis 52 (XS bis 2XL). Zeig uns dein Ergebnis mit **#sewcraftly**! ¦ Gratis PDF-naaipatroon, één bestand per maat, herenmaten 35 tot 52 (XS tot 2XL). Laat ons je resultaat zien met **#sewcraftly**!
+The free download comes in A4 and US Letter, as a printable PDF with one file per size, US 2 to 18. ¦ Le téléchargement gratuit existe en A4 et US Letter, en PDF à imprimer avec un fichier par taille, US 2 à 18. ¦ Den kostenlosen Download gibt es in A4 und US Letter, als PDF zum Ausdrucken mit einer Datei pro Größe, US 2 bis 18. ¦ De gratis download is er in A4 en US Letter, als PDF om te printen met één bestand per maat, US 2 tot 18.
+The free download has A4 and US Letter files, one file per size, so you only print the size you need. ¦ Le téléchargement gratuit comprend les fichiers A4 et US Letter, un par taille : vous n’imprimez que la taille dont vous avez besoin. ¦ Der kostenlose Download enthält A4- und US-Letter-Dateien, eine pro Größe: Du druckst also nur die Größe, die du brauchst. ¦ De gratis download bevat A4- en US Letter-bestanden, één per maat, dus je print alleen de maat die je nodig hebt.
+Thirteen sizes from US 00 to 22 (XXS to 4XL). ¦ Treize tailles, du 36 au 56 (US 00 à 22, XXS à 4XL). ¦ Dreizehn Größen von 34 bis 54 (US 00 bis 22, XXS bis 4XL). ¦ Dertien maten, van 34 tot 54 (US 00 tot 22, XXS tot 4XL).
+Seam allowance 1 cm (3/8″) on all seams, 2 cm (3/4″) hem allowance. Press every seam before crossing it with another one. ¦ Marge de couture de 1 cm partout, 2 cm d’ourlet. Repassez chaque couture avant de la croiser avec une autre. ¦ Nahtzugabe überall 1 cm, Saumzugabe 2 cm. Bügle jede Naht, bevor eine andere sie kreuzt. ¦ Naadtoeslag overal 1 cm, zoomtoeslag 2 cm. Strijk elke naad voordat je er een andere naad overheen naait.
+Seam allowance 1 cm (3/8″) unless stated otherwise. Finish the raw edges and press every seam before crossing it with another one. ¦ Marge de couture de 1 cm sauf indication contraire. Surfilez les bords et repassez chaque couture avant de la croiser avec une autre. ¦ Nahtzugabe 1 cm, wenn nicht anders angegeben. Versäubere die Kanten und bügle jede Naht, bevor eine andere sie kreuzt. ¦ Naadtoeslag 1 cm, tenzij anders vermeld. Werk de randen af en strijk elke naad voordat je er een andere naad overheen naait.
+Seam allowance 1 cm (3/8″) unless stated otherwise. Press every seam before crossing it with another one. ¦ Marge de couture de 1 cm sauf indication contraire. Repassez chaque couture avant de la croiser avec une autre. ¦ Nahtzugabe 1 cm, wenn nicht anders angegeben. Bügle jede Naht, bevor eine andere sie kreuzt. ¦ Naadtoeslag 1 cm, tenzij anders vermeld. Strijk elke naad voordat je er een andere naad overheen naait.
+Seam allowance 1 cm (3/8″) unless stated otherwise. Sew right sides together and press every seam and dart before it is crossed by another one. ¦ Marge de couture de 1 cm sauf indication contraire. Cousez endroit contre endroit et repassez chaque couture et chaque pince avant de la croiser avec une autre. ¦ Nahtzugabe 1 cm, wenn nicht anders angegeben. Nähe rechts auf rechts und bügle jede Naht und jeden Abnäher, bevor eine andere Naht sie kreuzt. ¦ Naadtoeslag 1 cm, tenzij anders vermeld. Naai met de goede kanten op elkaar en strijk elke naad en figuurnaad voordat je er een andere naad overheen naait.
+Seam allowance 1 cm (3/8″) unless stated otherwise. Sew with right sides together, finish the raw edges with a serger or a zigzag stitch and press every seam as you go. “Left” and “right” always mean as worn. ¦ Marge de couture de 1 cm sauf indication contraire. Cousez endroit contre endroit, surfilez les bords à la surjeteuse ou au zigzag et repassez chaque couture au fur et à mesure. « Gauche » et « droite » s’entendent vêtement porté. ¦ Nahtzugabe 1 cm, wenn nicht anders angegeben. Nähe rechts auf rechts, versäubere die Kanten mit Overlock oder Zickzackstich und bügle jede Naht sofort. „Links“ und „rechts“ gelten immer wie getragen. ¦ Naadtoeslag 1 cm, tenzij anders vermeld. Naai met de goede kanten op elkaar, werk de randen af met een lockmachine of zigzagsteek en strijk elke naad meteen. ‘Links’ en ‘rechts’ gelden altijd zoals gedragen.
+Yes: 1 cm (3/8″) on all seams and a 2 cm (3/4″) hem allowance. ¦ Oui : 1 cm sur toutes les coutures et 2 cm d’ourlet. ¦ Ja: 1 cm an allen Nähten und 2 cm Saumzugabe. ¦ Ja: 1 cm bij alle naden en 2 cm zoomtoeslag.
+Pieces are drawn whole, without a fold. One-way prints or napped fabrics: add about 0.3 m. ¦ Les pièces sont dessinées entières, sans pliure. Imprimé à sens unique ou tissu à poils : prévoyez environ 0,3 m de plus. ¦ Die Teile sind ganz gezeichnet, ohne Stoffbruch. Bei Mustern mit Richtung oder Stoffen mit Strich etwa 0,3 m mehr einplanen. ¦ De delen zijn heel getekend, zonder stofvouw. Bij een print met richting of een stof met vleug: reken ongeveer 0,3 m extra.
+Is seam allowance included? ¦ Les marges de couture sont-elles incluses ? ¦ Ist die Nahtzugabe enthalten? ¦ Is de naadtoeslag inbegrepen?
+Which paper sizes are included? ¦ Quels formats de papier sont inclus ? ¦ Welche Papierformate sind dabei? ¦ Welke papierformaten zijn er?
+Which size should I choose? ¦ Quelle taille choisir ? ¦ Welche Größe soll ich wählen? ¦ Welke maat moet ik kiezen?
+Which sizes are included? ¦ Quelles tailles sont incluses ? ¦ Welche Größen sind enthalten? ¦ Welke maten zijn er?
+What sizes are included? ¦ Quelles tailles sont incluses ? ¦ Welche Größen sind enthalten? ¦ Welke maten zijn er?
+How much fabric do I need? ¦ De combien de tissu ai-je besoin ? ¦ Wie viel Stoff brauche ich? ¦ Hoeveel stof heb ik nodig?
+Is it beginner friendly? ¦ Est-ce adapté aux débutantes ? ¦ Ist es für Anfänger geeignet? ¦ Is het geschikt voor beginners?
+Is it suitable for beginners? ¦ Est-ce adapté aux débutantes ? ¦ Ist es für Anfänger geeignet? ¦ Is het geschikt voor beginners?
+What fabric works best? ¦ Quel tissu convient le mieux ? ¦ Welcher Stoff eignet sich am besten? ¦ Welke stof is het meest geschikt?
+What fabric should I use? ¦ Quel tissu utiliser ? ¦ Welchen Stoff soll ich nehmen? ¦ Welke stof kan ik gebruiken?
+Do I need an overlocker? ¦ Ai-je besoin d’une surjeteuse ? ¦ Brauche ich eine Overlock? ¦ Heb ik een lockmachine nodig?
+Can I sew it without an overlocker? ¦ Peut-on le coudre sans surjeteuse ? ¦ Kann ich es ohne Overlock nähen? ¦ Kan ik het zonder lockmachine naaien?
+Can I use a stretch fabric? ¦ Puis-je utiliser un tissu extensible ? ¦ Kann ich einen dehnbaren Stoff verwenden? ¦ Kan ik een rekbare stof gebruiken?
+Can I use a knit fabric? ¦ Puis-je utiliser une maille ? ¦ Kann ich Jersey verwenden? ¦ Kan ik tricot gebruiken?
+Can I use a woven fabric? ¦ Puis-je utiliser un tissu chaîne et trame ? ¦ Kann ich Webware verwenden? ¦ Kan ik een geweven stof gebruiken?
+Can I make it longer or shorter? ¦ Puis-je le rallonger ou le raccourcir ? ¦ Kann ich es verlängern oder kürzen? ¦ Kan ik het langer of korter maken?
+Does it have pockets? ¦ Y a-t-il des poches ? ¦ Gibt es Taschen? ¦ Zitten er zakken in?
+Does the dress have pockets? ¦ La robe a-t-elle des poches ? ¦ Hat das Kleid Taschen? ¦ Heeft de jurk zakken?
+Is the coat lined? ¦ Le manteau est-il doublé ? ¦ Ist der Mantel gefüttert? ¦ Is de mantel gevoerd?
+Is the dress lined? ¦ La robe est-elle doublée ? ¦ Ist das Kleid gefüttert? ¦ Is de jurk gevoerd?
+How long is the coat? ¦ Quelle est la longueur du manteau ? ¦ Wie lang ist der Mantel? ¦ Hoe lang is de mantel?
+How long is the dress? ¦ Quelle est la longueur de la robe ? ¦ Wie lang ist das Kleid? ¦ Hoe lang is de jurk?
+How long is the skirt? ¦ Quelle est la longueur de la jupe ? ¦ Wie lang ist der Rock? ¦ Hoe lang is de rok?
+How long does it take to sew? ¦ Combien de temps faut-il pour le coudre ? ¦ Wie lange dauert das Nähen? ¦ Hoe lang duurt het naaien?
+Is it hard to sew? ¦ Est-ce difficile à coudre ? ¦ Ist es schwer zu nähen? ¦ Is het moeilijk om te naaien?
+Is this dress good for beginners? ¦ Cette robe convient-elle aux débutantes ? ¦ Ist das Kleid für Anfänger geeignet? ¦ Is deze jurk geschikt voor beginners?
+**Formats** A4 and US Letter (free), A0 with the tutorial ¦ **Formats** A4 et US Letter (gratuits), A0 avec le tutoriel ¦ **Formate** A4 und US Letter (kostenlos), A0 mit der Anleitung ¦ **Formaten** A4 en US Letter (gratis), A0 bij de handleiding
+**Level** Beginner ¦ **Niveau** Débutante ¦ **Niveau** Anfänger ¦ **Niveau** Beginner
+**Level** Beginner (confident) ¦ **Niveau** Débutante confiante ¦ **Niveau** Anfänger mit etwas Übung ¦ **Niveau** Beginner met wat ervaring
+**Level** Confident beginner ¦ **Niveau** Débutante confiante ¦ **Niveau** Anfänger mit etwas Übung ¦ **Niveau** Beginner met wat ervaring
+**Level** Easy ¦ **Niveau** Facile ¦ **Niveau** Einfach ¦ **Niveau** Makkelijk
+**Level** Easy (confident beginner) ¦ **Niveau** Facile (débutante confiante) ¦ **Niveau** Einfach (Anfänger mit etwas Übung) ¦ **Niveau** Makkelijk (beginner met wat ervaring)
+**Level** Intermediate ¦ **Niveau** Intermédiaire ¦ **Niveau** Mittel ¦ **Niveau** Gemiddeld
+**Level** Intermediate (confident beginner) ¦ **Niveau** Intermédiaire (débutante confiante) ¦ **Niveau** Mittel (Anfänger mit etwas Übung) ¦ **Niveau** Gemiddeld (beginner met wat ervaring)
+**Sizes** US 00 to 22 (XXS–4XL) ¦ **Tailles** 36 – 56 (XXS – 4XL) ¦ **Größen** 34 – 54 (XXS – 4XL) ¦ **Maten** 34 – 54 (XXS – 4XL)
+**Sizes** US 00 – 22 (XXS – 4XL) ¦ **Tailles** 36 – 56 (XXS – 4XL) ¦ **Größen** 34 – 54 (XXS – 4XL) ¦ **Maten** 34 – 54 (XXS – 4XL)
+**Sizes** XXS – 4XL ¦ **Tailles** 36 – 56 (XXS – 4XL) ¦ **Größen** 34 – 54 (XXS – 4XL) ¦ **Maten** 34 – 54 (XXS – 4XL)
+**Sizes** 35 – 52 (XS – 2XL) ¦ **Tailles** 35 – 52 (XS – 2XL) ¦ **Größen** 35 – 52 (XS – 2XL) ¦ **Maten** 35 – 52 (XS – 2XL)
+**Sizes** Chest 35 to 52 in (XS–2XL) ¦ **Tailles** 35 – 52 (tour de poitrine en pouces, XS – 2XL) ¦ **Größen** 35 – 52 (Brustumfang in Zoll, XS – 2XL) ¦ **Maten** 35 – 52 (borstomvang in inch, XS – 2XL)
+**Sizes** US 2 – 18 (height 91 – 165 cm) ¦ **Tailles** US 2 – 18 (stature 91 – 165 cm) ¦ **Größen** US 2 – 18 (Körpergröße 91 – 165 cm) ¦ **Maten** US 2 – 18 (lengte 91 – 165 cm)
+**Sizes** US kids 2 – 18 (12 sizes) ¦ **Tailles** enfant US 2 – 18 (12 tailles) ¦ **Größen** Kinder US 2 – 18 (12 Größen) ¦ **Maten** kinderen US 2 – 18 (12 maten)
+Illustrated step-by-step instructions ¦ Instructions illustrées pas à pas ¦ Bebilderte Schritt-für-Schritt-Anleitung ¦ Geïllustreerde stap-voor-staphandleiding
+Pattern in A4, US Letter and A0 (copy shop) ¦ Patron en A4, US Letter et A0 (copy shop) ¦ Schnittmuster in A4, US Letter und A0 (Copyshop) ¦ Patroon in A4, US Letter en A0 (copyshop)
+Printable PDF with A0 pattern files, instant download ¦ PDF à imprimer avec fichiers du patron en A0, téléchargement immédiat ¦ Druckbares PDF mit Schnittmuster in A0, Sofort-Download ¦ PDF om te printen met patroon in A0, direct te downloaden
+Size charts and fabric amounts for 13 sizes ¦ Tableaux de tailles et métrage pour 13 tailles ¦ Größentabellen und Stoffbedarf für 13 Größen ¦ Maattabellen en stofverbruik voor 13 maten
+Size charts and fabric amounts for 12 sizes ¦ Tableaux de tailles et métrage pour 12 tailles ¦ Größentabellen und Stoffbedarf für 12 Größen ¦ Maattabellen en stofverbruik voor 12 maten
+Size charts and fabric amounts ¦ Tableaux de tailles et métrage ¦ Größentabellen und Stoffbedarf ¦ Maattabellen en stofverbruik
+Size charts in cm and inches, finished measurements and fabric amounts per size ¦ Tableaux de tailles, mesures finies et métrage par taille ¦ Größentabellen, Fertigmaße und Stoffbedarf pro Größe ¦ Maattabellen, eindmaten en stofverbruik per maat
+Video guides for the key techniques, with links and QR codes ¦ Vidéos pour les techniques clés, avec liens et QR codes ¦ Videoanleitungen für die wichtigsten Techniken, mit Links und QR-Codes ¦ Videohulp bij de belangrijkste technieken, met links en QR-codes
+13 sizes, US 00 to 22 ¦ 13 tailles, du 36 au 56 (US 00 à 22) ¦ 13 Größen, 34 bis 54 (US 00 bis 22) ¦ 13 maten, 34 tot 54 (US 00 tot 22)
+Matching thread ¦ Fil assorti ¦ Passendes Nähgarn ¦ Bijpassend garen
+Matching all-purpose thread ¦ Fil à coudre assorti ¦ Passendes Allesnähergarn ¦ Bijpassend allesgaren
+Matching thread and an invisible zipper foot ¦ Fil assorti et pied pour fermeture invisible ¦ Passendes Nähgarn und ein Nahtreißverschlussfuß ¦ Bijpassend garen en een voetje voor blinde ritsen
+Matching thread, invisible zip foot ¦ Fil assorti, pied pour fermeture invisible ¦ Passendes Nähgarn, Nahtreißverschlussfuß ¦ Bijpassend garen, voetje voor blinde ritsen
+Invisible zip foot ¦ Pied pour fermeture invisible ¦ Nahtreißverschlussfuß ¦ Voetje voor blinde ritsen
+Pins or clips, chalk or a washable marker ¦ Épingles ou pinces, craie ou feutre lavable ¦ Stecknadeln oder Clips, Kreide oder auswaschbarer Stift ¦ Spelden of clips, krijt of een uitwasbare stift
+Polyester thread, ballpoint or stretch needle ¦ Fil polyester, aiguille jersey ou stretch ¦ Polyestergarn, Jersey- oder Stretchnadel ¦ Polyestergaren, jersey- of stretchnaald
+**Thread:** polyester all-purpose thread ¦ **Fil :** fil polyester tout usage ¦ **Garn:** Allesnäher aus Polyester ¦ **Garen:** polyester allesgaren
+**Side seams.** Sew the side seams and press them open. ¦ **Coutures de côté.** Cousez les coutures de côté et ouvrez-les au fer. ¦ **Seitennähte.** Schließe die Seitennähte und bügle sie auseinander. ¦ **Zijnaden.** Sluit de zijnaden en strijk ze open.
+**Shoulders.** Sew the shoulder seams. ¦ **Épaules.** Cousez les épaules. ¦ **Schultern.** Schließe die Schulternähte. ¦ **Schouders.** Sluit de schoudernaden.
+**Front princess seams.** Join the center fronts and side fronts. ¦ **Découpes princesse devant.** Assemblez les milieux devant et les côtés devant. ¦ **Prinzessnähte vorne.** Nähe die mittleren und seitlichen Vorderteile zusammen. ¦ **Prinsessennaden voor.** Naai de middenvoor- en zijvoorpanden aan elkaar.
+**Back princess seams.** Join the center backs and side backs. ¦ **Découpes princesse dos.** Assemblez les milieux dos et les côtés dos. ¦ **Prinzessnähte hinten.** Nähe die mittleren und seitlichen Rückenteile zusammen. ¦ **Prinsessennaden achter.** Naai de middenachter- en zijachterpanden aan elkaar.

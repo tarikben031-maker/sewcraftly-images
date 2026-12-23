@@ -1,0 +1,112 @@
+"""python3 build.py src.json out_dir FIRSTDATE ID [ID...]  -> out/<ID>.<lang>.json (post bodies, cover id/url as placeholders)
+Dates: one pattern per day (FR, DE, NL at 3 different times). FIRSTDATE = YYYY-MM-DD of the first ID."""
+import sys, json, random, datetime as dt, html, re
+from lib import *
+from list import todo
+CAT={'fr':{7:74,8:148,9:144,10:150,11:146,13:152,15:76,25:344,32:346,33:351,24:364,27:368,271:273},
+'de':{7:70,8:138,9:134,10:140,11:136,13:142,15:72,25:340,32:342,33:349,24:362,27:366,271:275},
+'nl':{7:287,8:289,9:291,10:293,11:295,13:297,15:285,25:371,32:373,33:375,24:377,27:379,271:299}}
+try:
+    for l,m in json.load(open(HERE+'/extra_cats.json')).items(): CAT[l].update({int(k):v for k,v in m.items()})
+except FileNotFoundError: pass
+_t=[17,18,19,45,40,42,23,37,36,34,20,22,38,35,39,43,41,44,21]
+TAG={'fr':dict(zip(_t,range(195,232,2))),'de':dict(zip(_t,range(233,270,2))),
+'nl':{17:301,18:303,19:305,20:307,21:309,22:311,23:313,34:315,35:317,36:319,37:321,38:323,39:325,40:327,41:329,42:331,43:333,44:335,45:337}}
+ROW={'fr':'FR (env.)','de':'Gr. (DE)','nl':'Maat (NL)'}
+KOFI={'fr':'Soutenez-nous sur Ko-fi','de':'Unterstütze uns auf Ko-fi','nl':'Steun ons op Ko-fi'}
+SLOT={'fr':(9,12),'de':(13,16),'nl':(17,20)}
+STATE=json.load(open(HERE+'/state.json'))
+def parse(i):
+    R={}; cur=None
+    for n,l in enumerate(open('%s/tr/%s.txt'%(HERE,i),encoding='utf-8')):
+        l=l.rstrip('\n')
+        if not l.strip(): continue
+        if l[0]=='@': cur=R.setdefault(l[1:].strip(),{}); continue
+        k,_,v=l.partition('|'); assert k not in cur,(i,n+1,k); cur[k]=v.strip()
+    return R
+def tohtml(s,l,ctx,attr=False):
+    h=html.escape(s,quote=False)
+    if attr: return html.escape(s,quote=True)
+    def link(m):
+        txt,u=m.group(1),m.group(2)
+        if u=='#download' or u.startswith('http'): href=u
+        elif u=='t:hub': href=HUB[l]
+        elif u.startswith('t:'): href=HUB[l]+T[u[2:]][LI[l]]+'/'
+        elif u.startswith('p:'):
+            s=u[2:]; e=STATE.get(s)
+            if not e or l not in e: ctx['err'].append('link target not translated: '+s); return txt
+            if e[l]['date']>=ctx['date']: ctx['err'].append('link target published later: '+s)
+            href='/%s/%s/'%(l,e[l]['slug'])
+        else: ctx['err'].append('bad link '+u); href=u
+        return '<a href="%s">%s</a>'%(href,txt)
+    h=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',link,h)
+    h=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',h)
+    h=re.sub(r'(?<![\w/])_([^_]+)_(?!\w)',r'<em>\1</em>',h).replace(' // ','<br>')
+    return h
+def nums(s):
+    s=re.sub(r'\([^()]*(?:″|"|\bin\b|yd|ft)[^()]*\)','',s); s=re.sub(r'\]\([^)]*\)','',s)
+    return sorted(set(x.replace(',','.') for x in re.findall(r'\d+(?:[.,]\d+)?',s)))
+def build(p,l,tr,date):
+    raw=p['raw']; women=15 in p['cat']; ctx={'err':[],'date':date,'warn':[]}
+    td={s:n for n,k,s in todo(p)}
+    for s,n in td.items():
+        if str(n) not in tr: ctx['err'].append('missing %d'%n)
+    out=raw
+    for a,b,t,k in reversed(units(raw)):
+        s=md(t)
+        if k in('td','th') and cell(t,l,women) is not None: v=html.escape(cell(t,l,women),quote=False)
+        elif s in D: v=tohtml(D[s][LI[l]],l,ctx,k=='alt')
+        elif s in td:
+            x=tr.get(str(td[s]),''); v=tohtml(x,l,ctx,k=='alt')
+            d=[y for y in nums(s) if y not in nums(x)]
+            if d: ctx['warn'].append('%d: %s'%(td[s],','.join(d)))
+        else: ctx['err'].append('?? '+s[:60]); v=t
+        if '<td><strong>' in out[a-12:a+9] and k=='td' and '<strong>' in t: v='<strong>'+v+'</strong>'
+        out=out[:a]+v+out[b:]
+    # local size row in the women size tables
+    if women:
+        def tab(m):
+            t=m.group(0); hd=re.findall(r'<th[^>]*>(.*?)</th>',t)
+            if hd[1:] and all(x in US for x in hd[1:]):
+                r='<tr><td>'+ROW[l]+'</td>'+''.join('<td>%d</td>'%EU[l][US.index(x)] for x in hd[1:])+'</tr>'
+                t=t.replace('<tbody>','<tbody>'+r,1)
+            return t
+        out=re.sub(r'<table.*?</table>',tab,out,flags=re.S)
+    # FAQ schema
+    q=re.findall(r'<details class="wp-block-details pp-faq"[^>]*><summary>(.*?)</summary>(.*?)</details>',out,re.S)
+    tx=lambda s:re.sub(r'\s+',' ',html.unescape(re.sub('<.*?>','',s))).strip()
+    ld=json.dumps({"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":tx(a),"acceptedAnswer":{"@type":"Answer","text":tx(b)}} for a,b in q]},ensure_ascii=False)
+    out,n=re.subn(r'<script type="application/ld\+json">.*?</script>',lambda m:'<script type="application/ld+json">'+ld+'</script>',out,flags=re.S)
+    if n!=1: ctx['err'].append('ld+json x%d'%n)
+    out=out.replace('Support me on Ko-fi',KOFI[l])
+    # cover placeholders
+    m=re.search(r'<!-- wp:image \{"id":(\d+)[^>]*pp-cover.*?<!-- /wp:image -->',out,re.S); blk=m.group(0); cid=m.group(1)
+    nb=blk.replace(cid,'@@CID@@'); nb=re.sub(r'src="[^"]+"','src="@@CURL@@"',nb); out=out.replace(blk,nb,1)
+    # leftover English check
+    vis=re.sub(r'<style.*?</style>|<script.*?</script>|<!--.*?-->','',out,flags=re.S); vis=re.sub('<[^>]+>','\n',vis)
+    for w in re.findall(r'\b(?:the|with|and|your|sewing|fabric|size|sizes)\b.*',vis):
+        if 'the ' in w or 'your' in w: ctx['warn'].append('EN? '+w[:60])
+    for k,mx in (('seot',65),('desc',158)):
+        if len(html.unescape(tr[k]))>mx: ctx['warn'].append('%s %d>%d'%(k,len(tr[k]),mx))
+    cats=[]; 
+    for c in p['cat']:
+        if c in CAT[l]: cats.append(CAT[l][c])
+        else: ctx['err'].append('no category for %d'%c)
+    tags=[TAG[l][t] for t in p['tags'] if t in TAG[l]]
+    return dict(title=tr['title'],slug=tr['slug'],content=out,excerpt=tr['exc'],categories=cats,tags=tags,status='future',date=date,
+        meta={'jetpack_publicize_feature_enabled':False},
+        _lang=l,_en=p['id'],_cover=tr['slug']+{'fr':'-gratuit-','de':'-kostenlos-','nl':'-gratis-'}[l]+p['code']+'.jpg',_coveralt=tr['1'],
+        _rm={'rank_math_title':tr['seot'],'rank_math_description':tr['desc'],'rank_math_focus_keyword':tr['kw']}),ctx
+if __name__=='__main__':
+    S=json.load(open(sys.argv[1])); od=sys.argv[2]; os.makedirs(od,exist_ok=True); day=dt.date.fromisoformat(sys.argv[3]); bad=0
+    for i in sys.argv[4:]:
+        p=S[i]; R=parse(i); rnd=random.Random(i+'x')
+        ent={'en':p['id']}
+        for l in LANGS:
+            a,b=SLOT[l]; mm=rnd.choice([x for x in range(3,58) if x%15]); date='%sT%02d:%02d:00'%(day,rnd.randint(a,b-1),mm)
+            post,ctx=build(p,l,R[l],date); json.dump(post,open('%s/%s.%s.json'%(od,i,l),'w'),ensure_ascii=False)
+            ent[l]={'id':0,'slug':R[l]['slug'],'date':date}
+            print(i,l,date,len(post['content']),'ERR',ctx['err'],'WARN',ctx['warn']); bad+=len(ctx['err'])
+        STATE[p['slug']]=ent; day+=dt.timedelta(1)
+    json.dump(STATE,open(HERE+'/state.json','w'),ensure_ascii=False,indent=0)
+    sys.exit(1 if bad else 0)

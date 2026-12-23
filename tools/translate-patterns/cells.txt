@@ -1,0 +1,132 @@
+# table labels EN ¦ FR ¦ DE ¦ NL  ("X, 150 cm wide" is built by rule from X)
+Armhole ¦ Emmanchure ¦ Armloch ¦ Armsgat
+Back length ¦ Longueur dos ¦ Rückenlänge ¦ Ruglengte
+Back length to waist ¦ Longueur dos à la taille ¦ Rückenlänge bis Taille ¦ Ruglengte tot taille
+Back length, neck to hem ¦ Longueur dos, encolure à ourlet ¦ Rückenlänge, Hals bis Saum ¦ Ruglengte, hals tot zoom
+Back rise ¦ Fourche dos ¦ Schrittbogen hinten ¦ Kruisnaad achter
+Front rise ¦ Fourche devant ¦ Schrittbogen vorne ¦ Kruisnaad voor
+Rise ¦ Montant ¦ Leibhöhe ¦ Zithoogte
+Rise (with belt) ¦ Montant (avec ceinture) ¦ Leibhöhe (mit Bund) ¦ Zithoogte (met band)
+Biceps ¦ Tour de bras ¦ Oberarm ¦ Bovenarm
+Upper arm ¦ Tour de bras ¦ Oberarm ¦ Bovenarm
+Body hips ¦ Hanches (corps) ¦ Hüfte (Körper) ¦ Heup (lichaam)
+Body waist ¦ Taille (corps) ¦ Taille (Körper) ¦ Taille (lichaam)
+Bust ¦ Poitrine ¦ Brustumfang ¦ Borstomtrek
+Chest ¦ Poitrine ¦ Brustumfang ¦ Borstomtrek
+Waist ¦ Taille ¦ Taillenumfang ¦ Taille-omtrek
+Hips ¦ Hanches ¦ Hüftumfang ¦ Heupomtrek
+Hip ¦ Hanches ¦ Hüftumfang ¦ Heupomtrek
+Low hip ¦ Bas des hanches ¦ Untere Hüfte ¦ Lage heup
+Height ¦ Stature ¦ Körpergröße ¦ Lichaamslengte
+Button ¦ Bouton ¦ Knopf ¦ Knoop
+CB length ¦ Longueur milieu dos ¦ Länge hintere Mitte ¦ Lengte middenachter
+Centre back length ¦ Longueur milieu dos ¦ Länge hintere Mitte ¦ Lengte middenachter
+Cotton rib knit ¦ Bord-côte coton ¦ Baumwoll-Bündchenware ¦ Katoenen boordstof
+Cotton rib, all sizes ¦ Bord-côte coton, toutes tailles ¦ Baumwollbündchen, alle Größen ¦ Katoenen boordstof, alle maten
+Rib knit ¦ Bord-côte ¦ Bündchenware ¦ Boordstof
+Rib knit, all sizes ¦ Bord-côte, toutes tailles ¦ Bündchenware, alle Größen ¦ Boordstof, alle maten
+Rib knit (binding) ¦ Bord-côte (biais) ¦ Bündchenware (Einfassung) ¦ Boordstof (biesje)
+Cuff ¦ Poignet ¦ Manschette ¦ Manchet
+Denim ¦ Denim ¦ Jeansstoff ¦ Denim
+Coating ¦ Lainage manteau ¦ Mantelstoff ¦ Mantelstof
+Elastic ¦ Élastique ¦ Gummiband ¦ Elastiek
+Elastic length ¦ Longueur d’élastique ¦ Länge Gummiband ¦ Lengte elastiek
+Empire seam ¦ Couture empire ¦ Empirenaht ¦ Empirenaad
+Under bust ¦ Sous poitrine ¦ Unterbrust ¦ Onderbuste
+Under-bust (empire seam) ¦ Sous poitrine (couture empire) ¦ Unterbrust (Empirenaht) ¦ Onderbuste (empirenaad)
+Fabric ¦ Tissu ¦ Stoff ¦ Stof
+Main fabric ¦ Tissu principal ¦ Oberstoff ¦ Hoofdstof
+Outer fabric ¦ Tissu extérieur ¦ Oberstoff ¦ Buitenstof
+Lining ¦ Doublure ¦ Futter ¦ Voering
+Lining for pocket bags ¦ Doublure pour fonds de poche ¦ Futter für Taschenbeutel ¦ Voering voor zakdelen
+Pocket lining ¦ Doublure de poche ¦ Taschenfutter ¦ Zakvoering
+Pocket lining (poplin) ¦ Doublure de poche (popeline) ¦ Taschenfutter (Popeline) ¦ Zakvoering (popeline)
+Pocket bag lining ¦ Doublure de poche ¦ Taschenfutter ¦ Zakvoering
+Pocket bags ¦ Fonds de poche ¦ Taschenbeutel ¦ Zakdelen
+Fusible interfacing ¦ Entoilage thermocollant ¦ Bügeleinlage ¦ Strijkvlieseline
+Light fusible interfacing ¦ Entoilage thermocollant léger ¦ Leichte Bügeleinlage ¦ Lichte strijkvlieseline
+Light interfacing ¦ Entoilage léger ¦ Leichte Einlage ¦ Lichte vlieseline
+Interfacing ¦ Entoilage ¦ Einlage ¦ Vlieseline
+Knit fusible interfacing ¦ Entoilage maille thermocollant ¦ Bügeleinlage für Jersey ¦ Strijkvlieseline voor tricot
+Stretch fusible interfacing ¦ Entoilage thermocollant extensible ¦ Dehnbare Bügeleinlage ¦ Rekbare strijkvlieseline
+Fusible interfacing for knits ¦ Entoilage thermocollant pour maille ¦ Bügeleinlage für Jersey ¦ Strijkvlieseline voor tricot
+Knit ¦ Maille ¦ Jersey ¦ Tricot
+Jersey ¦ Jersey ¦ Jersey ¦ Tricot
+Woven ¦ Chaîne et trame ¦ Webware ¦ Geweven stof
+Pants, woven ¦ Pantalon, chaîne et trame ¦ Hose, Webware ¦ Broek, geweven stof
+Skirt ¦ Jupe ¦ Rock ¦ Rok
+Top ¦ Haut ¦ Oberteil ¦ Top
+Top, knit ¦ Haut, maille ¦ Oberteil, Jersey ¦ Top, tricot
+Front length ¦ Longueur devant ¦ Länge vorne ¦ Voorlengte
+Front neck drop ¦ Profondeur d’encolure ¦ Halsausschnitttiefe ¦ Halsdiepte voor
+Hem ¦ Ourlet ¦ Saum ¦ Zoom
+Hem circumference ¦ Tour d’ourlet ¦ Saumumfang ¦ Zoomomtrek
+Hem opening ¦ Ouverture du bas ¦ Saumweite ¦ Zoomwijdte
+Hem sweep ¦ Ampleur du bas ¦ Saumweite ¦ Zoomwijdte
+Hem width ¦ Largeur d’ourlet ¦ Saumweite ¦ Zoomwijdte
+Hem, each layer ¦ Ourlet, chaque épaisseur ¦ Saum, je Lage ¦ Zoom, per laag
+Hem, pleats closed ¦ Ourlet, plis fermés ¦ Saum, Falten geschlossen ¦ Zoom, plooien dicht
+Hips, pleats closed ¦ Hanches, plis fermés ¦ Hüfte, Falten geschlossen ¦ Heup, plooien dicht
+Hips and hem ¦ Hanches et ourlet ¦ Hüfte und Saum ¦ Heup en zoom
+Finished hips ¦ Hanches (vêtement) ¦ Hüfte (Fertigmaß) ¦ Heup (eindmaat)
+Inseam ¦ Entrejambe ¦ Innenbeinlänge ¦ Binnenbeenlengte
+Outer leg ¦ Longueur côté ¦ Außenbeinlänge ¦ Buitenbeenlengte
+Leg opening ¦ Largeur du bas de jambe ¦ Beinsaumweite ¦ Pijpwijdte
+Leg opening (each leg) ¦ Bas de jambe (chaque jambe) ¦ Beinsaumweite (je Bein) ¦ Pijpwijdte (per been)
+Leg opening, each leg ¦ Bas de jambe, chaque jambe ¦ Beinsaumweite, je Bein ¦ Pijpwijdte, per been
+Thigh ¦ Cuisse ¦ Oberschenkel ¦ Dij
+Invisible zipper (cm) ¦ Fermeture invisible (cm) ¦ Nahtverdeckter RV (cm) ¦ Blinde rits (cm)
+Invisible zippers ¦ Fermetures invisibles ¦ Nahtverdeckte Reißverschlüsse ¦ Blinde ritsen
+Zipper ¦ Fermeture éclair ¦ Reißverschluss ¦ Rits
+Trouser zipper ¦ Fermeture de pantalon ¦ Hosenreißverschluss ¦ Broekrits
+Zipper opening ¦ Ouverture de fermeture ¦ Reißverschlussöffnung ¦ Ritsopening
+Length ¦ Longueur ¦ Länge ¦ Lengte
+Length (CB) ¦ Longueur (milieu dos) ¦ Länge (hintere Mitte) ¦ Lengte (middenachter)
+Length (CF) ¦ Longueur (milieu devant) ¦ Länge (vordere Mitte) ¦ Lengte (middenvoor)
+Length (inseam) ¦ Longueur (entrejambe) ¦ Länge (Innenbein) ¦ Lengte (binnenbeen)
+Length cm ¦ Longueur cm ¦ Länge cm ¦ Lengte cm
+Length with waistband ¦ Longueur avec ceinture ¦ Länge mit Bund ¦ Lengte met band
+Letter ¦ Lettre ¦ Buchstabe ¦ Lettermaat
+Lining length ¦ Longueur doublure ¦ Futterlänge ¦ Voeringlengte
+Lower flounce (CB) ¦ Volant du bas (milieu dos) ¦ Unterer Volant (hintere Mitte) ¦ Onderste volant (middenachter)
+Upper flounce ¦ Volant du haut ¦ Oberer Volant ¦ Bovenste volant
+Neckline ¦ Encolure ¦ Halsausschnitt ¦ Halsuitsnijding
+Rib waistband ¦ Ceinture bord-côte ¦ Bündchenbund ¦ Boord in de taille
+Shoulder ¦ Épaule ¦ Schulter ¦ Schouder
+Shoulders ¦ Épaules ¦ Schultern ¦ Schouders
+Side length ¦ Longueur côté ¦ Seitenlänge ¦ Zijlengte
+Skirt length ¦ Longueur jupe ¦ Rocklänge ¦ Roklengte
+Skirt length, waist to hem ¦ Longueur jupe, taille à ourlet ¦ Rocklänge, Taille bis Saum ¦ Roklengte, taille tot zoom
+Sleeve ¦ Manche ¦ Ärmel ¦ Mouw
+Sleeve length ¦ Longueur manche ¦ Ärmellänge ¦ Mouwlengte
+Sleeve opening ¦ Bas de manche ¦ Ärmelsaumweite ¦ Mouwopening
+Strap length ¦ Longueur bretelle ¦ Trägerlänge ¦ Lengte bandje
+Strap width ¦ Largeur bretelle ¦ Trägerbreite ¦ Breedte bandje
+Total back length ¦ Longueur totale dos ¦ Gesamtlänge Rücken ¦ Totale ruglengte
+Total length ¦ Longueur totale ¦ Gesamtlänge ¦ Totale lengte
+Total length (side, with waistband) ¦ Longueur totale (côté, avec ceinture) ¦ Gesamtlänge (Seite, mit Bund) ¦ Totale lengte (zijkant, met band)
+US size ¦ Taille US ¦ US-Größe ¦ Amerikaanse maat
+Waist (band) ¦ Taille (ceinture) ¦ Taille (Bund) ¦ Taille (band)
+Waist edge ¦ Bord de taille ¦ Taillenkante ¦ Taillerand
+Waist seam ¦ Couture de taille ¦ Taillennaht ¦ Taillenaad
+Waist stretched ¦ Taille étirée ¦ Taille gedehnt ¦ Taille uitgerekt
+Waist, stretched ¦ Taille étirée ¦ Taille, gedehnt ¦ Taille, uitgerekt
+Waist, relaxed elastic ¦ Taille, élastique au repos ¦ Taille, Gummi entspannt ¦ Taille, elastiek ontspannen
+Waistband ¦ Ceinture ¦ Bund ¦ Tailleband
+Waistband (closed) ¦ Ceinture (fermée) ¦ Bund (geschlossen) ¦ Tailleband (dicht)
+Waistband (relaxed) ¦ Ceinture (au repos) ¦ Bund (entspannt) ¦ Tailleband (ontspannen)
+Yoke depth ¦ Hauteur d’empiècement ¦ Passenhöhe ¦ Hoogte pas
+Yoke lower edge ¦ Bas d’empiècement ¦ Unterkante Passe ¦ Onderkant pas
+Bias strip, 4 cm wide (cm) ¦ Biais de 4 cm de large (cm) ¦ Schrägstreifen, 4 cm breit (cm) ¦ Biaisband, 4 cm breed (cm)
+not wide enough ¦ trop étroit ¦ zu schmal ¦ te smal
+too narrow ¦ trop étroit ¦ zu schmal ¦ te smal
+waist + 4 cm ¦ taille + 4 cm ¦ Taille + 4 cm ¦ taille + 4 cm
+All sizes ¦ Toutes tailles ¦ Alle Größen ¦ Alle maten
+Large sizes ¦ Grandes tailles ¦ Große Größen ¦ Grote maten
+Medium sizes ¦ Tailles moyennes ¦ Mittlere Größen ¦ Middelste maten
+Small sizes ¦ Petites tailles ¦ Kleine Größen ¦ Kleine maten
+Piece ¦ Pièce ¦ Teil ¦ Onderdeel
+Size ¦ Taille ¦ Größe ¦ Maat
+Sizes ¦ Tailles ¦ Größen ¦ Maten
+Width ¦ Laize ¦ Breite ¦ Breedte
+cm ¦ cm ¦ cm ¦ cm

@@ -1,0 +1,632 @@
+{
+"one-shoulder-dress-sewing-pattern": {
+"en": 754,
+"fr": {
+"id": 767,
+"slug": "patron-robe-une-epaule",
+"date": "2026-10-27T20:45:05"
+},
+"de": {
+"id": 766,
+"slug": "one-shoulder-kleid-schnittmuster",
+"date": "2026-10-27T20:45:21"
+},
+"nl": {
+"id": 2009,
+"slug": "one-shoulder-midi-jurk-naaipatroon",
+"date": "2026-11-06T11:17:24"
+}
+},
+"flare-pants-sewing-pattern": {
+"en": 750,
+"fr": {
+"id": 790,
+"slug": "patron-pantalon-evase",
+"date": "2026-10-27T21:56:37"
+},
+"de": {
+"id": 788,
+"slug": "schlaghose-schnittmuster",
+"date": "2026-10-27T21:54:42"
+},
+"nl": {
+"id": 1612,
+"slug": "flared-broek-naaipatroon",
+"date": "2026-11-03T17:08:18"
+}
+},
+"halter-neck-maxi-dress-sewing-pattern": {
+"en": 623,
+"fr": {
+"id": 794,
+"slug": "patron-robe-longue-col-americain",
+"date": "2026-10-27T22:02:07"
+},
+"de": {
+"id": 792,
+"slug": "neckholder-maxikleid-schnittmuster",
+"date": "2026-10-27T22:01:47"
+},
+"nl": {
+"id": 2010,
+"slug": "maxi-jurk-halternek-naaipatroon",
+"date": "2026-11-06T11:18:28"
+}
+},
+"princess-seam-jacket-sewing-pattern": {
+"en": 531,
+"fr": {
+"id": 798,
+"slug": "patron-veste-decoupes-princesse",
+"date": "2026-10-27T22:05:30"
+},
+"de": {
+"id": 796,
+"slug": "jacke-prinzessnaehte-schnittmuster",
+"date": "2026-10-27T22:05:09"
+},
+"nl": {
+"id": 1603,
+"slug": "jasje-prinsessennaden-naaipatroon",
+"date": "2026-11-03T17:07:52"
+}
+},
+"square-neck-midi-dress-sewing-pattern": {
+"en": 526,
+"fr": {
+"id": 802,
+"slug": "patron-robe-midi-col-carre",
+"date": "2026-10-27T22:08:50"
+},
+"de": {
+"id": 800,
+"slug": "midikleid-karree-ausschnitt-schnittmuster",
+"date": "2026-10-27T22:08:30"
+},
+"nl": {
+"id": 2011,
+"slug": "midi-jurk-vierkante-hals-naaipatroon",
+"date": "2026-11-06T11:19:19"
+}
+},
+"drawstring-pants-sewing-pattern": {
+"en": 522,
+"fr": {
+"id": 806,
+"slug": "patron-pantalon-droit-cordon",
+"date": "2026-10-27T22:12:48"
+},
+"de": {
+"id": 804,
+"slug": "hose-tunnelzug-schnittmuster",
+"date": "2026-10-27T22:12:30"
+},
+"nl": {
+"id": 1613,
+"slug": "broek-trekkoord-naaipatroon",
+"date": "2026-11-03T17:08:21"
+}
+},
+"long-sleeve-tee-sewing-pattern": {
+"en": 512,
+"fr": {
+"id": 810,
+"slug": "patron-t-shirt-manches-longues",
+"date": "2026-10-27T22:15:16"
+},
+"de": {
+"id": 808,
+"slug": "langarmshirt-schnittmuster",
+"date": "2026-10-27T22:14:56"
+},
+"nl": {
+"id": 2012,
+"slug": "shirt-lange-mouwen-naaipatroon",
+"date": "2026-11-06T11:20:22"
+}
+},
+"button-up-shirt-sewing-pattern": {
+"en": 504,
+"fr": {
+"id": 814,
+"slug": "patron-chemise-boutonnee",
+"date": "2026-10-27T22:19:25"
+},
+"de": {
+"id": 812,
+"slug": "hemdbluse-schnittmuster",
+"date": "2026-10-27T22:19:00"
+},
+"nl": {
+"id": 2013,
+"slug": "blouse-knoopsluiting-naaipatroon",
+"date": "2026-11-06T11:21:35"
+}
+},
+"puff-sleeve-midi-dress-sewing-pattern": {
+"en": 494,
+"fr": {
+"id": 818,
+"slug": "patron-robe-midi-manches-bouffantes",
+"date": "2026-10-27T22:22:05"
+},
+"de": {
+"id": 816,
+"slug": "midikleid-puffaermel-schnittmuster",
+"date": "2026-10-27T22:21:46"
+},
+"nl": {
+"id": 2014,
+"slug": "midi-jurk-pofmouwen-naaipatroon",
+"date": "2026-11-06T11:22:46"
+}
+},
+"cropped-zip-jacket-sewing-pattern": {
+"en": 488,
+"fr": {
+"id": 822,
+"slug": "patron-veste-courte-zippee",
+"date": "2026-10-27T22:25:06"
+},
+"de": {
+"id": 820,
+"slug": "kurze-jacke-reissverschluss-schnittmuster",
+"date": "2026-10-27T22:24:46"
+},
+"nl": {
+"id": 1604,
+"slug": "kort-jasje-rits-naaipatroon",
+"date": "2026-11-03T17:07:55"
+}
+},
+"quilted-hooded-jacket-sewing-pattern": {
+"en": 439,
+"fr": {
+"id": 826,
+"slug": "patron-veste-matelassee-capuche",
+"date": "2026-10-27T22:27:45"
+},
+"de": {
+"id": 824,
+"slug": "steppjacke-kapuze-schnittmuster",
+"date": "2026-10-27T22:27:24"
+},
+"nl": {
+"id": 1605,
+"slug": "gewatteerde-jas-capuchon-naaipatroon",
+"date": "2026-11-03T17:07:57"
+}
+},
+"bubble-mini-skirt-sewing-pattern": {
+"en": 423,
+"fr": {
+"id": 830,
+"slug": "patron-jupe-boule",
+"date": "2026-10-27T22:30:06"
+},
+"de": {
+"id": 828,
+"slug": "ballonrock-schnittmuster",
+"date": "2026-10-27T22:29:47"
+},
+"nl": {
+"id": 2015,
+"slug": "ballonrok-naaipatroon",
+"date": "2026-11-06T11:23:44"
+}
+},
+"hooded-coat-sewing-pattern": {
+"en": 417,
+"fr": {
+"id": 834,
+"slug": "patron-manteau-capuche",
+"date": "2026-10-27T22:32:56"
+},
+"de": {
+"id": 832,
+"slug": "kapuzenmantel-schnittmuster",
+"date": "2026-10-27T22:32:33"
+},
+"nl": {
+"id": 1606,
+"slug": "mantel-capuchon-naaipatroon",
+"date": "2026-11-03T17:08:04"
+}
+},
+"fitted-blazer-sewing-pattern": {
+"en": 411,
+"fr": {
+"id": 838,
+"slug": "patron-blazer-femme",
+"date": "2026-10-27T22:36:23"
+},
+"de": {
+"id": 836,
+"slug": "blazer-schnittmuster",
+"date": "2026-10-27T22:36:03"
+},
+"nl": {
+"id": 1607,
+"slug": "getailleerde-blazer-naaipatroon",
+"date": "2026-11-03T17:08:07"
+}
+},
+"princess-seam-shirt-sewing-pattern": {
+"en": 404,
+"fr": {
+"id": 842,
+"slug": "patron-chemise-decoupes-princesse",
+"date": "2026-10-27T22:39:29"
+},
+"de": {
+"id": 840,
+"slug": "bluse-prinzessnaehte-schnittmuster",
+"date": "2026-10-27T22:39:01"
+},
+"nl": {
+"id": 2016,
+"slug": "blouse-prinsessennaden-naaipatroon",
+"date": "2026-11-06T11:25:01"
+}
+},
+"maxi-shirt-dress-sewing-pattern": {
+"en": 398,
+"fr": {
+"id": 846,
+"slug": "patron-robe-chemise-longue",
+"date": "2026-10-27T22:41:58"
+},
+"de": {
+"id": 844,
+"slug": "hemdblusenkleid-schnittmuster",
+"date": "2026-10-27T22:41:39"
+},
+"nl": {
+"id": 2017,
+"slug": "lange-blousejurk-naaipatroon",
+"date": "2026-11-06T11:26:09"
+}
+},
+"flared-pinafore-dress-sewing-pattern": {
+"en": 392,
+"fr": {
+"id": 850,
+"slug": "patron-robe-chasuble-evasee",
+"date": "2026-10-27T22:44:16"
+},
+"de": {
+"id": 848,
+"slug": "traegerkleid-schnittmuster",
+"date": "2026-10-27T22:43:58"
+},
+"nl": {
+"id": 2018,
+"slug": "uitlopende-overgooier-naaipatroon",
+"date": "2026-11-06T11:27:09"
+}
+},
+"button-front-vest-sewing-pattern": {
+"en": 329,
+"fr": {
+"id": 854,
+"slug": "patron-gilet-sans-manches",
+"date": "2026-10-27T22:46:58"
+},
+"de": {
+"id": 852,
+"slug": "weste-schnittmuster",
+"date": "2026-10-27T22:46:38"
+},
+"nl": {
+"id": 2019,
+"slug": "gilet-knoopsluiting-naaipatroon",
+"date": "2026-11-06T11:28:15"
+}
+},
+"button-front-pinafore-dress-sewing-pattern": {
+"en": 311,
+"fr": {
+"id": 858,
+"slug": "patron-robe-chasuble-boutonnee",
+"date": "2026-10-27T22:49:48"
+},
+"de": {
+"id": 856,
+"slug": "traegerkleid-knopfleiste-schnittmuster",
+"date": "2026-10-27T22:49:29"
+},
+"nl": {
+"id": 2020,
+"slug": "overgooier-knoopsluiting-naaipatroon",
+"date": "2026-11-06T11:29:23"
+}
+},
+"two-piece-set-sewing-pattern": {
+"en": 300,
+"fr": {
+"id": 862,
+"slug": "patron-ensemble-deux-pieces",
+"date": "2026-10-28T11:41:33"
+},
+"de": {
+"id": 860,
+"slug": "zweiteiler-schnittmuster",
+"date": "2026-10-28T11:41:12"
+},
+"nl": {
+"id": 2021,
+"slug": "tweedelige-set-crop-top-maxirok-naaipatroon",
+"date": "2026-11-06T11:41:13"
+}
+},
+"wide-leg-pants-sewing-pattern": {
+"en": 287,
+"fr": {
+"id": 866,
+"slug": "patron-pantalon-large",
+"date": "2026-10-28T11:46:52"
+},
+"de": {
+"id": 864,
+"slug": "weite-hose-schnittmuster",
+"date": "2026-10-28T11:46:34"
+},
+"nl": {
+"id": 1614,
+"slug": "wijde-broek-naaipatroon",
+"date": "2026-11-03T17:08:23"
+}
+},
+"button-front-jacket-sewing-pattern": {
+"en": 232,
+"fr": {
+"id": 870,
+"slug": "patron-veste-boutonnee",
+"date": "2026-10-28T11:49:40"
+},
+"de": {
+"id": 868,
+"slug": "jacke-knopfleiste-schnittmuster",
+"date": "2026-10-28T11:49:22"
+},
+"nl": {
+"id": 1608,
+"slug": "jasje-knoopsluiting-naaipatroon",
+"date": "2026-11-03T17:08:09"
+}
+},
+"puff-sleeve-peplum-jacket-sewing-pattern": {
+"en": 218,
+"fr": {
+"id": 874,
+"slug": "patron-veste-peplum",
+"date": "2026-10-28T11:52:01"
+},
+"de": {
+"id": 872,
+"slug": "schoesschenjacke-schnittmuster",
+"date": "2026-10-28T11:51:43"
+},
+"nl": {
+"id": 1609,
+"slug": "peplum-jasje-pofmouwen-naaipatroon",
+"date": "2026-11-03T17:08:11"
+}
+},
+"spaghetti-strap-dress-sewing-pattern": {
+"en": 155,
+"fr": {
+"id": 878,
+"slug": "patron-robe-longue-fines-bretelles",
+"date": "2026-10-28T11:54:25"
+},
+"de": {
+"id": 876,
+"slug": "spaghettitraeger-maxikleid-schnittmuster",
+"date": "2026-10-28T11:54:08"
+},
+"nl": {
+"id": 2022,
+"slug": "maxi-jurk-spaghettibandjes-naaipatroon",
+"date": "2026-11-06T11:47:07"
+}
+},
+"high-waisted-biker-shorts-sewing-pattern": {
+"en": 43,
+"fr": {
+"id": 882,
+"slug": "patron-short-cycliste",
+"date": "2026-10-28T11:56:23"
+},
+"de": {
+"id": 880,
+"slug": "radlerhose-schnittmuster",
+"date": "2026-10-28T11:56:06"
+},
+"nl": {
+"id": 2023,
+"slug": "high-waist-fietsbroek-naaipatroon",
+"date": "2026-11-06T11:48:23"
+}
+},
+"a-line-denim-skirt-sewing-pattern": {
+"en": 1217,
+"fr": {
+"id": 1220,
+"slug": "patron-jupe-en-jean-trapeze",
+"date": "2026-10-31T12:07:40"
+},
+"de": {
+"id": 1219,
+"slug": "jeansrock-a-linie-schnittmuster",
+"date": "2026-10-31T12:07:39"
+},
+"nl": {
+"id": 2008,
+"slug": "a-lijn-spijkerrok-naaipatroon",
+"date": "2026-11-06T11:16:25"
+}
+},
+"capri-pants-sewing-pattern": {
+"en": 1237,
+"fr": {
+"id": 1239,
+"slug": "patron-pantacourt",
+"date": "2026-10-31T20:49:31"
+},
+"de": {
+"id": 1238,
+"slug": "caprihose-schnittmuster",
+"date": "2026-10-31T20:49:29"
+},
+"nl": {
+"id": 1611,
+"slug": "capri-broek-naaipatroon",
+"date": "2026-11-03T17:08:15"
+}
+},
+"barrel-pants-sewing-pattern": {
+"en": 1255,
+"fr": {
+"id": 1257,
+"slug": "patron-pantalon-barrel",
+"date": "2026-11-01T10:00:06"
+},
+"de": {
+"id": 1256,
+"slug": "barrel-hose-schnittmuster",
+"date": "2026-11-01T10:00:03"
+},
+"nl": {
+"id": 1610,
+"slug": "barrel-broek-naaipatroon",
+"date": "2026-11-03T17:08:13"
+}
+},
+"long-vest-sewing-pattern": {
+"en": 1356,
+"fr": {
+"id": 1358,
+"slug": "patron-gilet-long-sans-manche",
+"date": "2026-11-01T18:00:06"
+},
+"de": {
+"id": 1357,
+"slug": "lange-weste-schnittmuster",
+"date": "2026-11-01T18:00:03"
+},
+"nl": {
+"id": 2007,
+"slug": "lang-gilet-knopen-naaipatroon",
+"date": "2026-11-06T11:15:28"
+}
+},
+"cropped-jacket-sewing-pattern": {
+"en": 1370,
+"fr": {
+"id": 1372,
+"slug": "patron-veste-courte",
+"date": "2026-11-02T10:00:06"
+},
+"de": {
+"id": 1371,
+"slug": "kurzjacke-schnittmuster",
+"date": "2026-11-02T10:00:03"
+},
+"nl": {
+"id": 1602,
+"slug": "kort-jasje-overhemdkraag-naaipatroon",
+"date": "2026-11-03T17:07:49"
+}
+},
+"quilted-jacket-sewing-pattern": {
+"en": 1434,
+"fr": {
+"id": 1436,
+"slug": "patron-veste-matelassee-col-montant",
+"date": "2026-11-03T10:49:01"
+},
+"de": {
+"id": 1435,
+"slug": "steppjacke-stehkragen-schnittmuster",
+"date": "2026-11-03T10:48:58"
+},
+"nl": {
+"id": 1600,
+"slug": "gewatteerde-jas-opstaande-kraag-naaipatroon",
+"date": "2026-11-03T17:07:30"
+}
+},
+"girls-puff-sleeve-dress-sewing-pattern": {
+"en": 1662,
+"fr": {
+"id": 1664,
+"slug": "patron-robe-fille-manches-bouffantes",
+"date": "2026-11-05T09:43:05"
+},
+"de": {
+"id": 1663,
+"slug": "maedchenkleid-puffaermel-schnittmuster",
+"date": "2026-11-05T09:42:59"
+},
+"nl": {
+"id": 2026,
+"slug": "meisjesjurk-pofmouwen-naaipatroon",
+"date": "2026-11-06T15:41:54"
+}
+},
+"girls-circle-skirt-sewing-pattern": {
+"en": 1684,
+"fr": {
+"id": 1686,
+"slug": "patron-jupe-cercle-fille",
+"date": "2026-11-05T12:22:51"
+},
+"de": {
+"id": 1685,
+"slug": "tellerrock-maedchen-schnittmuster",
+"date": "2026-11-05T12:22:47"
+},
+"nl": {
+"id": 2025,
+"slug": "cirkelrok-meisjes-naaipatroon",
+"date": "2026-11-06T11:51:55"
+}
+},
+"mens-shirt-sewing-pattern": {
+"en": 1919,
+"fr": {
+"id": 1921,
+"slug": "patron-chemise-homme",
+"date": "2026-11-06T01:50:35"
+},
+"de": {
+"id": 1920,
+"slug": "herrenhemd-schnittmuster",
+"date": "2026-11-06T01:50:32"
+},
+"nl": {
+"id": 2024,
+"slug": "herenoverhemd-naaipatroon",
+"date": "2026-11-06T11:50:25"
+}
+},
+"girls-twirl-dress-sewing-pattern": {
+"en": 2722,
+"fr": {
+"id": 0,
+"slug": "patron-robe-qui-tourne-fille",
+"date": "2026-12-23T11:04:00"
+},
+"de": {
+"id": 0,
+"slug": "drehkleid-maedchen-schnittmuster",
+"date": "2026-12-23T14:26:00"
+},
+"nl": {
+"id": 0,
+"slug": "zwierjurk-meisje-naaipatroon",
+"date": "2026-12-23T17:50:00"
+}
+}
+}
