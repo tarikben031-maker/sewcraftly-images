@@ -2,7 +2,7 @@ t|Patrón de vestido con escote cruzado
 la|el vestido con escote cruzado
 desc|Patrón de vestido con escote cruzado gratis: vestido midi de punto con corte imperio, manga larga, falda fruncida y bolsillos. PDF, tallas 36 a 56.
 kw|patrón vestido cruzado gratis,patrón vestido escote cruzado,patrón vestido punto mujer
-cov|Vestido escote|cruzado
+cov|Vestido con|escote cruzado
 sub|Midi de punto, corte imperio
 1|Patrón gratis de vestido con escote cruzado en PDF, vestido midi de punto con corte imperio, tallas XXS a 4XL
 2|**Prenda** Vestido midi de punto con escote cruzado en V, corte imperio y manga larga

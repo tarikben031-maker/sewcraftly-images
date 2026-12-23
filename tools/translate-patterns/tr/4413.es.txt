@@ -2,7 +2,7 @@ t|Patrón de vestido con hombros descubiertos
 la|el vestido con hombros descubiertos
 desc|Patrón de vestido con hombros descubiertos gratis: cuerpo entallado con corte princesa, manga con volante, falda con vuelo y bolsillos. PDF, 36 a 56.
 kw|patrón vestido hombros descubiertos,patrón vestido mujer verano,patrón vestido mujer fiesta
-cov|Vestido hombros|descubiertos
+cov|Vestido con hombros|descubiertos
 sub|Corte princesa y falda con vuelo
 1|Patrón gratis de vestido con hombros descubiertos en PDF, manga con volante y falda con mucho vuelo, tallas XXS a 4XL
 2|**Prenda** Vestido con hombros descubiertos, manga con volante y falda con vuelo
