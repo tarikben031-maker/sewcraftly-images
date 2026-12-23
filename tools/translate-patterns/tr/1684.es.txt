@@ -1,0 +1,92 @@
+t|Patrón de falda de vuelo para niña
+la|la falda de vuelo para niña
+desc|Patrón de falda de vuelo para niña gratis: falda de capa completa con bragueta de cremallera, botón y goma detrás. PDF, tallas infantiles US 2 a 18.
+kw|patrón falda niña,patrón falda de vuelo niña,patrón falda de capa niña
+cov|Falda de vuelo|para niña
+sub|Bragueta y goma detrás
+1|Patrón gratis de falda de vuelo para niña en PDF con bragueta y goma en la espalda, tallas infantiles US 2 a 18, SC1037
+2|**Prenda** Falda de capa completa para niña con bragueta de cremallera
+3|**Tela** Popelina de algodón, chambray, vaquero ligero, sarga, lino
+4|Este patrón gratis de falda de vuelo para niña te da una falda amplia para dar vueltas que cierra delante con una bragueta de cremallera de verdad y un botón, como unos vaqueros. La cinturilla queda plana delante y lleva goma detrás, así la falda es cómoda en el cole, deja algo de margen para crecer y ella se la pone sola con facilidad.
+7|Es una falda de capa completa con un detalle de mayores: una bragueta de verdad con pespunte. En nuestra foto está cosida en una sarga de algodón color teja y la lleva con una camiseta blanca y calcetines altos, pero queda igual de graciosa en chambray, vaquero ligero o un estampado pequeño.
+8|Patrón gratis de falda de vuelo para niña, vista delantera de una falda de capa de sarga teja con bragueta y botón en la cinturilla
+9|Dibujo técnico del patrón de falda de vuelo para niña, delantero con bragueta pespunteada y botón
+10|**Vista delantera.** Un botón en el centro de la cinturilla, la bragueta con pespunte curvo debajo y pliegues suaves que empiezan justo por debajo de la cadera.
+11|Patrón gratis de falda de vuelo para niña, vista trasera de una falda teja con cinturilla de goma
+12|Dibujo técnico de la falda de vuelo para niña, trasero con cinturilla de goma
+13|**Vista trasera.** Un trasero liso cortado en una pieza, sin costura ni cremallera, y una cinturilla fruncida con goma que deja espacio para moverse y crecer.
+14|El dibujo técnico muestra las líneas que vas a coser de verdad, sin el movimiento de una niña girando. En el **delantero**, la única línea vertical es la costura central, y la curva de su izquierda es el pespunte de la bragueta que esconde la cremallera. La cinturilla es lisa delante, con un botón en lo alto de la bragueta, y los pequeños fruncidos de los extremos muestran dónde empieza la goma. **Detrás** no hay ninguna costura: el medio círculo se corta en una pieza, y la goma recorre todo el ancho de la cinturilla, así que frunce por igual de lateral a lateral.
+15|Las líneas largas y finas de la falda no son costuras, sino los pliegues que forma una capa completa al caer. Su profundidad depende de la tela: una sarga media como la teja de nuestras fotos mantiene pliegues anchos y redondos y una forma amplia, mientras que una popelina ligera o una viscosa caen en pliegues más estrechos y suaves que se mueven más cuando gira.
+16|Falda de capa completa: dos delanteros de cuarto de círculo y un trasero de medio círculo, para el máximo vuelo
+17|Costura delantera con bragueta de cremallera y tapeta interior
+18|Bragueta con pespunte curvo, como en los vaqueros
+19|Cinturilla plana delante con un botón, goma detrás para más comodidad
+20|Laterales con piquetes que coinciden
+21|Dobladillo estrecho a máquina de 5 mm que sigue la curva
+22|La bragueta es lo único delicado, y se explica en pasos pequeños. Todo lo demás (laterales, cinturilla, bajo) es rápido, así que es un primer proyecto precioso con cremallera.
+23|Elige la talla por la cintura de la niña, no por su edad. Si la cintura y la estatura dan tallas distintas, sigue la cintura y ajusta el largo en el bajo. La goma de la cinturilla estira, así que la falda sirve en todo el intervalo entre la cintura «con la goma en reposo» y «abierta en plano» de la tabla. ¿No sabes cómo medir? Lee [cómo tomar las medidas](t:mes) y [cómo elegir la talla](t:size).
+25|Cintura, abierta en plano
+26|Cintura, con la goma en reposo
+27|El largo de la falda se mide en el lateral, del borde superior de la cinturilla al bajo. El ancho del bajo es el contorno completo: eso es lo que la hace volar.
+28|Estimado colocando todas las piezas de la talla mayor de cada grupo en una sola capa, más un 8 % por encogimiento. Una falda de capa necesita mucho ancho, así que la tela de 150 cm sale mucho más a cuenta en las tallas grandes. Entretela termoadhesiva: 0,2 m, de cualquier ancho.
+29|Cremallera y goma
+30|Cremallera (cm)
+31|Ancho de la goma (cm)
+32|Goma que cortar (cm)
+33|Goma que cortar = el largo impreso en la pieza de la cinturilla + 2 cm (1 cm en cada extremo para coserla). Una cremallera más larga sirve: la acortas en el paso 2.
+34|**Largo.** Guía completa: [cómo alargar o acortar un patrón](t:long). En resumen: cada talla está trazada para la estatura de la tabla. Para alargar o acortar, añade o quita lo mismo en todo el bajo de los delanteros y del trasero, siguiendo la curva.
+35|**Para que crezca.** Entre dos tallas, elige por la cintura y deja la falda algo más larga: una falda de capa sigue quedando bien una temporada después.
+36|**Tela principal:** 1,2 a 1,7 m de un tejido plano ligero o medio con caída suave, de 150 cm de ancho: popelina, chambray, vaquero ligero, sarga de algodón, lino o sarga de viscosa
+37|**Cremallera de bragueta:** de vaquero, metálica o de nailon, de 16 cm para las tallas 2–6 y 18 cm para las 7–18 (una más larga se puede acortar)
+38|**Goma:** tejida o de punto, de 2,5 cm de ancho para las tallas 2–5 y 3 cm para las 6–18
+39|**Botón:** 1 botón de 1 cm
+40|**Entretela:** 0,2 m de termoadhesiva ligera
+41|Hilo a juego, un imperdible, tiza o un rotulador lavable
+45|**4 Tapeta interior de la bragueta**: cortar 1
+46|**5 Entretela de la bragueta**: cortar 1 en termoadhesiva
+47|**6 Entretela de la cinturilla**: cortar 2 en termoadhesiva
+48|Corta solo el delantero izquierdo por la línea CUT ON LEFT FRONT: conserva una extensión estrecha para la cremallera; el derecho conserva la ancha, que será la bragueta. El trasero está dibujado entero: córtalo en una sola capa, no al doblez.
+50|Una falda de capa se corta casi toda al bies, así que le encantan las telas con caída suave: popelina, chambray, vaquero ligero, sarga de algodón, lino o sus mezclas y sarga de viscosa. Una tela media como la sarga da una forma amplia y bonita; una popelina o una viscosa más ligera cae en pliegues más suaves.
+51|Evita las telas muy rígidas, que dejan la capa tiesa como una campana, y las elásticas: la bragueta y la cinturilla plana necesitan una tela estable. Lava y seca la tela antes de cortar, porque las faldas infantiles se lavan a menudo.
+52|Ajustada en la cintura, muy amplia en el bajo. Elige la talla por la cintura y ajusta el largo.
+53|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Tejidos planos ligeros o medios con caída suave. Evita las telas elásticas y las muy rígidas.
+54|¿Tu primera cremallera? Lee [cómo coser una cremallera](t:zip). Haz un pespunte de sujeción en la cintura al bies nada más cortar y cuelga la falda 24 horas antes de hacer el bajo.
+55|Margen de costura de 1 cm salvo que se indique otra cosa. Remata los bordes con remalladora o zigzag y plancha cada costura sobre la marcha. «Izquierda» y «derecha» son siempre con la prenda puesta.
+56|**Prepara las piezas.** Pega la entretela de la bragueta a la extensión ancha del delantero derecho y las dos de la cinturilla a sus extremos. Haz un pespunte de sujeción en la cintura a 6 mm del borde y remata los bordes delanteros y laterales.
+57|**Acorta la cremallera.** Si hace falta, marca el nuevo tope en el círculo de la costura delantera, cose a mano sobre los dientes y corta 2 cm por debajo.
+58|**Costura delantera.** Une los dos delanteros del bajo hasta el círculo e hilvana la abertura cerrada hasta la cintura.
+59|**Cremallera.** Dobla la extensión estrecha de la izquierda, cose la cremallera bajo el doblez y cose la otra cinta solo a la extensión ancha de la derecha.
+60|**Pespunte de la bragueta.** Dibuja la línea curva a unos 2,5 a 3 cm del centro delantero, pespuntéala a través del delantero derecho y la extensión, y quita el hilván.
+61|**Tapeta interior.** Dóblala, cósela detrás de la cremallera en el lado izquierdo y refuerza el final de la curva.
+62|**Laterales.** Une los delanteros al trasero por los lados haciendo coincidir los piquetes, sin estirar la tela.
+63|**Prepara la cinturilla.** Dobla un borde largo con la plancha y cose la goma estirada en la mitad interior, entre las dos marcas ELASTIC.
+64|**Une la cinturilla.** Cósela a la falda haciendo coincidir los laterales y el centro trasero, cierra los extremos y la extensión, vuélvela y fija el borde interior.
+65|**Asegura la goma.** Cose a través de todas las capas en los extremos de la goma y pespuntea la cinturilla trasera.
+66|**Ojal y botón.** Haz un ojal horizontal de 1,2 cm en el extremo derecho y cose el botón en la extensión.
+67|**Bajo.** Deja la falda colgada 24 horas, iguala el bajo y haz un dobladillo estrecho de 5 mm + 5 mm.
+69|Dibujos ilustrados de cada paso, de la bragueta a la cinturilla con goma
+70|Tablas de tallas, medidas de la prenda terminada y cantidades de tela y goma por talla
+72|**Una cintura estirada.** El borde va al bies: hazle un pespunte de sujeción nada más cortar y no tires de la tela al coser.
+73|**Un bajo irregular.** Cuelga siempre la falda un día antes del bajo para que ceda el bies, y recorta para igualarlo.
+74|**Una bragueta con ondas.** Usa la entretela en la extensión y dibuja la línea del pespunte con tiza antes de coser.
+75|**Una cinturilla demasiado justa.** Corta la goma con el largo de la tabla: la espalda debe fruncir con suavidad, sin amontonarse.
+77|**Cole y diario:** en sarga teja con camiseta blanca y calcetines altos, como en nuestra foto.
+78|**Invierno:** en vaquero o micropana con un top ajustado de manga larga, leotardos y botas.
+79|**Fiesta:** en una viscosa suave con rebeca y bailarinas.
+80|¿Quieres un conjunto completo? Cose nuestro [patrón de vestido de niña con manga abullonada](p:girls-puff-sleeve-dress-sewing-pattern) en las mismas tallas, o haz la versión de mayores con el [patrón de falda vaquera de línea A](p:a-line-denim-skirt-sewing-pattern).
+81|Lava a 30 °C del revés con la cremallera cerrada, evita la secadora caliente (a la goma no le gusta) y plancha por el revés.
+82|**Más vestidos gratis para niña:** ¿quieres el mismo vuelo en un vestido entero? Prueba nuestro [patrón de vestido de niña con vuelo](p:girls-twirl-dress-sewing-pattern), con cuerpo entallado y falda de capa completa.
+83|Sí: 1 cm en todas partes, y el bajo es de 1 cm, cosido como dobladillo estrecho de 5 mm + 5 mm.
+84|Elige por la cintura de la niña. Si la cintura y la estatura dan tallas distintas, sigue la cintura y ajusta el largo.
+86|Sí, para principiantes con práctica. Lo único delicado es la bragueta (pasos 3 a 6); el tutorial de pago tiene dibujos y guías en vídeo para ella.
+87|No, la bragueta y la cinturilla plana necesitan un tejido plano estable.
+88|¿Cuánta tela necesita una falda de capa?
+89|De 1,2 a 1,7 m de tela de 150 cm de ancho, según la talla. Con 115 cm de ancho, las tallas grandes necesitan casi el doble.
+90|¿La falda lleva bolsillos?
+91|No, el patrón no lleva, para que la capa quede lisa en la cadera. Si quiere uno, puedes añadirlo en una o en las dos costuras laterales, por debajo de la cinturilla para que no moleste a la goma.
+92|Unas 3 a 4 horas con algo de práctica, casi todo en la bragueta. Suma las 24 horas colgada antes del bajo: la falda espera en la percha mientras haces otra cosa.
+93|¿La falda necesita forro?
+94|No, está pensada sin forro. Con una tela muy fina o clara, elige un tejido algo más tupido o ponle debajo un pantalón corto o unos leggings para los días de parque.
+95|¿Puedo usar una cremallera normal en vez de una de vaquero?
+96|Sí, sirve cualquier cremallera cerrada del largo adecuado. Una de vaquero con dientes metálicos es la más resistente para una falda que se lava a menudo, mientras que una de nailon es más fácil de acortar en casa.
+97|¿Quieres un vestido a juego? Prueba nuestro [patrón de vestido de niña con cuello bebé](p:girls-peter-pan-collar-dress-sewing-pattern) gratis. ¡Feliz costura!

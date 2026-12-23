@@ -1,0 +1,74 @@
+t|Patrón de vestido con manga murciélago
+la|el vestido con manga murciélago
+desc|Patrón de vestido con manga murciélago gratis: vestido midi de punto con escote de pico profundo, cinturilla ajustada y falda evasé. PDF, tallas 36 a 56.
+kw|patrón vestido manga murciélago,patrón vestido punto mujer,patrón vestido midi gratis
+cov|Vestido manga|murciélago
+sub|Escote de pico y cinturilla
+1|Patrón gratis de vestido con manga murciélago en PDF, vestido midi de punto con escote de pico profundo y cinturilla ajustada, tallas XXS a 4XL, SC1044
+2|**Prenda** Vestido midi con escote de pico, manga murciélago y cinturilla
+3|**Tela** Punto roma, doble punto, crepé de punto o jersey de viscosa con peso
+4|Este patrón gratis de vestido con manga murciélago te da un vestido midi de punto holgado con escote de pico profundo, mangas largas murciélago cortadas en una pieza con el cuerpo y una cinturilla ajustada en la cintura natural. Por debajo, una falda evasé suave cae hasta media pantorrilla, y una cremallera invisible corta en el escote trasero lo hace fácil de poner.
+5|**Margen de costura de 1 cm** incluido en todas las piezas · dobladillo de 2 cm en la falda y las mangas · cremallera invisible de 20 cm en el escote trasero
+7|Lo divertido de un vestido con manga murciélago es que no hay mangas que montar. El delantero y la espalda se cortan cada uno en una pieza con su mitad de la manga, así el hombro y la parte alta del brazo son una sola costura larga, y la axila baja mucho hacia la cintura. Esa forma amplia y suave se recoge con una cinturilla doble de 5 cm, que marca la cintura sin ninguna pinza.
+8|Patrón gratis de vestido con manga murciélago, vista delantera de un vestido midi verde oliva de punto con escote de pico y cinturilla
+9|Dibujo técnico del patrón de vestido con manga murciélago, delantero con escote de pico y cinturilla, espalda con costura central
+10|**Vista delantera.** Escote de pico profundo con vista limpia, mangas largas murciélago cortadas con el cuerpo y un delantero liso sin pinzas ni costuras.
+11|Patrón gratis de vestido con manga murciélago, vista trasera con costura central y cremallera invisible corta en el cuello
+12|**Vista trasera.** Escote redondo alto y una costura central recta, con una cremallera invisible corta escondida arriba.
+13|Delante, el escote de pico baja de los dos hombros hasta una punta nítida a media altura del pecho. Las líneas curvas bajo los brazos son pliegues de la manga murciélago, no costuras. La línea central de la falda es solo la marca del centro: el delantero se corta en una pieza.
+14|Detrás se ve una costura central recta del cuello al bajo. La cremallera invisible corta va en lo alto de esa costura, así el escote se abre lo justo para pasar la cabeza.
+15|Escote de pico profundo rematado con vista y entretela, sin pespunte
+16|Mangas largas murciélago cortadas con el cuerpo, ajustadas en la muñeca
+17|Cinturilla doble de 5 cm de ancho que esconde las costuras de la cintura
+18|Falda midi evasé con costura central detrás
+19|Cremallera invisible de 18 cm en el centro del escote trasero
+20|Sin pinzas, sin bolsillos, sin forro
+21|Es un proyecto de punto muy agradecido: no hay mangas que montar, pero practicarás una cremallera invisible, la vista de un escote de pico y una cinturilla doble limpia.
+22|Mide la cintura, el pecho y la cadera y busca la talla en la tabla. La cinturilla es lo único ceñido, así que elige por la cintura y comprueba que la cadera cabe en la falda; entre dos tallas, elige la mayor. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+23|La cinturilla lleva unos 4,5 cm de holgura; el cuerpo y las mangas son amplios. El largo total se mide en el centro de la espalda, de la costura del escote al bajo terminado; el bajo de la manga es el contorno completo de la muñeca.
+24|Estimado colocando sobre la tela todas las piezas de la talla mayor de cada grupo, más un 8 % por encogimiento y para enderezar la tela. El delantero mide de 127 a 134 cm de ancho, así que usa tela de al menos 140 cm. Lava el punto antes de cortar.
+25|**Largo.** La falda mide unos 73 cm desde la costura de la cintura. Añade o quita lo mismo en el bajo del delantero y del trasero de la falda y conserva la forma evasé. Guía completa: [cómo alargar o acortar un patrón](t:long).
+26|**Cintura.** Si tu cintura y tu cadera son de tallas distintas, puedes pasar la cinturilla y la parte alta de la falda una talla arriba o abajo, siempre que la cinturilla estire lo suficiente para pasar por la cadera.
+27|**Tela principal:** 2,2 a 2,4 m de un punto estable de peso medio, de 150 cm de ancho
+28|**Entretela:** 0,5 a 0,6 m de termoadhesiva elástica para las vistas del escote y la cinturilla
+29|**Cremallera:** una invisible de 20 cm; la abertura mide 18 cm
+30|**Herramientas:** prensatelas para cremallera invisible, aguja para punto o stretch de 75 a 80
+31|Opcional: aguja doble para los bajos, cinta termoadhesiva para el escote de pico
+32|**1 Delantero**: cortar 1 en una sola capa, con el derecho hacia arriba (dibujado entero, con las dos mangas)
+38|**7 Cinturilla delantera**: cortar 2 + 2 en entretela (exterior e interior)
+41|Este vestido necesita un punto. Con solo una cremallera corta en el cuello, la cinturilla tiene que estirar por la cadera o los hombros al ponértelo, así que busca un punto estable con al menos un 30 % de elasticidad a lo ancho y buena recuperación: punto roma, doble punto, crepé de punto o un jersey de viscosa con elastano y algo de peso. El roma y el doble punto mantienen la forma de la manga y dan un aire pulido de oficina; el jersey lo hace más suave y con más caída.
+42|Comprueba el ancho antes de comprar: el delantero se corta en una pieza de puño a puño, así que necesitas tela de al menos 140 cm. Usa entretela elástica en las vistas y la cinturilla. Más consejos en [cómo elegir la tela](t:fabric) y [cómo usar la entretela termoadhesiva](t:fuse).
+43|Holgado en el cuerpo y las mangas, ceñido solo en la cinturilla. Elige la talla por la cintura y comprueba que la cinturilla pasa por la cadera.
+44|Solo puntos estables, de 150 cm de ancho. Cose con zigzag estrecho o puntada elástica y aguja para punto. Mira [cómo coser telas elásticas](t:stretch).
+45|Una cremallera invisible corta en el escote trasero, cosida en plano antes de los hombros. Mira [cómo coser una cremallera](t:zip).
+46|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho con zigzag estrecho o puntada elástica y plancha cada costura antes de cruzarla con otra.
+47|**Prepara.** Pega entretela elástica a la vista delantera, a las dos de la espalda y a las seis piezas de la cinturilla. Haz un pespunte de sujeción en el escote del delantero y de las dos espaldas a 6 mm del borde, de cada hombro hacia la punta, y remata los bordes centrales de las espaldas y de los traseros de la falda.
+48|**Cremallera y centro de la espalda.** Con prensatelas para cremallera invisible, cose la cremallera a las dos espaldas, con el tope superior justo por debajo de la costura del escote, hasta el piquete ZIP (18 cm). Ciérrala y cose el resto de la costura hasta la cintura. Abre con la plancha.
+49|**Hombros y brazos.** Sujeta el delantero a las espaldas por el hombro y la parte alta de la manga, del escote al puño, y cose en una sola costura. Abre con la plancha sobre una toalla enrollada.
+50|**Axilas y laterales.** Cose del puño a la cintura por la curva de la axila, a los dos lados. Repasa la curva a 6 mm dentro del margen y corta piquetes hasta la segunda costura.
+51|**Vista del escote.** Une las vistas por los hombros y remata el borde exterior. Cósela al escote girando justo en la punta, corta el piquete en el pico, recorta, pespuntea por dentro y vuélvela. Dobla los extremos junto a la cremallera y fíjalos a la cinta con puntada invisible.
+52|**Bajos de las mangas.** Dobla 2 cm y cose con zigzag o aguja doble.
+53|**Falda.** Cose la costura central de los traseros y luego los laterales al delantero, haciendo coincidir los piquetes dobles. Abre con la plancha.
+54|**Cinturilla.** Une dos cinturillas traseras por el centro y a una delantera por los dos laterales para formar un anillo; repite con la interior. Comprueba que el anillo pasa por la cadera. Cose la exterior al cuerpo, dobla 1 cm el borde inferior de la interior y cose la interior por dentro del cuerpo en la misma línea.
+55|**Falda y cinturilla.** Cose la falda al borde inferior de la cinturilla exterior, repasa a 6 mm hacia dentro, recorta y plancha hacia arriba. Fija la interior sobre la costura con puntada invisible, o pespuntea en la costura por el derecho.
+56|**Bajo.** Pruébate el vestido, dobla 2 cm en el bajo de la falda y cose con zigzag o aguja doble. Dale un último planchado con un paño.
+58|Dibujos ilustrados de cada paso, de la cremallera invisible a la vista del escote de pico y la cinturilla doble
+60|**Un pico sin punta.** Acorta la puntada cerca de la punta, para con la aguja clavada justo en el pico, gira y corta el piquete hasta la costura antes de volver la vista. Una gota de líquido antideshilachado ayuda en los puntos sueltos.
+61|**Una cinturilla que no pasa por la cadera.** Una entretela tejida o un punto con poca elasticidad la bloquean. Usa entretela elástica y pruébate el anillo antes de coserlo al vestido.
+62|**Un escote de pico con ondas.** Haz el pespunte de sujeción nada más cortar el delantero, o pega una cinta estrecha dentro del margen, y maneja el delantero en plano hasta coser la vista.
+63|**Axilas fruncidas.** La curva es profunda: corta bien los piquetes después de la segunda costura para que se abra, y plancha sobre una toalla enrollada en vez de en plano.
+65|**Oficina:** en punto roma liso oliva, azul marino o negro con botines y abrigo largo. La cinturilla mantiene la forma bajo una chaqueta.
+66|**Fin de semana:** una versión en jersey suave con zapatillas blancas y cazadora vaquera, o con una rebeca corta por encima.
+67|**De noche:** en crepé de punto vino o negro con tacones y pendientes dorados pequeños. ¿Buscas otro midi? Prueba nuestro [patrón de vestido midi con escote cuadrado](p:square-neck-midi-dress-sewing-pattern) o el [patrón de vestido midi con manga abullonada](p:puff-sleeve-midi-dress-sewing-pattern) gratis.
+68|Lava a 30 °C en programa suave, del revés y con la cremallera cerrada. Seca en plano para conservar la forma y plancha a baja temperatura con un paño.
+69|Sí: 1 cm en todos los bordes, más 2 cm de dobladillo en la falda y las mangas.
+70|¿Puedo coser este vestido en tejido plano?
+71|No. Solo lleva una cremallera corta en el escote trasero, así que la cinturilla tiene que estirar por la cadera o los hombros al ponértelo. Usa un punto estable con al menos un 30 % de elasticidad a lo ancho, como el roma o el doble punto.
+72|Elige primero por la cintura, porque la cinturilla es lo único ceñido, y comprueba que la cadera cabe en la falda. Entre dos tallas, elige la mayor.
+73|¿Qué ancho de tela necesito?
+74|Al menos 140 cm. El delantero se corta en una pieza de un puño al otro, de unos 127 a 134 cm de ancho, así que una tela de 115 cm es demasiado estrecha.
+75|¿Es difícil coser este vestido con manga murciélago?
+76|Es un buen proyecto cuando ya has cosido algunas prendas de punto. No hay mangas que montar ni pinzas, pero pondrás una cremallera invisible, rematarás un escote de pico con vista y coserás una cinturilla doble.
+77|¿Qué entretela uso?
+78|Una termoadhesiva elástica (para punto) en las vistas del escote y las piezas de la cinturilla. Una entretela tejida impediría que la cinturilla estire.
+79|Sí. El patrón está trazado para una estatura de 168 cm y la falda mide unos 73 cm. Añade o quita lo mismo en el bajo del delantero y del trasero de la falda, conservando la forma evasé.

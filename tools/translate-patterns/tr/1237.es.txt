@@ -1,0 +1,75 @@
+t|Patrón de pantalón capri de tiro alto
+la|el pantalón capri
+desc|Patrón de pantalón capri de tiro alto para mujer gratis: dos pliegues delante, bolsillos y cremallera invisible detrás. PDF, tallas 36 a 56.
+kw|patrón pantalón capri,patrón pantalón capri mujer,patrón pantalón pirata mujer
+cov|Pantalón capri|tiro alto
+sub|Pliegues y bolsillos en diagonal
+1|Patrón gratis de pantalón capri en PDF, SC1031, pantalón corto bajo la rodilla de tiro alto con pliegues y bolsillos en diagonal, tallas XXS a 4XL
+2|**Prenda** Pantalón capri de tiro alto (largo bajo la rodilla)
+3|**Tela** Tejidos planos con un poco de elasticidad
+4|Este patrón gratis de pantalón capri te da un pantalón pulido de tiro alto que acaba justo por debajo de la rodilla. Dos pliegues suaves a cada lado, bolsillos en diagonal, bolsillos de parche en punta detrás y una cremallera invisible en el centro trasero le dan un aire de sastre que vale para la oficina y para los fines de semana de verano.
+7|El patrón está trazado para tejidos planos de peso medio con un poco de elasticidad. El delantero lleva dos pliegues doblados hacia el centro y bolsillos en diagonal con forro, y el trasero toma forma con pinzas escondidas bajo dos bolsillos de parche en punta. Una cinturilla recta de 3 cm cierra en el centro trasero con un botón por encima de la cremallera invisible. En nuestras fotos hicimos uno en algodón elástico azul marino y otro en burdeos.
+8|Patrón gratis de pantalón capri de tiro alto, vista delantera de un pantalón azul marino con pliegues, bolsillos en diagonal y top blanco de tirantes
+9|Dibujo técnico del patrón de pantalón capri, delantero con pliegues, cinturilla y bolsillos en diagonal
+10|**Vista delantera.** Dos pliegues suaves a cada lado doblados hacia el centro, con bolsillos en diagonal en los laterales y una cinturilla alta y lisa.
+11|Patrón gratis de pantalón capri de tiro alto, vista trasera de un pantalón azul marino con bolsillos de parche y botón en la cinturilla
+12|Dibujo técnico del pantalón capri, trasero con bolsillos de parche en punta y botón central
+13|**Vista trasera.** La cinturilla cierra con un botón en el centro por encima de una cremallera invisible, y dos bolsillos de parche en punta cubren las pinzas.
+14|En el delantero del dibujo no hay bragueta ni cremallera, así queda muy plano y limpio. La forma viene de los dos pliegues de cada pierna: van doblados hacia el centro y cosidos solo en la cinturilla, así se abren un poco al caminar y dan espacio en el abdomen y la cadera. Las líneas inclinadas de los lados son las aberturas de los bolsillos, y la pierna se estrecha en una línea suave hasta justo por debajo de la rodilla.
+15|Detrás están todos los detalles de construcción. La cremallera invisible va en la costura central y el botón de la cinturilla cierra por encima, mientras que los dos bolsillos en punta cubren las pinzas: ellas dan la forma y ellos las esconden. Un algodón con un poco de elasticidad, como nuestra versión azul marino, mantiene los pliegues nítidos y el ajuste cómodo; una mezcla de lino queda más relajada y veraniega, y una tela de traje con más peso lo convierte en un pantalón elegante de oficina.
+16|Tiro alto con cinturilla recta de 3 cm
+17|Dos pliegues suaves en cada delantero, doblados hacia el centro
+19|Dos bolsillos de parche en punta detrás, sobre las pinzas
+20|Cremallera invisible en el centro trasero, cerrada con un botón en la cinturilla
+21|Pierna ceñida que se estrecha y acaba justo por debajo de la rodilla
+22|El ajuste es ceñido en la cintura y la cadera, con los pliegues que dan algo de espacio delante. La pierna se estrecha con suavidad hasta un bajo de unos 54 cm de contorno en la talla 42, así que va igual de bien con bailarinas y sandalias que con botines.
+23|Elige la talla por la cadera en la tabla de abajo. Es un pantalón ceñido, con solo 1 cm de holgura en la cadera. En un tejido con elasticidad, coge tu talla; en uno sin ella, o entre dos tallas, sube una. ¿Dudas? Lee [cómo elegir tu talla](t:size).
+26|Cintura, cadera, muslo, rodilla y bajo son contornos completos. El largo lateral se mide sin la cinturilla, que añade 3 cm. Trazado para una estatura de 168 cm. Sin márgenes de costura.
+28|Forro de bolsillos, de cualquier ancho
+29|Cantidades calculadas colocando las piezas reales de la talla mayor de cada grupo en una sola capa, más un 8 % por encogimiento y para casar. Las tallas 42–44 necesitan solo 20 cm de entretela, porque la cinturilla cabe a lo ancho. Talla 56 en tela de 115 cm: corta la cinturilla a lo largo de la tela.
+30|**Largo.** Guía completa: [cómo alargar o acortar un patrón](t:long). En resumen: la entrepierna es de unos 42–46 cm, así que el bajo queda justo por debajo de la rodilla. Para alargar o acortar, corta el delantero y el trasero en horizontal entre el piquete de la rodilla y la línea del bajo, separa o superpón lo mismo y vuelve a dibujar los bordes.
+31|**Cadera.** Lleva muy poca holgura. Elige por la cadera y, con una tela sin elasticidad, sube una talla.
+32|**Tela principal:** 1,3 a 1,9 m de 150 cm de ancho, según la talla: un tejido plano de peso medio con 2–5 % de elastano, como sarga, satén de algodón o gabardina elásticos
+33|**Forro de bolsillos:** 0,4 m de popelina de algodón, voile o tela de forro de bolsillo
+34|**Entretela termoadhesiva:** 0,2 a 1,3 m, de 90 cm de ancho, para la cinturilla
+35|Una cremallera invisible de 20 cm y un botón de 1 cm
+36|Hilo a juego y prensatelas para cremallera invisible (uno normal para cremalleras también sirve)
+43|Ninguna pieza se corta al doblez: la palabra FOLD de la cinturilla marca la línea de doblez a lo largo. Marca las líneas de los pliegues, los círculos de las pinzas y el contorno del bolsillo trasero con tiza o hilvanes.
+45|Una sarga o un satén de algodón con 2 a 5 % de elastano es la opción ideal: se mueve contigo, recupera la forma después de sentarte y mantiene una raya nítida en la pierna. La gabardina elástica o una tela de traje ligera con elastano da un pantalón más formal para la oficina, y una mezcla de lino y viscosa o una sarga de Tencel con elasticidad cae más suave y veraniega.
+46|Evita los puntos, porque el patrón está trazado para tejidos planos, y las telas sin nada de elasticidad salvo que subas una talla. Corta el forro de los bolsillos en popelina, voile o tela de forro de bolsillo para que queden planos.
+47|Ceñido en la cadera, corto bajo la rodilla. Elige por la cadera e hilvana los laterales para probártelo.
+48|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Tejidos planos de peso medio con 2–5 % de elastano: sarga, satén de algodón, gabardina. Nada de puntos.
+49|¿Tu primera cremallera? Lee [cómo coser una cremallera](t:zip). Haz un pespunte de sujeción en los bordes de bolsillos y cintura, usa una aguja de 70–80 y plancha cada costura con un paño.
+51|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho, remata los bordes después de coser y plancha cada costura sobre la marcha.
+52|**Pliegues delanteros.** Dobla cada pliegue por la primera línea y lleva el doblez a la segunda, hacia el centro delantero. Hilvana arriba dentro del margen y plancha solo los primeros centímetros.
+53|**Pinzas traseras.** Cóselas de la cintura a la punta, anuda los hilos y plánchalas hacia el centro.
+54|**Bolsillos de parche.** Haz el dobladillo del borde superior, plancha hacia dentro los lados y la punta, y pespuntea los bolsillos en su contorno con dos filas, cubriendo las puntas de las pinzas.
+55|**Bolsillos en diagonal.** Cose el forro al borde diagonal, pespuntea por dentro y vuélvelo. Coloca el fondo debajo, únelo al forro por la curva e hilvana el bolsillo en la cintura y el lateral.
+56|**Costura central delantera.** Une los delanteros de la cintura al final de la curva del tiro y refuerza la curva con una segunda costura.
+57|**Cremallera invisible.** Cósela a los bordes del centro trasero hasta el piquete ZIP y cierra el resto de la costura por debajo.
+58|**Laterales y entrepierna.** Cose los laterales cogiendo los fondos de bolsillo y luego la entrepierna de una vez, de bajo a bajo, haciendo coincidir las costuras del tiro.
+59|**Cinturilla y botón.** Coloca la cinturilla con entretela dejando la extensión en el lado de la cremallera, cierra los extremos, pespuntea en la costura por el derecho y añade un ojal y el botón.
+60|**Bajo.** Dobla los 2 cm y cóselos a máquina o con puntada invisible. Dale al pantalón un último planchado, con una raya delante si te gusta.
+62|Dibujos ilustrados de cada paso, de los pliegues y los bolsillos en diagonal a la cremallera invisible y la cinturilla
+66|**Pliegues hacia el lado equivocado.** Los dos se doblan hacia el centro delantero. Sigue las flechas e hilvánalos antes que nada.
+67|**Un bolsillo que se abre.** Haz un pespunte de sujeción en el borde diagonal antes de coser y pespuntea el forro por dentro, así el borde gira un poco hacia el interior.
+68|**Un bulto al final de la cremallera.** Empieza la costura central un poco por encima y 2 mm al lado de la última puntada de la cremallera.
+69|**Demasiado justo en la cadera.** Hilvana los laterales y pruébate el pantalón antes de la cinturilla, mientras aún es fácil ajustar.
+71|**Días de verano:** con una camiseta ceñida de tirantes por dentro, sandalias planas y un bolso de hombro, como en nuestras fotos.
+72|**En la oficina:** con un blazer corto y mocasines, o con una blusa de seda y botines en otoño.
+73|**Más pantalones para coser:** para una pierna más larga con bragueta, prueba nuestro [patrón de pantalón acampanado](p:flare-pants-sewing-pattern), o el [patrón de pantalón ancho](p:wide-leg-pants-sewing-pattern) para uno fácil con goma en punto.
+74|Lava a 30 °C, del revés y con colores parecidos. No uses la secadora caliente, porque al elastano no le gusta el calor, y plancha por el revés o con un paño.
+75|Sí: 1 cm en todas las costuras, 1,5 cm en los lados y la punta de los bolsillos traseros, y 2 cm de dobladillo.
+77|Elige por la cadera. El pantalón es ceñido: con una tela sin elasticidad, o entre dos tallas, sube una.
+79|Sí, pero sube una talla, porque solo lleva 1 cm de holgura en la cadera. Los puntos no sirven.
+80|De 1,3 m (tallas 36–40) a 1,9 m (tallas 42–56) de tela de 150 cm de ancho, más 0,4 m de forro de bolsillos y algo de entretela. Mira la tabla de telas de arriba.
+81|¿Puedo hacerlo largo?
+82|Sí: alarga lo mismo el delantero y el trasero entre el piquete de la rodilla y el bajo y vuelve a dibujar los bordes.
+84|Va bien para principiantes con práctica. Los bolsillos en diagonal y la cremallera invisible son los pasos más delicados: léelos una vez antes de empezar y mira las guías en vídeo incluidas en el tutorial.
+85|¿Puedo poner la cremallera en el lateral en vez de detrás?
+86|Sí. Corta el trasero en una pieza al doblez o cierra la costura central, pon la cremallera invisible en el lateral izquierdo y lleva la extensión y el botón de la cinturilla a ese lado. El bolsillo en diagonal de ese lado pedirá algo más de cuidado.
+87|¿Puedo prescindir de los bolsillos traseros?
+88|Sí, las pinzas seguirán dando la forma. Remátalas bien y plánchalas hacia el centro, porque sin los bolsillos se verán.
+89|¿Cómo mantengo nítidos los pliegues?
+90|Hilvánalos en el borde superior antes de coser la cinturilla y plánchalos solo cerca de la cintura. Una entretela ligera en la cinturilla también ayuda a que conserven la forma después de lavar.
+92|Cuenta con unas cuatro o cinco horas. La cremallera invisible y los bolsillos en diagonal con forro son lo que más lleva; los pliegues, las pinzas y los bolsillos de parche son rápidos.

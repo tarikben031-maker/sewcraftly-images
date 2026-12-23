@@ -1,0 +1,83 @@
+t|Patrón de vestido largo con escote halter
+la|el vestido largo halter
+desc|Patrón de vestido largo con escote halter gratis: cuello alto, falda de medio círculo, bolsillos y cremallera invisible, en punto. PDF, tallas 36 a 56.
+kw|patrón vestido halter,patrón vestido largo halter,patrón vestido largo fiesta
+cov|Vestido largo|escote halter
+sub|Cuello alto y falda de media capa
+1|Patrón gratis de vestido largo con escote halter y cuello alto en PDF, SC1027, con instrucciones paso a paso, tallas XXS a 4XL
+2|**Prenda** Vestido largo halter con cuello alto
+4|**Tela** Puntos estables
+5|Este vestido largo con escote halter está hecho para las noches, las bodas y el verano: un cuerpo entallado con cuello alto, sisas que suben hasta el cuello para lucir los hombros, y una falda de medio círculo que gira hasta el tobillo. Los bolsillos se esconden en los laterales, y una cremallera invisible y un solo botón cierran la espalda.
+6|**Margen de costura de 1 cm · dobladillo de la falda de 2 cm incluido**
+8|Este patrón gratis de vestido halter está trazado para puntos estables con elasticidad moderada, como el roma, el crepé de punto o un jersey grueso de viscosa o modal. El punto mantiene el cuerpo liso y cómodo con solo dos pinzas de pecho que coser. Por el camino practicarás sisas de punto bien rematadas, bolsillos en la costura, una cremallera invisible que cruza la cintura y un cuello tira con botón. Un burdeos intenso con un brillo suave, como el de nuestras fotos, lo hace elegante al instante.
+9|Patrón gratis de vestido largo con escote halter, vista delantera de un vestido burdeos con cuello alto y falda amplia
+10|Dibujo técnico del patrón de vestido largo halter, delantero con cuello alto, pinzas de pecho y falda de medio círculo
+11|**Vista delantera.** Las sisas suben hasta un cuello tira estrecho, el cuerpo toma forma con pinzas laterales de pecho y la falda cae de la costura de la cintura al tobillo.
+12|Patrón gratis de vestido largo con escote halter, vista trasera de un vestido burdeos con cuello abotonado y cremallera central
+13|Dibujo técnico del vestido largo halter, espalda con cuello tira de botón y cremallera central
+14|**Vista trasera.** El cuello cierra con un botón en la nuca, por encima de una cremallera invisible que baja por el centro de la espalda hasta la falda.
+15|El dibujo del delantero muestra el corte halter clásico: las sisas son profundas y se curvan hasta el cuello estrecho, así los hombros quedan al aire y el cuello cubierto. Las dos líneas cortas de los lados del cuerpo son las pinzas de pecho, la única forma que hace falta porque el punto estable ya abraza un poco el cuerpo. Bajo la costura de la cintura, la falda de medio círculo se abre en pliegues largos y suaves, y los bolsillos se esconden en los dos laterales.
+16|Detrás, la línea central larga es la cremallera invisible, que cruza la costura de la cintura, así que haz coincidir con calma la costura en los dos lados. Arriba, el cuello pequeño se solapa y cierra con un solo botón y su ojal. En un punto roma o un crepé de punto con brillo suave, como nuestro burdeos, el vestido queda formal y la falda se mueve de maravilla; en un jersey de viscosa mate se convierte en un vestido largo relajado de verano.
+17|Halter con cuello alto: las sisas suben hasta un cuello tira estrecho
+18|Cuello que cierra detrás con un botón y su ojal
+19|Pinzas laterales de pecho para un cuerpo liso y entallado
+20|Costura en la cintura natural con falda de medio círculo hasta el tobillo
+21|Bolsillos en las dos costuras laterales de la falda
+22|Cremallera invisible en el centro de la espalda, del escote a la falda
+23|Sisas limpias, dobladas y pespunteadas, sin vistas
+24|El patrón está trazado para una estatura de 168 cm. El cuerpo lleva un poco de holgura negativa: el pecho terminado es algo más pequeño que el tuyo y el punto estira para ajustar, así el vestido abraza el pecho y la cintura mientras la falda de medio círculo se mueve libre. La falda mide unos 100 cm de la costura de la cintura al bajo.
+25|Elige la talla sobre todo por el pecho en la tabla de abajo. Si tu cintura es de otra talla, pasa de una a otra en los laterales del cuerpo y de la cintura de la falda. Tu punto debe estirar al menos un 20 % a lo ancho: 10 cm de tela deben llegar a 12 cm sin esfuerzo. ¿Dudas? Lee [cómo elegir tu talla](t:size).
+27|Pecho y bajo son contornos completos del vestido terminado. El largo delantero se mide del punto del cuello a la costura de la cintura; el de la falda, de la costura de la cintura al bajo. Sin márgenes de costura.
+30|Cantidades calculadas colocando todas las piezas de cada talla con el hilo paralelo al orillo, más un poco por encogimiento y para enderezar la tela. Las tallas 54–56 necesitan tela de 150 cm de ancho. Compra algo más con rayas o estampados de una dirección.
+31|**Largo.** Guía completa: [cómo alargar o acortar un patrón](t:long). En resumen: quita o añade lo mismo en toda la curva del bajo de las dos piezas de la falda. En el cuerpo, ajusta lo mismo el delantero y la espalda por encima de la costura de la cintura.
+32|**Pecho y cintura.** Elige por el pecho y luego compara tu cintura con la tabla: si es de otra talla, pasa de una a otra en los laterales, en la cintura del cuerpo y de la falda.
+33|**Tela principal:** 2,9 a 3,5 m de 150 cm de ancho, o 3,5 a 4,3 m de 115 cm, según la talla: punto roma, crepé de punto o un jersey grueso de viscosa o modal
+34|**Fondos de bolsillo:** 0,3 m de forro ligero o tricot
+35|**Entretela termoadhesiva para punto:** 0,3 m para el cuello y los bordes de la cremallera
+36|Una cremallera invisible de 65 cm y su prensatelas
+37|Un botón de 10 mm para el cuello
+38|Hilo de poliéster, una aguja para punto o stretch y una aguja doble stretch para el bajo
+44|**6 Cuello tira con cierre trasero**, tela principal y entretela: cortar 2 + 2
+45|Tiras de refuerzo de la cremallera, entretela: cortar 2, de 2 cm × 65 cm
+46|Coloca el hilo paralelo al orillo. El delantero y el delantero de la falda están dibujados enteros: córtalos en plano en una sola capa, no al doblez. Las dos piezas de la falda van de lado sobre la tela, así que sigue la flecha del hilo, no la forma. En las tallas 54–56 el delantero de la falda mide más de 115 cm de ancho, así que usa tela de 150 cm.
+48|El punto roma es la opción más fácil: liso y estable, sujeta el cuello y la cremallera invisible sin ondas. Un crepé de punto da una caída más suave y mate que queda elegante en una boda. Para una versión fluida de verano, elige un jersey grueso de viscosa o modal: la falda de medio círculo se moverá de maravilla con cada paso.
+49|Haz la prueba de elasticidad antes de comprar: dobla la tela en 10 cm y tira con suavidad a lo ancho. Debe llegar al menos a 12 cm y volver. La falda gasta mucha tela, así que comprueba bien el ancho, y lava todo antes como vayas a lavar el vestido.
+50|El cuerpo es ceñido y la falda de medio círculo cae hasta el tobillo. Pruébate el cuerpo después de los laterales para comprobar las sisas antes de rematarlas.
+51|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Puntos estables de peso medio con buena recuperación y caída suave: roma, crepé de punto, o jersey grueso de viscosa o modal. Evita el jersey muy fino y resbaladizo.
+52|¿Coses punto por primera vez? Lee [cómo coser telas elásticas](t:stretch). Usa pesas y un cúter rotatorio, una aguja para punto o stretch y zigzag estrecho o remalladora. Plancha con vapor, levantando la plancha.
+54|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho con zigzag estrecho (0,5 a 1 mm de ancho, 2,5 mm de largo) o la puntada elástica de tu máquina, y remata los bordes con remalladora o zigzag.
+55|**Pinzas de pecho.** En el delantero (1), cose las pinzas del lateral a la punta, anuda los hilos y plánchalas hacia abajo. Haz un pespunte de sujeción en el escote del delantero y de las dos espaldas (3), a 8 mm del borde.
+56|**Laterales del cuerpo.** Une el delantero a cada espalda por los lados haciendo coincidir los piquetes. Remata y abre con la plancha. Los bordes del centro de la espalda quedan abiertos para la cremallera.
+57|**Sisas.** Remata el borde del lateral al escote, dobla 1 cm hacia el revés y plancha. Pespuntea con dos filas a 6 mm o con aguja doble, o haz zigzag sobre el borde. Una tira de entretela o de goma transparente en el doblez evita que la sisa se abra.
+58|**Bolsillos y laterales de la falda.** Cose un fondo (5) a cada borde lateral del delantero (2) y de los traseros de la falda (4) haciendo coincidir los piquetes. Plánchalos hacia fuera y pespuntea por dentro. Une el delantero y los traseros por los lados: cose hasta el bolsillo, alrededor del fondo y hasta el bajo. Plancha los bolsillos hacia delante.
+59|**Centro trasero de la falda.** Une los dos traseros del bajo al piquete de la cremallera y remata. Hilvana por encima hasta la cintura, abre con la plancha y remata los bordes.
+60|**Bajo.** Deja la falda colgada 24 horas e iguala el bajo 2 cm más largo que el largo final. Dobla los 2 cm, plancha y cose con zigzag o aguja doble.
+61|**Falda y cuerpo.** Sujeta la falda al cuerpo por la cintura haciendo coincidir el centro delantero, los laterales y los bordes de la espalda. Cose, repasa a 6 mm dentro del margen, remata y plancha hacia la falda. Una goma transparente en la costura evita que la cintura ceda bajo la falda larga.
+62|**Cremallera invisible.** Pega una tira de entretela de 2 cm en cada borde del centro de la espalda y quita el hilván. Plancha los dientes en plano y cose cada cinta junto a ellos con su prensatelas, con el tope superior 1 cm por debajo del escote y las costuras de la cintura alineadas. Cierra el hueco por debajo de la cremallera y fija los extremos de las cintas a los márgenes.
+63|**Cuello y botón.** Pega entretela a las dos piezas del cuello (6) y dobla 1 cm con la plancha el borde inferior de la exterior. Únelas por arriba y los extremos cortos, recorta y vuelve. Cose la interior al escote haciendo coincidir los piquetes, con los extremos en los bordes de la cremallera. Dobla el borde planchado sobre la costura y pespuntea en ella. Haz un ojal horizontal en un extremo y cose el botón en el otro.
+65|Dibujos ilustrados de cada paso, de las sisas de punto al cuello con botón
+69|**¿Las sisas se abren?** No estires la curva al coser y añade una tira estrecha de entretela o goma transparente en el doblez antes de pespuntear.
+70|**Un bajo irregular.** Una falda de capa cede donde va cortada al bies. Déjala siempre colgada un día antes de igualar el bajo.
+71|**¿Una cremallera con ondas?** Estabiliza siempre los dos bordes del centro de la espalda con tiras de entretela antes de coser una cremallera en punto.
+72|**Un cuello limpio.** Corta piquetes en el escote donde se curva para que el cuello quede plano, y recorta las esquinas junto a la costura antes de volver.
+74|**Días de verano:** con sandalias planas y un bolso de paja.
+75|**Bodas y noches especiales:** con sandalias de tacón, un bolso de mano y pendientes llamativos.
+76|**Noches frescas:** con una rebeca corta, o un [blazer entallado](p:fitted-blazer-sewing-pattern) sobre los hombros.
+77|**Más vestidos para coser:** para un vestido de punto más corto y con mangas, prueba nuestro [patrón de vestido midi con escote cuadrado](p:square-neck-midi-dress-sewing-pattern), o el [patrón de vestido camisero largo](p:maxi-shirt-dress-sewing-pattern) para un estilo con botones.
+78|Lava en frío en programa suave, del revés y con la cremallera cerrada. Seca en plano o doblado sobre una barra: una falda larga de punto puede ceder en una percha. Plancha con vapor por el revés, levantando la plancha.
+79|**Más vestidos largos gratis:** si te gustan los vestidos largos de verano, prueba nuestro [patrón de vestido de tirantes finos](p:spaghetti-strap-dress-sewing-pattern), un vestido largo lencero y forrado con falda de vuelo suave.
+80|**Más vestidos gratis:** para un largo midi en tejido plano, prueba nuestro [patrón de vestido de un hombro](p:one-shoulder-dress-sewing-pattern).
+81|**Más vestidos largos gratis:** para los días más frescos, prueba nuestro [patrón de vestido largo de manga larga](p:long-sleeve-maxi-dress-sewing-pattern).
+84|Elige sobre todo por el pecho, y pasa a otra talla en la cintura si hace falta.
+85|El patrón está trazado para puntos estables con al menos un 20 % de elasticidad a lo ancho. En un tejido plano sin elasticidad el cuerpo quedaría demasiado justo, porque lleva holgura negativa.
+86|De 2,9 a 3,5 m de tela de 150 cm de ancho, o 3,5 a 4,3 m de 115 cm para las tallas 36 a 52, más 0,3 m de forro para los fondos de bolsillo. Mira la tabla de telas de arriba.
+87|Sí. Quita lo mismo en toda la curva del bajo de las dos piezas de la falda para una versión midi o a la rodilla.
+88|Sí. Un zigzag estrecho sirve para todas las costuras, con una aguja para punto o stretch, y una aguja doble o zigzag para las sisas y el bajo.
+89|Sí, para principiantes con práctica. La cremallera invisible y el cuello piden un poco de paciencia; todo lo demás es sencillo.
+90|¿Cómo hago coincidir la costura de la cintura en la cremallera invisible?
+91|Cose el primer lado de la cremallera, ciérrala y marca con tiza la posición de la costura de la cintura en la otra cinta. Ábrela y cose el segundo lado con tu marca alineada con la costura. Hilvana antes a mano si tu punto es resbaladizo.
+92|¿Puedo llevar sujetador con el vestido halter?
+93|Lo mejor con este corte es uno sin tirantes o de tipo halter. También puedes coser copas dentro del cuerpo: fíjalas a mano a los márgenes de los laterales y bajo las pinzas de pecho.
+94|¿Puedo alargar la falda si soy alta?
+95|Sí. El patrón está trazado para 168 cm. Añade largo por igual en el bajo de las piezas de la falda, siguiendo la curva del medio círculo, y comprueba el largo con los zapatos puestos.
+97|Unas cuatro o cinco horas. La cremallera invisible sobre la cintura y el cuello con botón son los pasos más delicados; el bajo largo de la falda también lleva su tiempo.

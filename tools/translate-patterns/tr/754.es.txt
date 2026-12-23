@@ -1,0 +1,83 @@
+t|Patrón de vestido midi de un hombro
+la|el vestido de un hombro
+desc|Patrón de vestido midi de un hombro gratis: cuerpo entallado con pinzas, falda con vuelo, bolsillo y cremallera invisible. PDF, tallas 36 a 56.
+kw|patrón vestido un hombro,patrón vestido asimétrico,patrón vestido fiesta mujer
+cov|Vestido midi|de un hombro
+sub|Cuerpo con pinzas y falda con vuelo
+1|Patrón gratis de vestido midi de un hombro en PDF, SC1029, con cuerpo de pinzas, falda con vuelo y cremallera invisible, tallas XXS a 4XL
+2|**Prenda** Vestido midi de un hombro
+3|**Tela** Tejidos planos ligeros o medios
+4|Este patrón gratis de vestido de un hombro te da un vestido midi elegante para bodas de verano, fiestas en el jardín y noches cálidas. Un cuerpo asimétrico limpio, con forma de pinzas, se une en la cintura natural a una falda amplia con movimiento que cae hasta media pantorrilla.
+7|El patrón está trazado para tejidos planos ligeros o medios con algo de caída: satén de algodón, crepé, viscosa, una mezcla de lino y viscosa o una sarga de algodón ligera. El cuerpo lleva dos pinzas de pecho y dos de cintura delante y dos de cintura detrás, así queda ceñido sin elasticidad. Un bolsillo oculto va en el lateral derecho, y una cremallera invisible en el izquierdo deja limpio el delantero. El escote se remata con una cinta al bies vuelta hacia dentro y la sisa con una vista con entretela, así que no hay forro que coser. En nuestras fotos lo hicimos en un crepé burdeos intenso.
+8|Patrón gratis de vestido midi de un hombro, vista delantera de un vestido burdeos con cuerpo entallado y falda midi con vuelo
+9|Dibujo técnico del patrón de vestido de un hombro, delantero con escote asimétrico, cuerpo con pinzas y falda con vuelo
+10|**Vista delantera.** El escote asimétrico baja de un hombro hasta debajo del otro brazo, sobre un cuerpo ceñido con pinzas de pecho y de cintura.
+11|Patrón gratis de vestido midi de un hombro, vista trasera de un vestido burdeos de crepé con espalda entallada y falda con vuelo
+12|Dibujo técnico del vestido de un hombro, espalda con pinzas de cintura y costura en la cintura
+13|**Vista trasera.** El escote diagonal sigue por la espalda, dos pinzas de cintura ajustan el cuerpo y la falda amplia se abre desde la costura de la cintura.
+14|La línea diagonal larga de lo alto del dibujo es toda la personalidad de este vestido: empieza en el único hombro y baja hasta debajo del brazo contrario, y se remata con una cinta al bies vuelta hacia dentro para que no se vea ningún pespunte. Las líneas verticales cortas del cuerpo son las pinzas de pecho y de cintura, que hacen todo el ajuste porque la tela no estira. Por debajo de la cintura, las líneas que se abren en la falda muestran cuánto vuelo llevan sus dos piezas.
+15|La espalda sigue la misma diagonal, así el vestido queda equilibrado por todos los lados, y dos pinzas de cintura mantienen lisa la parte de atrás. La cremallera invisible va en el lateral izquierdo y el bolsillo en el derecho, por eso ninguno aparece en el dibujo. En un crepé fluido como nuestra versión burdeos la falda cae en pliegues suaves; un satén de algodón da un vuelo más nítido y con estructura, precioso para una boda de verano.
+16|Escote asimétrico de un hombro, rematado con cinta al bies vuelta hacia dentro
+17|Cuerpo entallado: 2 pinzas de pecho y 2 de cintura delante, 2 de cintura detrás
+18|Sisa rematada con vista y entretela
+19|Falda amplia con vuelo cortada en dos piezas, unida en la cintura natural
+20|Bolsillo en la costura del lateral derecho
+21|Largo midi, unos 116 cm desde el hombro en la talla 42
+22|El patrón está trazado para una estatura de 168 cm. El cuerpo es ceñido, con unos 5–6 cm de holgura en el pecho, mientras que la falda es muy amplia: el bajo mide casi 3 m de contorno en la talla 42, así el vestido se mueve de maravilla y la cadera nunca tiene que coincidir con tu talla.
+23|Elige la talla por el pecho y la cintura en la tabla de abajo. La falda es amplia, así que puedes ignorar la cadera. Entre dos tallas, elige la mayor en el pecho. ¿Dudas? Lee [cómo elegir tu talla](t:size).
+25|El largo se mide delante, del punto del hombro junto al cuello al bajo. Falda = de la costura de la cintura al bajo por el centro. El ancho del bajo es el contorno completo. Sin márgenes de costura.
+27|Cantidades calculadas colocando todas las piezas de la talla mayor de cada grupo en una sola capa, más un 8 % por encogimiento y para enderezar la tela. La tira al bies del escote se puede cortar de lo que sobra entre las piezas de la falda. Añade algo más con estampados que haya que casar.
+28|**Largo.** Guía completa: [cómo alargar o acortar un patrón](t:long). En resumen: alarga o acorta el cuerpo por igual en la costura de la cintura, y la falda por igual a lo largo de la curva del bajo, conservando su forma.
+29|**Pecho y cintura.** Elige por el pecho y luego entra o saca los laterales en la cintura al probarte el cuerpo, antes de poner la cremallera.
+30|**Tela principal:** 2,2 a 2,6 m de 150 cm de ancho, o 2,6 a 3,4 m de 115 cm, según la talla: crepé, satén de algodón, viscosa, lino con viscosa, sarga de algodón ligera o popelina
+31|**Forro del bolsillo:** 0,3 m de forro o algodón
+32|**Entretela termoadhesiva ligera:** 0,3 m, de 90 cm de ancho, para las vistas de la sisa
+33|Una cremallera invisible de 32 a 38 cm según la talla
+34|Cinta al bies de un doblez de 25 mm, de 79 a 109 cm de largo, o una tira al bies de la misma tela de 5 cm de ancho
+35|Hilo a juego, prensatelas para cremallera invisible, tiza o un rotulador lavable
+42|**7 Fondo de bolsillo**, forro: cortar 2 para el bolsillo del lado derecho
+43|Todas las piezas están dibujadas enteras: córtalas en una sola capa, con el derecho de la tela y la cara impresa del patrón hacia arriba, nunca al doblez. El cuerpo es asimétrico, así que una pieza cortada del revés pone el hombro en el lado equivocado. En las piezas de la falda, el hilo cruza la pieza: sigue la flecha tal como está impresa.
+45|El crepé es la opción más agradecida: se plancha bien en las pinzas, cae con suavidad en la falda y disimula pequeñas imperfecciones, por eso lo usamos en la versión burdeos de nuestras fotos. El satén de algodón da una falda algo más nítida con un brillo suave, perfecta para una boda de verano, y la viscosa o su mezcla con lino, un vestido fresco y ligero para los días de calor.
+46|Evita los puntos elásticos, porque el patrón está trazado para tejidos planos sin elasticidad, y las telas muy rígidas, que dejan la falda tiesa. Los estampados grandes de una dirección piden cuidado, porque las piezas de la falda se cortan con el hilo cruzado: coloca todas las piezas antes de cortar.
+47|Cuerpo ceñido, falda amplia desde la cintura natural. Hilvana el lateral y pruébatelo antes de poner la cremallera.
+48|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Tejidos planos ligeros o medios con caída: crepé, satén de algodón, viscosa, lino con viscosa, sarga ligera. Nada de puntos elásticos ni de telas muy rígidas.
+49|¿Tu primera cremallera? Lee [cómo coser una cremallera](t:zip). Corta en una sola capa, con el derecho hacia arriba. Haz un pespunte de sujeción en el escote al bies justo después de las pinzas y tócalo lo menos posible.
+51|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho y plancha cada costura sobre la marcha.
+52|**Pinzas delanteras.** Cose las dos de pecho y las dos de cintura del extremo ancho a la punta y anuda los hilos. Plancha las de pecho hacia abajo y las de cintura hacia el centro; luego haz un pespunte de sujeción en el escote a 6 mm del borde.
+53|**Pinzas traseras.** Cose las dos de cintura en la espalda, plánchalas hacia el centro y haz un pespunte de sujeción en el escote.
+54|**Hombro.** Une el delantero y la espalda por el hombro, remata los márgenes por separado y abre con la plancha.
+55|**Lateral derecho.** Cose el lateral bajo el hombro haciendo coincidir las axilas. Deja abierto el lado izquierdo para la cremallera y remata ya sus márgenes.
+56|**Vista de la sisa.** Pega la entretela, une las piezas de la vista, cósela a la sisa, corta piquetes y pespuntea por dentro; vuélvela y fíjala en las costuras.
+57|**Bolsillo y costuras de la falda.** Cose un fondo al delantero y otro al trasero de la falda en el lado derecho, pespuntea por dentro y cose el lateral derecho alrededor del bolsillo. En el izquierdo, cose del bajo hasta la marca de la cremallera.
+58|**Bajo.** Deja la falda colgada 24 horas si puedes, embebe el vuelo con un hilo de hilván, dobla los 2 cm y cose.
+59|**Falda y cuerpo.** Sujeta la falda al cuerpo haciendo coincidir las pinzas, los centros y el lateral derecho, cose, repasa dentro del margen y remata. El lado izquierdo queda abierto.
+60|**Cremallera invisible.** Con su prensatelas, cósela al borde delantero y luego al trasero de la abertura, con las costuras de la cintura a la misma altura, y cierra el lateral por debajo.
+61|**Escote.** Cose la cinta al bies a lo largo del escote de un borde de la cremallera al otro, dobla los extremos sobre la cinta de la cremallera, pespuntea por dentro, vuelve la cinta del todo hacia el interior y pespuntea al borde.
+62|**Acabado.** Anuda y corta todos los hilos y dale al vestido un último planchado por el revés con un paño.
+64|Dibujos ilustrados de cada paso, de las pinzas del cuerpo a la cremallera invisible y el escote con bies
+68|**¿El hombro en el lado equivocado?** Corta siempre las piezas del cuerpo en una sola capa, con el derecho de la tela y la cara impresa hacia arriba. Doblar la tela o dar la vuelta a una pieza invierte el escote asimétrico.
+69|**Un escote que se abre.** El borde va al bies: hazle un pespunte de sujeción en cuanto acabes las pinzas y no tenses la cinta al coserla.
+70|**La cremallera sobre la costura de la cintura.** Hilvana antes el lateral y comprueba que las costuras de la cintura coinciden en los dos lados antes de coserla del todo.
+71|**Un bajo irregular.** Una falda con mucho vuelo cede donde va cortada al bies. Dejarla colgada un día antes del bajo lo iguala.
+73|**Bodas y fiestas:** con sandalias de tiras, un bolso de mano pequeño y pendientes dorados que dejan limpia la línea del hombro.
+74|**Del día a la noche:** con un cinturón fino en la costura de la cintura y una rebeca corta o una cazadora vaquera para las noches frescas.
+75|**Más vestidos para coser:** para otro cuerpo entallado con falda de vuelo, prueba nuestro [patrón de vestido de tirantes finos](p:spaghetti-strap-dress-sewing-pattern), o el [patrón de vestido largo con escote halter](p:halter-neck-maxi-dress-sewing-pattern) para un look hasta el suelo.
+76|Lava como pida tu tela, y lávala igual antes de cortar. Cierra la cremallera antes de lavar y plancha por el revés.
+77|**Más vestidos midi gratis:** para una versión acogedora de manga larga, prueba nuestro [patrón de vestido con cuello alto](p:mock-neck-dress-sewing-pattern), un midi entallado con cuello tira y sin pinzas.
+78|**Más vestidos gratis:** para un estilo más suelto y cómodo, mira nuestro [patrón de vestido con manga murciélago](p:batwing-dress-sewing-pattern).
+79|¿Prefieres un escote apoyado en los dos hombros? Nuestro [patrón de vestido con escote cuadrado](p:square-neck-midi-dress-sewing-pattern) es un midi gratis con el mismo aire fácil y elegante.
+80|Sí: 1 cm en todas las costuras y 2 cm de dobladillo en la falda.
+82|Elige por el pecho y la cintura. La falda es amplia, así que la cadera no tiene que coincidir. Entre dos tallas, elige la mayor en el pecho.
+83|¿Puedo coserlo en un punto elástico?
+84|No, el patrón está trazado para tejido plano sin elasticidad. Un punto dejaría el cuerpo suelto y el escote se estiraría.
+85|De 2,2 m (tallas 36–40) a 2,6 m (tallas 50–56) de tela de 150 cm de ancho, más 0,3 m de forro para los fondos de bolsillo. Mira la tabla de telas de arriba.
+86|¿Puedo añadir un bolsillo en el lado izquierdo?
+87|La cremallera invisible baja unos 16–18 cm por debajo de la cintura justo por la zona del bolsillo, así que el patrón lleva un solo bolsillo, en el lado derecho.
+89|Va bien para principiantes con práctica: pinzas, una vista, un bolsillo en la costura y una cremallera invisible. Tómate tu tiempo con la cremallera sobre la cintura y el escote al bies.
+90|¿Se queda en su sitio el hombro?
+91|Sí, siempre que el cuerpo ajuste bien. Comprueba el ajuste en el pecho y bajo el brazo antes de rematar el escote, y haz un pespunte de sujeción en el borde diagonal para que no se estire. Una tira estrecha de cinta termoadhesiva a lo largo del escote también ayuda.
+92|¿Puedo hacer el vestido a la rodilla?
+93|Puedes acortar la falda por igual en el bajo de las dos piezas. Como tiene vuelo, una versión a la rodilla gasta menos tela y es una buena idea para una fiesta o el verano.
+94|¿Qué sujetador se lleva con un vestido de un hombro?
+95|Lo mejor es uno sin tirantes o con tirantes desmontables. También puedes coser dentro del hombro un sujetatirantes: una presilla pequeña de hilo con un corchete a presión que esconde el tirante bajo el vestido.
+97|Unas cuatro o cinco horas. Las pinzas y el escote con bies son lo que más cuidado pide; la falda y los laterales van rápido.

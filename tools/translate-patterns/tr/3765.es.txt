@@ -1,0 +1,75 @@
+t|Patrón de camiseta para hombre
+la|la camiseta para hombre
+desc|Patrón de camiseta para hombre gratis: camiseta básica de cuello redondo con tira y puños de canalé, corte recto. PDF, tallas 35 a 52 (XS a 2XL).
+kw|patrón camiseta hombre,patrón camiseta hombre gratis,patrón camiseta básica
+cov|Camiseta|para hombre
+sub|Cuello redondo y canalé
+1|Patrón gratis de camiseta para hombre en PDF, camiseta de cuello redondo con tira y puños de canalé, tallas 35 a 52 (XS a 2XL), SC1042
+2|**Prenda** Camiseta de cuello redondo para hombre
+3|**Tela** Jersey de algodón, algodón con elastano, flameado o algodón con modal, con canalé de algodón
+4|Este patrón gratis de camiseta para hombre es la camiseta lisa de cuello redondo que coges cada mañana: corte recto y cómodo, mangas cortas montadas y una tira de cuello limpia en canalé, con puños de canalé a juego en las mangas. Se corta rápido, se cose rápido, y es una forma preciosa de cogerle confianza al punto si hasta ahora solo has cosido tejidos planos.
+5|**Margen de costura de 1 cm** incluido en todas las piezas · dobladillo de 2 cm en el cuerpo · tira del cuello cortada en canalé según la tabla
+7|Piensa en la camiseta que comprarías en una buena tienda de básicos, pero que te quede mejor. El cuerpo es recto del pecho a un bajo ligeramente curvo, con unos 6 a 7 cm de holgura en el pecho, así queda cerca sin pegarse. Las mangas llegan a media altura del brazo y acaban en un puño doblado de canalé, que da a la camiseta un aire más cuidado y vintage que un dobladillo normal.
+8|Patrón gratis de camiseta para hombre, vista delantera de una camiseta verde oliva con cuello y puños de canalé
+9|Dibujo técnico del patrón de camiseta para hombre, delantero con tira de cuello y puños de canalé, espalda lisa
+10|**Vista delantera.** Cuello redondo rematado con una tira doblada de canalé y pespunte de aguja doble, mangas cortas montadas con puños de canalé y bajo ligeramente curvo.
+11|Patrón gratis de camiseta para hombre, vista trasera de una pieza con tira de cuello y puños de canalé
+12|**Vista trasera.** La espalda se corta en una pieza, sin costura central ni canesú; la tira de canalé rodea todo el cuello.
+13|Delante, la doble línea discontinua del cuello muestra el pespunte de aguja doble que mantiene plana la costura de la tira. Las pequeñas líneas verticales al final de cada manga son el canalé del puño. No hay más líneas en el cuerpo: ni bolsillo, ni costura central, ni pinzas.
+14|La espalda es igual de sencilla, con la tira visible en el cuello y los mismos puños de canalé en las mangas. El bajo se curva con suavidad hacia abajo en los lados y hacia arriba en el centro, por eso la camiseta queda bien por fuera.
+15|Cuello redondo con tira doblada de canalé, 2,5 cm terminada, pespunteada con aguja doble
+16|Mangas cortas montadas, cosidas en plano antes de los laterales para un primer proyecto de punto más fácil
+17|Puños doblados de canalé, de unos 2 cm de ancho
+18|Delantero y espalda cortados cada uno en una pieza, en una sola capa, sin costuras centrales
+19|Bajo ligeramente curvo, doblado 2 cm y cosido con aguja doble o zigzag
+20|Si nunca has cosido jersey, empieza con este patrón. Todas las costuras son cortas y rectas, las mangas se cosen en plano, y la tira del cuello es el único paso en el que hay que estirar una pieza por igual. Cuando le coges el truco, haces una camiseta nueva en una tarde.
+21|Mide el pecho por la parte más ancha, con la cinta nivelada bajo los brazos, y busca la talla en la tabla. En una camiseta manda el pecho: la cintura y la cadera son solo una guía. Entre dos tallas, elige la mayor para un corte algo más suelto. ¿No sabes cómo medir? Mira [cómo tomar las medidas](t:mes) y [cómo elegir la talla](t:size).
+22|Tallas de hombre 35 a 52 (el número es el pecho en pulgadas; mira los centímetros en la tabla), trazadas para una estatura de 180 cm. Las letras son solo una guía: 35 = XS · 36–37 = S · 38–40 = M · 42–44 = L · 46–48 = XL · 50–52 = 2XL. Elige siempre por tus medidas.
+24|Lleva unos 6 a 7 cm de holgura en el pecho. El largo de la manga se mide del punto del hombro al borde del puño, incluido este; el de la espalda, de la costura del cuello al bajo por el centro.
+25|Estimado con todas las piezas en una sola capa, con el hilo paralelo al orillo para que la elasticidad rodee el cuerpo, más un 8 % por encogimiento y para enderezar la tela. El canalé debe medir al menos 60 cm de ancho o ser tubular. Compra algo más con rayas y lava el jersey y el canalé antes de cortar.
+26|**Largo.** La camiseta está trazada para 180 cm. Para alargarla o acortarla, corta el delantero y la espalda a media distancia entre la sisa y el bajo, separa o superpón lo mismo en las dos piezas y vuelve a dibujar los laterales. Guía completa: [cómo alargar o acortar un patrón](t:long).
+27|**Tira del cuello suelta o tirante.** El canalé varía mucho. Uno muy elástico se puede cortar 1 a 2 cm más corto que la tabla, y uno firme 1 a 2 cm más largo. Sujétala con alfileres antes de coser: debe quedar plana alrededor del escote, sin fruncir.
+28|**Tela principal:** 0,9 a 2,0 m de jersey de algodón con 20 a 30 % de elasticidad a lo ancho y buena recuperación, de unos 160 a 220 g/m²
+29|**Canalé:** 0,25 m de canalé de algodón 1×1 o 2×2 para la tira del cuello y los puños, a juego o en contraste
+30|**Hilo:** de poliéster (y de remalladora si la usas)
+31|**Agujas:** para punto o stretch de 75 a 90, y una aguja doble stretch de 4 mm (opcional)
+32|**Opcional:** cinta para punto de 1 cm o goma transparente para los hombros
+35|**3 Manga**: cortar 2, dando la vuelta a la pieza para la segunda
+36|**4 Puño**: cortar 2 en canalé, con la elasticidad a lo largo del puño
+37|**5 Tira del cuello**: cortar 1 en canalé, 6 cm de ancho, con el largo de la tabla (no va impresa)
+38|Largo de la tira del cuello por talla
+39|Corta la tira de 6 cm de ancho con la elasticidad a lo largo. Su largo es un 85 % del escote más 1 cm en cada extremo para la costura de unión.
+41|Una buena camiseta empieza por un buen jersey. Busca uno de algodón que estire un 20 a 30 % a lo ancho y recupere al soltarlo: entre 160 y 220 g/m² es lo ideal, ligero para que sea suave y con peso para que no se marquen las costuras. El algodón con un poco de elastano conserva mejor la forma, el flameado da una textura relajada de fin de semana y el algodón con modal es sedoso y cae bien.
+42|Para la tira del cuello y los puños, usa un canalé de algodón 1×1 o 2×2 con buena recuperación. A juego da un básico clásico; en contraste, un aire deportivo y vintage. Evita los puntos muy finos, resbaladizos o sueltos en tu primer intento, porque complican la tira del cuello. Más consejos en [cómo elegir la tela](t:fabric) y [cómo coser telas elásticas](t:stretch).
+43|Corte recto y normal con algo de holgura en el pecho. Corta primero la talla habitual y sube una la próxima vez si la prefieres más suelta.
+44|Solo puntos: la camiseta cuenta con la elasticidad para pasar por la cabeza. Usa aguja para punto y deja que la máquina arrastre el jersey, sin tirar.
+45|Puntadas
+46|Un zigzag estrecho (ancho 0,5 a 1, largo 2,5) o puntada elástica para las costuras. Mira [cómo coser telas elásticas](t:stretch).
+47|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho con remalladora, zigzag estrecho o puntada elástica, y plancha cada costura antes de cruzarla con otra.
+48|**Hombros.** Sujeta el delantero a la espalda por los hombros, derecho con derecho. Si quieres, añade una tira de cinta o goma transparente en el hombro trasero; cose, remata y plancha hacia atrás.
+49|**Tira del cuello.** Une los extremos cortos, dóblala por la mitad a lo largo y divídela en cuartos. Sujétala al escote con la costura en el centro de la espalda, haciendo coincidir las marcas con el centro delantero y los hombros; cose con la tira arriba, estirando la tira y nunca el escote. Plancha la costura hacia el cuerpo y pespuntea con aguja doble o zigzag estrecho.
+50|**Mangas en plano.** Sujeta cada manga a su sisa: piquete sencillo delante, doble detrás y el superior en el hombro. Reparte por igual la pequeña holgura de la copa y cose con la manga debajo.
+51|**Laterales y mangas.** Dobla la camiseta derecho con derecho y cose del final de la manga al bajo en una sola costura continua, haciendo coincidir las axilas y los piquetes laterales.
+52|**Puños de canalé.** Cierra cada puño en anillo, dóblalo por la mitad a lo largo y ponlo sobre el derecho de la manga, con la costura en la axila. Estíralo a su medida mientras coses las tres capas y plancha hacia la manga.
+53|**Bajo.** Dobla 2 cm, plancha y cose a 1,5 cm del doblez con aguja doble, o con zigzag por el revés. Dale a toda la camiseta un último planchado con vapor y deja que se enfríe en plano.
+55|Dibujos ilustrados de cada paso, de la tira del cuello a los puños y el bajo con aguja doble
+56|Guías en vídeo de las técnicas clave del punto, con enlaces y códigos QR
+58|**Un escote con ondas.** Casi siempre viene de estirar el escote en vez de la tira. Deja la camiseta relajada debajo, estira solo el canalé entre los alfileres y da vapor a la costura: una onda leve se asienta al planchar.
+59|**Puntadas saltadas.** Pon una aguja nueva para punto o stretch. Una universal puede perforar el punto y saltarse puntadas, sobre todo en algodón con elastano.
+60|**Un bajo que hace túnel.** Un relieve entre las dos filas de la aguja doble indica que la tensión de la canilla es alta o que se tiró de la tela. Afloja un poco la tensión superior y usa una cinta soluble o menos presión del prensatelas.
+61|**Puños que se retuercen.** Corta el canalé con la elasticidad a lo largo del puño y haz coincidir su costura con la de la axila antes de sujetar el resto.
+63|**Básico de diario:** en jersey blanco, gris jaspeado o azul marino bajo una sobrecamisa abierta o una cazadora vaquera.
+64|**Informal con estilo:** en un jersey liso con más peso, por dentro de unos chinos con cinturón de piel y zapatillas limpias.
+65|**Fin de semana:** en jersey flameado con canalé en contraste, suelta sobre un pantalón corto. También va muy bien con nuestro [patrón de bermuda chino para hombre](p:mens-chino-shorts-sewing-pattern) gratis.
+66|¿Quieres montar un pequeño armario hecho a mano? Añade una camisa con nuestro [patrón de camisa para hombre](p:mens-shirt-sewing-pattern) gratis y llévala abierta sobre la camiseta.
+67|Lava a 30 °C del revés con colores parecidos, y seca en plano o en secadora suave. Plancha por el revés a temperatura media, sin estirar el escote.
+68|Sí: 1 cm en todos los bordes, incluidos el escote, los puños y la tira del cuello, más 2 cm de dobladillo en el cuerpo.
+69|Elige por el pecho en la tabla de tallas, no por la que sueles comprar. Entre dos tallas, elige la mayor para una camiseta más suelta.
+70|¿Este patrón de camiseta es bueno para principiantes?
+71|Sí. Tiene cinco piezas y ningún cierre, así que es un gran primer proyecto de punto. La tira del cuello es el único paso que pide un poco de paciencia.
+72|No. Un zigzag estrecho o la puntada elástica de una máquina normal sirve para todas las costuras. Una aguja doble deja un acabado limpio en el cuello, los puños y el bajo, pero el zigzag también funciona.
+73|¿Qué tela es mejor para una camiseta de hombre?
+74|Un jersey de algodón con 20 a 30 % de elasticidad a lo ancho, de unos 160 a 220 g/m². También van bien el algodón con elastano, el flameado y el algodón con modal, con canalé de algodón para la tira del cuello y los puños.
+75|¿Por qué la tira del cuello no está en la hoja del patrón?
+76|Es un rectángulo sencillo, así que lo cortas en canalé con el largo de la tabla para tu talla: 6 cm de ancho y un 85 % del largo del escote.
+77|Sí. El patrón está trazado para una estatura de 180 cm. Corta el delantero y la espalda a media distancia entre la sisa y el bajo, separa o superpón lo mismo en las dos piezas y vuelve a dibujar los laterales.
