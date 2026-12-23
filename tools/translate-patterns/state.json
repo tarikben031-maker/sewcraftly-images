@@ -916,5 +916,95 @@
 "slug": "rechte-broek-dames-naaipatroon",
 "date": "2027-01-08T19:51:00"
 }
+},
+"high-low-skirt-sewing-pattern": {
+"en": 4084,
+"fr": {
+"id": 0,
+"slug": "patron-jupe-asymetrique",
+"date": "2027-01-09T09:53:00"
+},
+"de": {
+"id": 0,
+"slug": "vokuhila-rock-schnittmuster",
+"date": "2027-01-09T13:32:00"
+},
+"nl": {
+"id": 0,
+"slug": "asymmetrische-rok-naaipatroon",
+"date": "2027-01-09T19:40:00"
+}
+},
+"skirt-and-top-set-sewing-pattern": {
+"en": 4093,
+"fr": {
+"id": 0,
+"slug": "patron-ensemble-jupe-et-haut",
+"date": "2027-01-10T10:31:00"
+},
+"de": {
+"id": 0,
+"slug": "rock-und-top-set-schnittmuster",
+"date": "2027-01-10T14:24:00"
+},
+"nl": {
+"id": 0,
+"slug": "set-rok-en-top-naaipatroon",
+"date": "2027-01-10T17:25:00"
+}
+},
+"bishop-sleeve-dress-sewing-pattern": {
+"en": 4111,
+"fr": {
+"id": 0,
+"slug": "patron-robe-longue-manches-bouffantes",
+"date": "2027-01-11T09:44:00"
+},
+"de": {
+"id": 0,
+"slug": "maxikleid-ballonaermel-schnittmuster",
+"date": "2027-01-11T15:20:00"
+},
+"nl": {
+"id": 0,
+"slug": "maxi-jurk-pofmouwen-naaipatroon",
+"date": "2027-01-11T18:52:00"
+}
+},
+"bell-sleeve-crop-top-sewing-pattern": {
+"en": 4141,
+"fr": {
+"id": 0,
+"slug": "patron-crop-top-manches-evasees",
+"date": "2027-01-12T11:19:00"
+},
+"de": {
+"id": 0,
+"slug": "crop-top-schnittmuster",
+"date": "2027-01-12T14:08:00"
+},
+"nl": {
+"id": 0,
+"slug": "crop-top-trompetmouwen-naaipatroon",
+"date": "2027-01-12T17:40:00"
+}
+},
+"regency-dress-sewing-pattern": {
+"en": 4150,
+"fr": {
+"id": 0,
+"slug": "patron-robe-empire",
+"date": "2027-01-13T11:28:00"
+},
+"de": {
+"id": 0,
+"slug": "empire-kleid-schnittmuster",
+"date": "2027-01-13T15:47:00"
+},
+"nl": {
+"id": 0,
+"slug": "empire-jurk-naaipatroon",
+"date": "2027-01-13T18:21:00"
+}
 }
 }
