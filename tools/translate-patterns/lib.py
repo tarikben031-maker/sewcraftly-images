@@ -1,7 +1,7 @@
 """Shared code: segment extraction, md-lite, dictionary, size conversion. See README.md"""
 import re, json, os, html
 HERE=os.path.dirname(os.path.abspath(__file__))
-LANGS=('fr','de','nl'); LI={'fr':1,'de':2,'nl':3}
+LANGS=('fr','de','nl'); LI={'fr':1,'de':2,'nl':3,'es':4}  # es = Spanish drafts, see es.py
 T={'mes':('how-to-take-body-measurements','prendre-ses-mesures','koerpermasse-richtig-messen','lichaamsmaten-opnemen'),
 'size':('how-to-choose-your-sewing-pattern-size','choisir-sa-taille-patron','schnittmuster-groesse-bestimmen','juiste-patroonmaat-kiezen'),
 'print':('how-to-print-and-assemble-pdf-sewing-patterns','imprimer-assembler-patron-pdf','pdf-schnittmuster-drucken','pdf-naaipatroon-printen-en-plakken'),
@@ -40,18 +40,21 @@ def md(t):
     t=re.sub(r'</?(strong|b)>','**',t); t=re.sub(r'</?em>','_',t); t=re.sub(r'<br ?/?>',' // ',t)
     return html.unescape(t).strip()
 def load_dict():
-    D={}
+    D={}; ES={}
+    for f,g in (('dict.txt','es-dict.txt'),('cells.txt','es-cells.txt')):   # Spanish column: <line number>|text
+        for l in open(os.path.join(HERE,g),encoding='utf-8'):
+            if l[0]!='#' and '|' in l: a,_,b=l.rstrip('\n').partition('|'); ES[(f,int(a))]=b
     for f in ('dict.txt','cells.txt'):
         for n,l in enumerate(open(os.path.join(HERE,f),encoding='utf-8')):
             l=l.rstrip('\n')
             if not l or l[0]=='#': continue
             p=[x.strip() for x in l.split(' ¦ ')]
-            assert len(p)==4,(f,n+1,l[:80]); D[p[0]]=p
+            assert len(p)==4,(f,n+1,l[:80]); D[p[0]]=p; p.append(ES.get((f,n+1)))
     return D
 D=load_dict()
 US=['00','0','2','4','6','8','10','12','14','16','18','20','22']
-EU={'de':[34,34,36,38,38,40,42,44,46,48,50,52,54]}; EU['nl']=EU['de']; EU['fr']=[x+2 for x in EU['de']]
-SZ={'fr':'T.','de':'Gr.','nl':'Mt.'}
+EU={'de':[34,34,36,38,38,40,42,44,46,48,50,52,54]}; EU['nl']=EU['de']; EU['fr']=[x+2 for x in EU['de']]; EU['es']=EU['fr']
+SZ={'fr':'T.','de':'Gr.','nl':'Mt.','es':'T.'}
 LETTER=re.compile(r'^(\d?X{0,3}[SL]|M)(/(\d?X{0,3}[SL]|M))?(\s?[–-]\s?(\d?X{0,3}[SL]|M)(/(\d?X{0,3}[SL]|M))?)?$')
 def dec(s,l): return re.sub(r'(?<=\d)\.(?=\d)',',',s)
 def cell(t,l,women):
@@ -69,7 +72,7 @@ def cell(t,l,women):
         return '%s %s–%s'%(SZ[l],a,b)
     m=re.match(r'^(.+?),? (\d[\d–]*)(?: |-)cm(?: \(\d+\s?(?:in|"|″)\))?( wide)?( \((?:m|cm)\))?$',s)
     if m and m.group(1) in D:
-        w={'fr':'%s cm de large','de':'%s cm breit','nl':'%s cm breed'}[l]%m.group(2)
+        w={'fr':'%s cm de large','de':'%s cm breit','nl':'%s cm breed','es':'%s cm de ancho'}[l]%m.group(2)
         return D[m.group(1)][i]+', '+w+(m.group(4) or '')
     return None
 

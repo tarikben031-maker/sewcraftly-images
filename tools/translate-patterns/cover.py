@@ -8,13 +8,14 @@ def F(n,s): return ImageFont.truetype(FD+n,s)
 TERRA=(181,83,60); INK=(30,27,25); MUTED=(110,98,90)
 TX={'fr':('PATRON DE COUTURE PDF GRATUIT','CODE PATRON','A4 & US Letter','Instructions pas à pas','NIVEAU'),
 'de':('KOSTENLOSES PDF-SCHNITTMUSTER','SCHNITT-CODE','A4 & US Letter','Nähanleitung inklusive','NIVEAU'),
-'nl':('GRATIS PDF-NAAIPATROON','PATROONCODE','A4 & US Letter','Stap-voor-stap uitleg','NIVEAU')}
-SIZES={'women':('Tailles 36 – 56','Größen 34 – 54','Maten 34 – 54'),'men':('Tailles 35 – 52 (XS – 2XL)','Größen 35 – 52 (XS – 2XL)','Maten 35 – 52 (XS – 2XL)'),
-'kids':('Tailles US 2 – 18 (enfant)','US-Größen 2 – 18 (Kinder)','Maten US 2 – 18 (kinderen)'),'xsxl':('Tailles XS – XL','Größen XS – XL','Maten XS – XL')}
-LEVEL={'beginner':(1,'Débutante','Anfänger','Beginner'),'confident':(1,'Débutante confiante','Anfänger mit Übung','Ervaren beginner'),
-'intermediate':(2,'Intermédiaire','Fortgeschritten','Gemiddeld'),'advanced':(3,'Confirmée','Profi','Gevorderd')}
+'nl':('GRATIS PDF-NAAIPATROON','PATROONCODE','A4 & US Letter','Stap-voor-stap uitleg','NIVEAU'),
+'es':('PATRÓN DE COSTURA PDF GRATIS','CÓDIGO','A4 y US Letter','Instrucciones paso a paso','NIVEL')}
+SIZES={'women':('Tailles 36 – 56','Größen 34 – 54','Maten 34 – 54','Tallas 36 – 56'),'men':('Tailles 35 – 52 (XS – 2XL)','Größen 35 – 52 (XS – 2XL)','Maten 35 – 52 (XS – 2XL)','Tallas 35 – 52 (XS – 2XL)'),
+'kids':('Tailles US 2 – 18 (enfant)','US-Größen 2 – 18 (Kinder)','Maten US 2 – 18 (kinderen)','Tallas US 2 – 18 (niños)'),'xsxl':('Tailles XS – XL','Größen XS – XL','Maten XS – XL','Tallas XS – XL')}
+LEVEL={'beginner':(1,'Débutante','Anfänger','Beginner','Principiante'),'confident':(1,'Débutante confiante','Anfänger mit Übung','Ervaren beginner','Principiante con práctica'),
+'intermediate':(2,'Intermédiaire','Fortgeschritten','Gemiddeld','Intermedio'),'advanced':(3,'Confirmée','Profi','Gevorderd','Avanzado')}
 def make(src,out,l,title,sub,code,sizes,level,filled=None):
-    i=('fr','de','nl').index(l); im=Image.open(src).convert('RGB'); W,H=im.size
+    i=('fr','de','nl','es').index(l); im=Image.open(src).convert('RGB'); W,H=im.size
     if (W,H)!=(1650,1100): im=im.resize((1650,1100),Image.LANCZOS); W,H=1650,1100
     a=np.array(im); BY=H-110; PX=632
     bg=tuple(int(v) for v in np.median(a[4:40,1500:1645].reshape(-1,3),axis=0))

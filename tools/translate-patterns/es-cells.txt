@@ -1,0 +1,132 @@
+# ES column: <line number in cells.txt>|text
+2|Sisa
+3|Largo espalda
+4|Largo espalda hasta la cintura
+5|Largo espalda, del escote al bajo
+6|Tiro trasero
+7|Tiro delantero
+8|Tiro
+9|Tiro (con cinturilla)
+10|Contorno de brazo
+11|Contorno de brazo
+12|Cadera (cuerpo)
+13|Cintura (cuerpo)
+14|Pecho
+15|Pecho
+16|Cintura
+17|Cadera
+18|Cadera
+19|Cadera baja
+20|Estatura
+21|Botón
+22|Largo centro espalda
+23|Largo centro espalda
+24|Canalé de algodón
+25|Canalé de algodón, todas las tallas
+26|Punto canalé
+27|Punto canalé, todas las tallas
+28|Punto canalé (ribete)
+29|Puño
+30|Tela vaquera
+31|Paño para abrigo
+32|Goma elástica
+33|Largo de la goma
+34|Costura imperio
+35|Bajo pecho
+36|Bajo pecho (costura imperio)
+37|Tela
+38|Tela principal
+39|Tela exterior
+40|Forro
+41|Forro para fondos de bolsillo
+42|Forro de bolsillo
+43|Forro de bolsillo (popelina)
+44|Forro de bolsillo
+45|Fondos de bolsillo
+46|Entretela termoadhesiva
+47|Entretela termoadhesiva ligera
+48|Entretela ligera
+49|Entretela
+50|Entretela termoadhesiva de punto
+51|Entretela termoadhesiva elástica
+52|Entretela termoadhesiva para punto
+53|Punto
+54|Punto jersey
+55|Tejido plano
+56|Pantalón, tejido plano
+57|Falda
+58|Top
+59|Top, punto
+60|Largo delantero
+61|Profundidad del escote delantero
+62|Bajo
+63|Contorno del bajo
+64|Abertura del bajo
+65|Vuelo del bajo
+66|Ancho del bajo
+67|Bajo, cada capa
+68|Bajo, pliegues cerrados
+69|Cadera, pliegues cerrados
+70|Cadera y bajo
+71|Cadera (prenda)
+72|Entrepierna
+73|Largo lateral
+74|Ancho del bajo de la pierna
+75|Bajo de la pierna (cada pierna)
+76|Bajo de la pierna, cada pierna
+77|Muslo
+78|Cremallera invisible (cm)
+79|Cremalleras invisibles
+80|Cremallera
+81|Cremallera de pantalón
+82|Abertura de la cremallera
+83|Largo
+84|Largo (centro espalda)
+85|Largo (centro delantero)
+86|Largo (entrepierna)
+87|Largo cm
+88|Largo con cinturilla
+89|Letra
+90|Largo del forro
+91|Volante inferior (centro espalda)
+92|Volante superior
+93|Escote
+94|Cinturilla de canalé
+95|Hombro
+96|Hombros
+97|Largo lateral
+98|Largo de la falda
+99|Largo de la falda, de la cintura al bajo
+100|Manga
+101|Largo de manga
+102|Bajo de la manga
+103|Largo del tirante
+104|Ancho del tirante
+105|Largo total espalda
+106|Largo total
+107|Largo total (lateral, con cinturilla)
+108|Talla US
+109|Cintura (cinturilla)
+110|Borde de la cintura
+111|Costura de la cintura
+112|Cintura estirada
+113|Cintura estirada
+114|Cintura, goma en reposo
+115|Cinturilla
+116|Cinturilla (cerrada)
+117|Cinturilla (en reposo)
+118|Alto del canesú
+119|Bajo del canesú
+120|Bies de 4 cm de ancho (cm)
+121|ancho insuficiente
+122|ancho insuficiente
+123|cintura + 4 cm
+124|Todas las tallas
+125|Tallas grandes
+126|Tallas medianas
+127|Tallas pequeñas
+128|Pieza
+129|Talla
+130|Tallas
+131|Ancho
+132|cm

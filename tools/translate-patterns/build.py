@@ -12,8 +12,8 @@ except FileNotFoundError: pass
 _t=[17,18,19,45,40,42,23,37,36,34,20,22,38,35,39,43,41,44,21]
 TAG={'fr':dict(zip(_t,range(195,232,2))),'de':dict(zip(_t,range(233,270,2))),
 'nl':{17:301,18:303,19:305,20:307,21:309,22:311,23:313,34:315,35:317,36:319,37:321,38:323,39:325,40:327,41:329,42:331,43:333,44:335,45:337}}
-ROW={'fr':'FR (env.)','de':'Gr. (DE)','nl':'Maat (NL)'}
-KOFI={'fr':'Soutenez-nous sur Ko-fi','de':'Unterstütze uns auf Ko-fi','nl':'Steun ons op Ko-fi'}
+ROW={'fr':'FR (env.)','de':'Gr. (DE)','nl':'Maat (NL)','es':'ES (aprox.)'}
+KOFI={'fr':'Soutenez-nous sur Ko-fi','de':'Unterstütze uns auf Ko-fi','nl':'Steun ons op Ko-fi','es':'Apóyanos en Ko-fi'}
 SLOT={'fr':(9,12),'de':(13,16),'nl':(17,20)}
 STATE=json.load(open(HERE+'/state.json'))
 def parse(i):
@@ -30,6 +30,11 @@ def tohtml(s,l,ctx,attr=False):
     def link(m):
         txt,u=m.group(1),m.group(2)
         if u=='#download' or u.startswith('http'): href=u
+        elif l=='es' and u.startswith('t:'):   # no Spanish tutorials yet: English page, said so
+            return '<a href="%s">%s</a> (en inglés)'%('/tutorials/' if u=='t:hub' else '/tutorials/'+T[u[2:]][0]+'/',txt)
+        elif l=='es' and u.startswith('p:'):
+            if u[2:] not in ESLUG: ctx['err'].append('no ES slug: '+u); return txt
+            href='/es/'+ESLUG[u[2:]]+'/'
         elif u=='t:hub': href=HUB[l]
         elif u.startswith('t:'): href=HUB[l]+T[u[2:]][LI[l]]+'/'
         elif u.startswith('p:'):
@@ -48,14 +53,16 @@ def template(s,l,tr):
     if re.match(r'(Get|Buy|Download) the full printable tutorial for .*list of materials you need\.$',s) and 'obj' in tr:
         return {'fr':'Recevez le tutoriel complet à imprimer %s : instructions détaillées pas à pas avec illustrations claires, guide des tailles, métrage par taille et liste des fournitures. Le tutoriel est en anglais ; une autre langue est possible sur demande après l’achat.',
         'de':'Hol dir die komplette Nähanleitung zum Ausdrucken %s: ausführliche Schritte mit klaren Illustrationen, Größentabelle, Stoffbedarf pro Größe und Materialliste. Die Anleitung ist auf Englisch; eine andere Sprache bekommst du nach dem Kauf auf Anfrage.',
-        'nl':'Koop de complete naaihandleiding %s om te printen: uitgebreide stappen met duidelijke illustraties, maattabel, stofverbruik per maat en materiaallijst. De handleiding is in het Engels; een andere taal is na aankoop op aanvraag mogelijk.'}[l]%tr['obj']
+        'nl':'Koop de complete naaihandleiding %s om te printen: uitgebreide stappen met duidelijke illustraties, maattabel, stofverbruik per maat en materiaallijst. De handleiding is in het Engels; een andere taal is na aankoop op aanvraag mogelijk.',
+        'es':'Consigue el tutorial completo %s para imprimir: instrucciones detalladas paso a paso con ilustraciones claras, guía de tallas, cantidad de tela por talla y lista de materiales. El tutorial está en inglés; puedes pedir otro idioma después de la compra.'}[l]%tr['obj']
     if re.search(r'printable sewing tutorial PDF with illustrated step-by-step instructions',s) and 'nom' in tr:
         return {'fr':'Tutoriel de couture %s en PDF à imprimer, instructions illustrées pas à pas, patron en A4, US Letter et A0',
         'de':'%s Nähanleitung als druckbares PDF mit bebilderten Schritten, Schnittmuster in A4, US Letter und A0',
-        'nl':'Naaihandleiding %s als PDF om te printen met geïllustreerde stappen, patroon in A4, US Letter en A0'}[l]%tr['nom']
+        'nl':'Naaihandleiding %s als PDF om te printen met geïllustreerde stappen, patroon in A4, US Letter en A0',
+        'es':'Tutorial de costura %s en PDF para imprimir, instrucciones ilustradas paso a paso, patrón en A4, US Letter y A0'}[l]%tr['nom']
     return None
-TM=load_tm()
-NOTE={'fr':(' Le tutoriel est en anglais ; une autre langue est possible sur demande après l’achat.','anglais'),'de':(' Die Anleitung ist auf Englisch; eine andere Sprache bekommst du nach dem Kauf auf Anfrage.','Englisch'),'nl':(' De handleiding is in het Engels; een andere taal is na aankoop op aanvraag mogelijk.','Engels')}
+TM=load_tm(); ESLUG={}
+NOTE={'fr':(' Le tutoriel est en anglais ; une autre langue est possible sur demande après l’achat.','anglais'),'de':(' Die Anleitung ist auf Englisch; eine andere Sprache bekommst du nach dem Kauf auf Anfrage.','Englisch'),'nl':(' De handleiding is in het Engels; een andere taal is na aankoop op aanvraag mogelijk.','Engels'),'es':(' El tutorial está en inglés; puedes pedir otro idioma después de la compra.','inglés')}
 def nums(s):
     s=re.sub(r'\([^()]*(?:″|"|\bin\b|yd|ft)[^()]*\)','',s); s=re.sub(r'\]\([^)]*\)','',s)
     return sorted(set(x.replace(',','.') for x in re.findall(r'\d+(?:[.,]\d+)?',s)))
@@ -120,7 +127,7 @@ def build(p,l,tr,date):
     tags=[TAG[l][t] for t in p['tags'] if t in TAG[l]]
     return dict(title=tr['title'],slug=tr['slug'],content=out,excerpt=tr['exc'],categories=cats,tags=tags,status='future',date=date,
         meta={'jetpack_publicize_feature_enabled':False},
-        _lang=l,_en=p['id'],_cover=tr['slug']+{'fr':'-gratuit-','de':'-kostenlos-','nl':'-gratis-'}[l]+p['code']+'.jpg',_coveralt=tr['1'],
+        _lang=l,_en=p['id'],_cover=tr['slug']+{'fr':'-gratuit-','de':'-kostenlos-','nl':'-gratis-','es':'-gratis-'}[l]+p['code']+'.jpg',_coveralt=tr['1'],
         _rm={'rank_math_title':tr['seot'],'rank_math_description':tr['desc'],'rank_math_focus_keyword':tr['kw']}),ctx
 if __name__=='__main__':
     S=loadsrc(sys.argv[1]); od=sys.argv[2]; os.makedirs(od,exist_ok=True); day=dt.date.fromisoformat(sys.argv[3]); bad=0

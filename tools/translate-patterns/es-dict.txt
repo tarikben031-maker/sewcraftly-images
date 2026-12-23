@@ -1,0 +1,179 @@
+# ES column: <line number in dict.txt>|text
+2|Delante
+3|Detrás
+4|Descargar A4
+5|Descargar US Letter
+6|Comprar
+7|Cuidados
+8|Descargar el patrón
+9|Materiales
+10|¿Necesitas ayuda para terminar tu proyecto?
+11|Piezas del patrón
+12|Preguntas
+13|Notas de costura
+14|Pasos de costura
+15|Guía de tallas
+16|Consejos y errores frecuentes
+17|Medidas del cuerpo
+18|Ajustes habituales
+19|Cantidad de tela
+20|Telas
+21|Corte y estilo
+22|Corte y estilo
+23|Corte y costura
+24|¿Primera vez con patrones PDF? Empieza aquí
+25|Cómo leer el dibujo
+26|Cremallera invisible
+27|Medidas del abrigo terminado
+28|Medidas del vestido terminado
+29|Medidas de la sudadera terminada
+30|Medidas de la chaqueta terminada
+31|Medidas del vaquero terminado
+32|Medidas del pantalón terminado
+33|Medidas de la camisa terminada
+34|Medidas del pantalón corto terminado
+35|Medidas de la falda terminada
+36|Medidas de la sudadera terminada
+37|Medidas del top terminado
+38|Medidas de la prenda terminada
+39|Tutorial de costura para imprimir
+40|¡Feliz costura!
+41|→ [Ir a la descarga gratis](#download)
+42|**¿Te gustan nuestros patrones gratis?** Invítanos a un café para que podamos seguir, o simplemente comparte, guarda y comenta. ¡Gracias!
+43|Nuestras guías gratuitas te llevan paso a paso de tus medidas al patrón impreso:
+44|[**Cómo tomar tus medidas**](t:mes): qué medir y cómo, en 10 minutos.
+45|[**Cómo elegir tu talla**](t:size): qué medida seguir y qué hacer entre dos tallas.
+46|[**Cómo imprimir y montar el patrón**](t:print): A4 o US Letter, el cuadrado de prueba y cómo pegar las hojas. Después, aprende a [leer un patrón de costura](t:read): símbolos y marcas explicados.
+47|[**Cómo imprimir y montar el patrón**](t:print): A4 o US Letter, el cuadrado de prueba y cómo pegar las hojas. Después, aprende a [coser telas elásticas](t:stretch): agujas, puntadas y costuras para punto.
+48|Imprime la página 1 al 100 % y comprueba que el cuadrado de prueba mide 10 cm. ¿Es tu primer patrón PDF? Lee [cómo imprimir y montar un patrón PDF](t:print).
+49|Patrón PDF gratis, un archivo por talla, tallas infantiles US 2 a 18. ¡Comparte tu prenda con **#sewcraftly**!
+50|Patrón PDF gratis, un archivo por talla, tallas infantiles US 2 a 18. ¡Comparte tu prenda con **#sewcraftly**!
+51|Patrón PDF gratis en A4 y US Letter, un archivo por talla, de la 36 a la 56 (US 00 a 22). ¡Comparte tu prenda con **#sewcraftly**!
+52|Patrón PDF gratis, un archivo por talla, tallas de hombre 35 a 52 (XS a 2XL). ¡Comparte tu prenda con **#sewcraftly**!
+53|La descarga gratis está en A4 y US Letter, en PDF para imprimir con un archivo por talla, US 2 a 18.
+54|La descarga gratis incluye los archivos A4 y US Letter, uno por talla: imprimes solo la talla que necesitas.
+55|Trece tallas, de la 36 a la 56 (US 00 a 22, XXS a 4XL).
+56|Margen de costura de 1 cm en todas las costuras y 2 cm de dobladillo. Plancha cada costura antes de cruzarla con otra.
+57|Margen de costura de 1 cm salvo que se indique otra cosa. Remata los bordes y plancha cada costura antes de cruzarla con otra.
+58|Margen de costura de 1 cm salvo que se indique otra cosa. Plancha cada costura antes de cruzarla con otra.
+59|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho y plancha cada costura y cada pinza antes de cruzarla con otra.
+60|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho, remata los bordes con remalladora o zigzag y plancha cada costura a medida que avanzas. «Izquierda» y «derecha» son siempre con la prenda puesta.
+61|Sí: 1 cm en todas las costuras y 2 cm de dobladillo.
+62|Las piezas están dibujadas enteras, sin doblez. Con estampados de una sola dirección o telas con pelo, calcula unos 0,3 m más.
+63|¿Está incluido el margen de costura?
+64|¿Qué formatos de papel incluye?
+65|¿Qué talla elijo?
+66|¿Qué tallas incluye?
+67|¿Qué tallas incluye?
+68|¿Cuánta tela necesito?
+69|¿Es apto para principiantes?
+70|¿Es apto para principiantes?
+71|¿Qué tela va mejor?
+72|¿Qué tela debo usar?
+73|¿Necesito una remalladora?
+74|¿Puedo coserlo sin remalladora?
+75|¿Puedo usar una tela elástica?
+76|¿Puedo usar una tela de punto?
+77|¿Puedo usar un tejido plano?
+78|¿Puedo hacerlo más largo o más corto?
+79|¿Tiene bolsillos?
+80|¿El vestido tiene bolsillos?
+81|¿El abrigo lleva forro?
+82|¿El vestido lleva forro?
+83|¿Qué largo tiene el abrigo?
+84|¿Qué largo tiene el vestido?
+85|¿Qué largo tiene la falda?
+86|¿Cuánto se tarda en coser?
+87|¿Es difícil de coser?
+88|¿Este vestido es apto para principiantes?
+89|**Formatos** A4 y US Letter (gratis), A0 con el tutorial
+90|**Nivel** Principiante
+91|**Nivel** Principiante con práctica
+92|**Nivel** Principiante con práctica
+93|**Nivel** Fácil
+94|**Nivel** Fácil (principiante con práctica)
+95|**Nivel** Intermedio
+96|**Nivel** Intermedio (principiante con práctica)
+97|**Tallas** 36 – 56 (XXS – 4XL)
+98|**Tallas** 36 – 56 (XXS – 4XL)
+99|**Tallas** 36 – 56 (XXS – 4XL)
+100|**Tallas** 35 – 52 (XS – 2XL)
+101|**Tallas** 35 – 52 (contorno de pecho en pulgadas, XS – 2XL)
+102|**Tallas** US 2 – 18 (estatura 91 – 165 cm)
+103|**Tallas** infantiles US 2 – 18 (12 tallas)
+104|Instrucciones ilustradas paso a paso
+105|Patrón en A4, US Letter y A0 (copistería)
+106|PDF para imprimir con los archivos del patrón en A0, descarga inmediata
+107|Tablas de tallas y cantidad de tela para 13 tallas
+108|Tablas de tallas y cantidad de tela para 12 tallas
+109|Tablas de tallas y cantidad de tela
+110|Tablas de tallas, medidas terminadas y cantidad de tela por talla
+111|Vídeos de las técnicas clave, con enlaces y códigos QR
+112|13 tallas, de la 36 a la 56 (US 00 a 22)
+113|Hilo a juego
+114|Hilo de coser a juego
+115|Hilo a juego y prensatelas para cremallera invisible
+116|Hilo a juego y prensatelas para cremallera invisible
+117|Prensatelas para cremallera invisible
+118|Alfileres o pinzas, tiza o rotulador lavable
+119|Hilo de poliéster, aguja para punto o stretch
+120|**Hilo:** hilo de poliéster multiusos
+121|**Costuras laterales.** Cose los laterales y ábrelos con la plancha.
+122|**Hombros.** Cose los hombros.
+123|**Corte princesa delantero.** Une los centros delanteros con los costados delanteros.
+124|**Corte princesa de la espalda.** Une los centros de la espalda con los costados de la espalda.
+125|Los archivos llevan las tallas US. Equivalencia española (aprox.): US 00 = 36 · 0 = 36 · 2 = 38 · 4 = 40 · 6 = 40 · 8 = 42 · 10 = 44 · 12 = 46 · 14 = 48 · 16 = 50 · 18 = 52 · 20 = 54 · 22 = 56. Patrón trazado para una estatura de 168 cm. Lo que cuenta son tus medidas, no tu talla habitual.
+126|Los archivos llevan las tallas US. Equivalencia española (aprox.): US 00 = 36 · 0 = 36 · 2 = 38 · 4 = 40 · 6 = 40 · 8 = 42 · 10 = 44 · 12 = 46 · 14 = 48 · 16 = 50 · 18 = 52 · 20 = 54 · 22 = 56. Patrón trazado para una estatura de 168 cm. Lo que cuenta son tus medidas, no tu talla habitual.
+127|Los archivos llevan las tallas US. Equivalencia española (aprox.): US 00 = 36 · 0 = 36 · 2 = 38 · 4 = 40 · 6 = 40 · 8 = 42 · 10 = 44 · 12 = 46 · 14 = 48 · 16 = 50 · 18 = 52 · 20 = 54 · 22 = 56. Patrón trazado para una estatura de 168 cm. Lo que cuenta son tus medidas, no tu talla habitual.
+128|Los archivos llevan las tallas US. Equivalencia española (aprox.): US 00 = 36 · 0 = 36 · 2 = 38 · 4 = 40 · 6 = 40 · 8 = 42 · 10 = 44 · 12 = 46 · 14 = 48 · 16 = 50 · 18 = 52 · 20 = 54 · 22 = 56. Patrón trazado para una estatura de 168 cm. Lo que cuenta son tus medidas, no tu talla habitual.
+129|Cremalleras
+130|Cierres
+131|¿Puedo coserlo en tejido plano?
+132|¿Puedo hacerlo más corto?
+133|¿Por qué hay dos cremalleras?
+134|¿Cuántos botones necesito?
+135|¿Hace falta forrar el vestido?
+136|¿El vestido necesita tela elástica?
+137|¿Cómo se pone la prenda?
+138|¿Puedo hacerlos más largos?
+139|¿Qué cremallera necesito?
+140|Plancha a medida que avanzas
+141|Usa una puntada elástica
+142|Marca los pliegues
+143|Déjalo colgar
+144|Plancha con un paño
+145|Estira el canalé, no el cuerpo
+146|**Piezas** 5
+147|**Piezas** 6
+148|**Piezas** 7
+149|**Piezas** 8
+150|**Piezas** 10
+151|**Piezas** 12
+152|**Piezas** 13
+153|Manga (cortar 2)
+154|Cinturilla (cortar 1 + entretela)
+155|Costado delantero (cortar 2)
+156|Costado de la espalda (cortar 2)
+157|Espalda (cortar 2)
+158|Delantero (cortar 1, dibujado entero)
+159|Delantero del pantalón (cortar 2)
+160|Trasero del pantalón (cortar 2)
+161|Fondo de bolsillo (cortar 4)
+162|Vista del escote delantero (cortar 1 + entretela)
+163|Vista del escote de la espalda (cortar 2 + entretela)
+164|Falda, parte trasera (cortar 2)
+165|Cose las costuras laterales.
+166|Cose los hombros.
+167|Cose las pinzas de la espalda.
+168|Monta las mangas.
+169|Haz el ojal y cose el botón.
+170|Prepara las piezas y pega la entretela.
+171|Prepara las piezas y pega la entretela a las vistas.
+172|Prepara las piezas y pega la entretela a la cinturilla.
+173|Cremallera invisible en la costura lateral izquierda
+174|Cremallera invisible en la costura del centro de la espalda
+175|Bolsillos ocultos en las dos costuras laterales
+176|0,3 m de entretela termoadhesiva
+177|12 tallas, contorno de pecho de 35 a 52 pulgadas
+178|**Pinzas con bulto en la punta.** Cose los últimos 2 cm de cada pinza pegados al doblez, sin rematar en la punta: anuda los hilos y plancha sobre un cojín de sastre.
+179|Una cremallera invisible en la costura lateral izquierda se abre desde el bajo hasta un poco por debajo de la axila: el top ajustado se pone con facilidad, sin abertura en la espalda.
