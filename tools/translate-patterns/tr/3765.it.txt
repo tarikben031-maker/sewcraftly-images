@@ -1,0 +1,73 @@
+la|la t-shirt da uomo
+desc|Cartamodello t-shirt uomo gratis: girocollo con bordo e polsini in costina, 5 pezzi in jersey, facile per iniziare. PDF, taglie 35–52 (XS–2XL).
+cov|T-shirt|uomo
+sub|Girocollo con bordo in costina
+1|Cartamodello t-shirt uomo gratis in PDF, girocollo con bordo e polsini in costina, taglie da 35 a 52 (XS–2XL), SC1042
+2|**Capo** T-shirt uomo girocollo
+3|**Stoffa** Jersey di cotone, cotone con elastan, fiammato o cotone-modal, con costina di cotone
+4|Questo cartamodello t-shirt uomo gratuito è la maglietta girocollo semplice che si prende dal cassetto ogni mattina: linea dritta e comoda, maniche corte a giro e un bordo in costina ordinato, con polsini coordinati sulle maniche. Si taglia in fretta, si cuce in fretta, ed è un bel modo per prendere confidenza con la maglina se finora hai cucito solo tessuti.
+5|**Margine di cucitura di 1 cm** compreso su tutti i pezzi · orlo di 2 cm · bordo dello scollo tagliato in costina secondo la tabella
+7|Immagina la maglietta che compreresti in un buon negozio di capi base, ma che veste meglio. Il corpo di questa t-shirt da uomo scende dritto dal torace a un orlo appena curvo, con circa 6–7 cm di agio sul torace: sta vicina al corpo senza stringere. Le maniche finiscono a metà braccio con un polsino in costina ripiegato, che le dà un aspetto un po' più rifinito e vintage di un semplice orlo.
+8|Cartamodello t-shirt uomo gratis, vista davanti di una maglietta girocollo verde oliva con bordo e polsini in costina
+9|Disegno tecnico del cartamodello t-shirt uomo, davanti con bordo e polsini in costina, dietro liscio
+10|**Vista davanti.** Uno scollo girocollo rifinito con un bordo in costina ripiegato e una doppia impuntura, maniche corte a giro con polsini in costina e un orlo appena curvo.
+11|Cartamodello t-shirt uomo gratis, vista dietro con dietro in un solo pezzo, bordo e polsini in costina
+12|**Vista dietro.** Il dietro si taglia in un solo pezzo, senza cucitura al centro né sprone; il bordo in costina gira tutto intorno al collo.
+13|Sul davanti, le doppie linee tratteggiate intorno al collo sono l'impuntura con ago gemello che tiene piatta la cucitura del bordo. Le piccole linee verticali in fondo a ogni manica sono le coste del polsino. Sul corpo non ci sono altre linee: niente taschino, niente cucitura al centro, niente pinces.
+14|Il dietro è altrettanto semplice, con il bordo visibile lungo il collo e gli stessi polsini in costina sulle maniche. L'orlo curva dolcemente, più basso ai lati e più alto al centro, per questo la maglietta è ordinata anche fuori dai pantaloni.
+15|Girocollo con bordo in costina ripiegato, 2,5 cm finiti, impunturato con ago gemello
+16|Maniche corte a giro, cucite in piano prima dei fianchi: più facile come primo progetto in maglina
+17|Polsini in costina ripiegati, larghi circa 2 cm
+18|Davanti e dietro tagliati ognuno in un solo pezzo, in un solo strato, senza cuciture al centro
+19|Orlo appena curvo, piegato di 2 cm e cucito con ago gemello o a zigzag
+20|Se non hai mai cucito il jersey, inizia da questo cartamodello. Ogni cucitura è corta e dritta, le maniche si montano in piano, e il bordo dello scollo è l'unico passaggio in cui devi tirare un pezzo in modo uniforme. Quando hai capito come si fa, puoi cucire una maglietta nuova in una sera.
+21|Misura il torace nel punto più ampio, con il metro in piano sotto le braccia, e scegli la taglia dalla tabella. In una t-shirt è il torace a decidere: vita e fianchi sono solo indicativi. Se sei tra due taglie, prendi la più grande per una linea un po' più morbida. Non sai come misurare? Vedi [come prendere le misure](t:mes) e [come scegliere la taglia](t:size).
+22|Taglie uomo da 35 a 52 (la taglia è il torace in pollici), costruite per una statura di 180 cm. Le lettere sono solo indicative: 35 = XS · 36–37 = S · 38–40 = M · 42–44 = L · 46–48 = XL · 50–52 = 2XL. Scegli sempre in base alle misure.
+24|C'è un agio di circa 6–7 cm sul torace. La lunghezza della manica si misura dalla punta della spalla al bordo del polsino, compreso; quella dietro, dalla cucitura dello scollo all'orlo al centro dietro.
+25|Calcolata con tutti i pezzi in un solo strato, con il drittofilo parallelo alla cimosa perché l'elasticità giri intorno al corpo, e circa l'8% in più per il restringimento e per raddrizzare la stoffa. La costina deve essere alta almeno 60 cm oppure tubolare. Compra un po' più di stoffa per le righe, e lava jersey e costina prima di tagliare.
+26|**Lunghezza.** La maglietta è costruita per 180 cm. Per allungarla o accorciarla taglia davanti e dietro in orizzontale a metà tra giromanica e orlo, distanzia o sovrapponi della stessa misura su tutti e due e ridisegna i fianchi. Guida completa: [come allungare o accorciare un cartamodello](t:long).
+27|**Bordo dello scollo troppo largo o troppo stretto.** La costina cambia molto da una all'altra. Una molto elastica si può tagliare 1–2 cm più corta della tabella, una sostenuta 1–2 cm più lunga. Appuntala prima di cucire: deve stare piatta intorno allo scollo, senza grinze.
+28|**Stoffa principale:** 0,9–2,0 m di jersey di cotone singolo con il 20–30% di elasticità in larghezza e un buon ritorno, circa 160–220 g/m²
+29|**Costina:** 0,25 m di costina di cotone 1x1 o 2x2 per bordo dello scollo e polsini, in tinta o a contrasto
+30|**Filo:** filo di poliestere universale (e filo da tagliacuci se la usi)
+31|**Aghi:** ago a punta tonda o stretch 75–90 e un ago gemello stretch da 4 mm (facoltativo)
+32|**Facoltativo:** nastro di rinforzo per maglina da 1 cm o elastico trasparente per le spalle
+35|**3 Manica**: tagliare 2, girando il pezzo per la seconda
+36|**4 Polsino**: tagliare 2 in costina, con l'elasticità nel senso della lunghezza
+37|**5 Bordo dello scollo**: tagliare 1 in costina, largo 6 cm, con la lunghezza della tabella (non stampato)
+38|Lunghezza del bordo dello scollo per taglia
+39|Taglia il bordo largo 6 cm con l'elasticità nel senso della lunghezza. La lunghezza è circa l'85% dello scollo, più 1 cm per lato per la cucitura di chiusura.
+41|Una buona maglietta comincia da un buon jersey. Cerca un jersey di cotone singolo che ceda del 20–30% in larghezza e torni in forma quando lo lasci: tra 160 e 220 g/m² è il peso ideale, abbastanza leggero da essere morbido e abbastanza pesante da non segnare ogni cucitura. Il cotone con un po' di elastan mantiene più a lungo la forma, il jersey fiammato ha una texture rilassata da weekend e il cotone-modal è setoso e cade bene.
+42|Per bordo dello scollo e polsini usa una costina di cotone 1x1 o 2x2 con un buon ritorno. In tinta dà un capo base classico; a contrasto è sportiva e vintage. La prima volta evita magline molto sottili, scivolose o a maglia larga, perché rendono più difficile un bordo ordinato. Altri consigli in [come scegliere la stoffa](t:fabric) e [come cucire le stoffe elastiche](t:stretch).
+43|Linea dritta e regolare con un po' di agio sul torace. Taglia prima la tua taglia abituale, poi la prossima volta sali di una se la preferisci più ampia.
+44|Solo maglina: la maglietta ha bisogno di elasticità per passare dalla testa. Usa un ago a punta tonda e lascia che sia la macchina a far avanzare il jersey, senza mai tirarlo.
+45|Punti
+46|Uno zigzag stretto (larghezza 0,5–1, lunghezza 2,5) o un punto elastico per le cuciture. Vedi [come cucire le stoffe elastiche](t:stretch).
+47|Margine di cucitura di 1 cm, salvo diversa indicazione. Cuci dritto contro dritto con la tagliacuci, uno zigzag stretto o un punto elastico, e stira ogni cucitura prima di incrociarla con un'altra.
+48|**Spalle.** Appunta il davanti sul dietro lungo le spalle, dritto contro dritto. Se vuoi aggiungi alla spalla dietro una striscia di nastro di rinforzo o di elastico trasparente, poi cuci, rifinisci e stira verso il dietro.
+49|**Bordo dello scollo.** Unisci i lati corti del bordo, piegalo a metà nel senso della lunghezza e dividilo in quattro parti uguali. Appuntalo allo scollo con la cucitura al centro dietro, facendo combaciare i segni con il centro davanti e le spalle, poi cuci tenendo sopra il bordo, tirando il bordo e mai lo scollo. Stira la cucitura verso il corpo e impuntura con l'ago gemello o uno zigzag stretto.
+50|**Maniche, cucite in piano.** Appunta ogni manica al suo giromanica: tacca singola verso il davanti, doppia verso il dietro, quella in alto sulla spalla. Distribuisci in modo uniforme la piccola ampiezza del colmo e cuci tenendo sotto la manica.
+51|**Fianchi e sottomanica.** Piega la maglietta dritto contro dritto e cuci dal fondo della manica all'orlo in un'unica cucitura, facendo combaciare le cuciture sotto il braccio e le tacche laterali.
+52|**Polsini in costina.** Chiudi ogni polsino ad anello, piegalo a metà nel senso della lunghezza e infilalo sul dritto della manica, con la cucitura sotto il braccio. Tira il polsino per adattarlo mentre cuci i tre strati, poi stira verso la manica.
+53|**Orlo.** Piega 2 cm, stira e cuci a circa 1,5 cm dalla piega con l'ago gemello, oppure a zigzag dal rovescio. Dai a tutta la maglietta un'ultima passata di vapore e lasciala raffreddare in piano.
+55|Disegni illustrati per ogni passaggio, dal bordo in costina ai polsini e all'orlo con ago gemello
+56|Video delle tecniche principali per la maglina, con link e codici QR
+58|**Scollo ondulato.** Quasi sempre succede perché si tira lo scollo invece del bordo. Tieni la maglietta rilassata sotto il bordo, tira solo la costina tra uno spillo e l'altro e vaporizza la cucitura: una leggera onda si assesta con il ferro.
+59|**Punti saltati.** Metti un ago nuovo a punta tonda o stretch. Un ago universale può bucare le maglie e saltare i punti, soprattutto su cotone con elastan.
+60|**Orlo con il rilievo.** Una cresta tra le due file dell'ago gemello vuol dire che la tensione della bobina è troppo stretta o che la stoffa è stata tirata. Allenta un po' la tensione superiore e usa una striscia di nastro idrosolubile o meno pressione del piedino.
+61|**Polsini che girano.** Taglia la costina con l'elasticità nel senso della lunghezza del polsino e fai combaciare la sua cucitura con quella sotto il braccio prima di appuntare il resto.
+63|**Base di tutti i giorni:** in jersey bianco, grigio mélange o blu sotto una sovracamicia aperta o una giacca di jeans.
+64|**Smart casual:** in un jersey più pesante e tinta unita, infilata nei chino con una cintura di pelle e sneakers pulite.
+65|**Nel weekend:** in jersey fiammato con costina a contrasto, morbida sopra gli shorts. Sta bene anche con il nostro [cartamodello bermuda uomo](p:mens-chino-shorts-sewing-pattern) gratuito.
+66|Vuoi creare un piccolo guardaroba fatto a mano? Aggiungi una camicia dal nostro [cartamodello camicia uomo](p:mens-shirt-sewing-pattern) gratuito e portala aperta sopra la maglietta.
+67|Lava a 30 °C al rovescio con colori simili e asciuga in piano o in asciugatrice a bassa temperatura. Stira dal rovescio a temperatura media, senza tirare lo scollo.
+68|Sì: 1 cm su ogni bordo, compresi scollo, polsini e bordo in costina, più 2 cm di orlo sul corpo.
+69|Scegli in base al giro torace nella tabella delle taglie, non alla taglia che compri di solito. Tra due taglie, prendi la più grande per una maglietta più comoda.
+70|Questo cartamodello t-shirt è adatto a chi inizia?
+71|Sì. Ha cinque pezzi e nessuna chiusura, quindi è un ottimo primo progetto in maglina. Il bordo dello scollo è l'unico passaggio che chiede un po' di pazienza.
+72|No. Uno zigzag stretto o il punto elastico di una normale macchina da cucire va bene per tutte le cuciture. Un ago gemello rifinisce bene scollo, polsini e orlo, ma funziona anche lo zigzag.
+73|Qual è la stoffa migliore per una t-shirt da uomo?
+74|Un jersey di cotone singolo con il 20–30% di elasticità in larghezza, circa 160–220 g/m². Vanno bene anche cotone con elastan, jersey fiammato e cotone-modal, con una costina di cotone per bordo e polsini.
+75|Perché il bordo dello scollo non è stampato sul cartamodello?
+76|È un semplice rettangolo, quindi lo tagli dalla costina con la tabella delle lunghezze: largo 6 cm e lungo circa l'85% dello scollo.
+77|Sì. Il cartamodello è costruito per una statura di 180 cm. Taglia davanti e dietro in orizzontale a metà tra giromanica e orlo, distanzia o sovrapponi della stessa misura su tutti e due e ridisegna i fianchi.
