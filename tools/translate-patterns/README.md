@@ -16,5 +16,11 @@ Rule of the user (23 Dec 2026): every English pattern post gets FR, DE and NL; *
 5. `./pushbatch.sh out <ID>…` prints the commit sha.
 6. Publish as scheduled posts:
    - Chrome, signed-in wp-admin tab: see the header of `browser.js` (`run([ids])`), about 20 s per pattern.
-   - wp-admin signed out: WPVibe connector. Per language: `upload_media` (raw GitHub url of the cover, alt text), `rest_api` POST `/wp/v2/posts?lang=xx` with title, slug, content (@@CID@@ / @@CURL@@ replaced by the media id / url), excerpt, categories, tags, featured_media, status future, date, meta (jetpack_publicize_feature_enabled false + the rank_math_* fields of `_rm`). Then link: `term create post_translations pll_sc<ID> --description='<serialized map>'` and `post term set <id> post_translations pll_sc<ID>` for the 4 posts. About 11 calls per pattern, 100 calls a day shared with other work.
+   - wp-admin signed out: open https://sewcraftlypatterns.com/wp-admin/ in his Chrome/Edge and ask him to click "Log In" himself with "Remember Me" ticked (never type or submit the password; the sign-in card does not work on this page). Everything before this step is already pushed, so publishing can wait: the queue has several days in advance. The WPVibe `body` argument cannot come from a file, so posting 40 KB per language that way costs too many tokens.
 7. Check: 3 posts future with the right date, `hreflang`/Polylang links on the DE post, preview of one of them. Mark the lines `x` in `plan.txt`, `git rm` the batch from `tmpup/`, push.
+
+## New English patterns
+At the start of a batch, list the English pattern posts (publish + future, content contains `pp-post`) that are neither in `plan.txt` nor in `state.json`, add them at the end of `plan.txt` (next free days, never before the English date) and save their `src/<ID>.json` from a signed-in tab.
+
+## Existing categories without translation
+Jumpsuits, men's tops and men's shorts were created in FR/DE/NL on 23 Dec 2026 (`extra_cats.json`). Another missing category: create it with `POST /wp/v2/categories?lang=xx`, link it from `term.php` (`term_tr_lang[..]`), add it to `extra_cats.json`.
