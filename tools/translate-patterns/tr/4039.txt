@@ -1,0 +1,261 @@
+@fr
+title|Patron robe nuisette – PDF gratuit
+slug|patron-robe-nuisette
+seot|Patron robe nuisette gratuit – col bénitier, PDF 36–56
+desc|Patron robe nuisette gratuit : robe midi à col bénitier, fines bretelles, taille haute et fermeture invisible au dos. PDF A4 et US Letter, du 36 au 56.
+kw|patron robe nuisette,patron robe satin gratuit,patron robe col bénitier
+exc|Patron gratuit de robe nuisette : une robe midi à col bénitier, fines bretelles, couture sous la poitrine et fermeture invisible au dos. PDF en A4 et US Letter, du 36 au 56.
+cov|Robe nuisette|col bénitier
+sub|Fines bretelles & taille haute
+obj|de cette robe nuisette
+nom|robe nuisette à col bénitier
+1|Patron robe nuisette gratuit en PDF, robe midi à col bénitier, fines bretelles et taille haute, tailles 36 à 56, SC1051
+2|**Vêtement** Robe nuisette midi à col bénitier, fines bretelles et fermeture invisible au dos
+3|**Tissu** Satin stretch, crêpe stretch, jersey de viscose, mat ou de modal (au moins 20 % d’élasticité)
+4|Ce patron gratuit de robe nuisette donne une robe midi à col bénitier au drapé souple, sur de fines bretelles, avec une couture haute sous la poitrine et une jupe étroite qui effleure le corps. En satin stretch, c’est une robe de fête facile à coudre ; en jersey de viscose, elle devient la robe que l’on porte tout l’été.
+5|**1 cm de marge de couture** incluse sur toutes les pièces · ourlet de 2 cm · fermeture invisible de 55 cm · ni pinces ni doublure
+6|Détails de la robe nuisette
+7|Le col bénitier est coupé d’un seul tenant avec sa parementure : le bord de l’encolure est donc un pli souple et non une couture, et il retombe tout seul en quelques plis. Les fines bretelles retournées sont prises dans la couture de parementure, et le bord du dos monte assez haut, ce qui les maintient en place. Sous la poitrine, une couture horizontale relie le corsage à une jupe midi étroite, légèrement évasée, fermée au milieu dos par une fermeture invisible.
+8|Patron gratuit robe nuisette vue de face, robe midi en satin vert émeraude à col bénitier et fines bretelles
+9|Croquis technique du patron robe nuisette, devant à col bénitier, fines bretelles et couture sous la poitrine
+10|**Vue de face.** Un col bénitier drapé sur de fines bretelles, un corsage ajusté sans pinces, une couture de taille haute et une jupe midi étroite coupée en une pièce.
+11|Patron gratuit robe nuisette vue de dos, couture du milieu dos avec fermeture invisible et taille haute
+12|Croquis technique du patron robe nuisette, vue de dos avec couture du milieu et fermeture
+13|**Vue de dos.** Un bord droit assez haut, une couture au milieu dos avec fermeture invisible et la même couture de taille haute.
+14|Devant, les lignes courbes sous l’encolure sont les plis du col bénitier, pas des coutures. Le petit trait vertical au-dessus montre seulement la parementure rabattue à l’intérieur. La ligne horizontale sous la poitrine est la couture de taille, et la jupe devant est en une seule pièce, sans couture au milieu.
+15|Au dos, la longue ligne verticale est la couture du milieu. Le petit trait en travers marque la fin de la fermeture invisible : tout ce qui est au-dessus s’ouvre.
+16|Col bénitier drapé, coupé avec sa parementure, sans couture au bord de l’encolure
+17|Fines bretelles retournées, prises dans la couture de parementure
+18|Couture de taille haute sous la poitrine et corsage ajusté sans pinces
+19|Jupe midi étroite, légèrement évasée, environ 73 cm depuis la couture de taille
+20|Fermeture invisible dans la couture du milieu dos
+21|Tracée avec une aisance négative pour les tissus extensibles fluides : une coupe près du corps et lisse
+22|C’est un projet court, avec seulement six pièces et neuf étapes : une jolie robe de fête de dernière minute. Les deux étapes qui demandent de la patience sont le retournement des fines bretelles et la parementure du col, et les schémas du tutoriel vous guident pour les deux.
+23|Choisissez la taille d’après vos tours de poitrine et de hanches, pas d’après votre taille en magasin. Le corsage est tracé environ 8 % plus étroit que le corps et compte sur l’élasticité du tissu. Si votre tissu s’étire peu et que vous êtes entre deux tailles, prenez la plus grande. Vous ne savez pas comment mesurer ? Voir [comment prendre ses mesures](t:mes) et [comment choisir sa taille](t:size).
+24|Il n’y a pas de mesure finie pour la poitrine : le corsage est plus petit que le corps et s’étire. La longueur de jupe se mesure au milieu devant, de la couture de taille à l’ourlet ; celle des bretelles est la partie visible.
+25|Métrage calculé avec toutes les pièces à simple épaisseur, plus environ 8 %. L’ouverture du dos fait environ 51 à 53 cm, une fermeture de 55 cm est donc raccourcie. Prévoyez un peu plus pour un imprimé à sens unique ou un tissu à poil.
+26|**Longueur.** Ajoutez ou retirez la même valeur le long de l’ourlet, devant et dos, en suivant les côtés. Guide complet : [rallonger ou raccourcir un patron](t:long).
+27|**Bretelles.** Elles sont volontairement courtes. Épinglez-les et essayez le corsage avant de coudre la parementure, puis raccourcissez ou rallongez les deux de la même valeur.
+28|**Tissu principal :** 1,4 à 2,2 m de tissu extensible fluide avec au moins 20 % d’élasticité
+29|**Entoilage :** 0,2 m d’entoilage thermocollant léger pour maille
+30|**Fermeture :** une fermeture invisible de 55 cm ou plus
+31|Fil polyester, aiguille jersey ou stretch 70 à 80, aiguille double (en option)
+32|Pied pour fermeture invisible et retourne-biais ou épingle à nourrice pour les bretelles
+33|**1 Devant** (avec parementure du col) : couper 1, à simple épaisseur
+34|**2 Jupe devant** : couper 1, à simple épaisseur
+35|**3 Dos** : couper 2 (en miroir)
+36|**4 Jupe dos** : couper 2 (en miroir)
+37|**5 Parementure dos** : couper 2 + 2 en entoilage
+38|**6 Bretelle** : couper 2 + 2 en entoilage
+39|Choisir le tissu d’une robe nuisette
+40|Un col bénitier demande du tombé : le tissu doit faire des plis tout seul. Pour une robe habillée, cherchez un satin stretch ou un crêpe stretch avec un peu d’élasthanne, comme le satin émeraude de notre version. Pour tous les jours, les jerseys de viscose, mat ou de modal sont doux, indulgents et faciles à porter. Dans tous les cas, le tissu doit s’étirer d’au moins 20 % en largeur et reprendre sa forme.
+41|Évitez les tissus raides ou épais, qui éloignent le col du corps, ainsi que la soie ou le coton non extensibles, qui ne conviennent pas à ce patron. Plus de conseils : [choisir son tissu](t:fabric) et [coudre les tissus extensibles](t:stretch).
+42|Point extensible
+43|Utilisez un zigzag étroit (largeur 1–1,5, longueur 2,5–3) ou une surjeteuse et une aiguille jersey, et testez d’abord sur une chute.
+44|Fines bretelles
+45|Entoilez d’abord, cousez lentement et retournez les bretelles au retourne-biais. Repassez-les à plat, couture au dos.
+46|Stabilisez l’ouverture avec des bandes d’entoilage pour que la fermeture n’ondule pas. Voir [comment coudre une fermeture éclair](t:zip).
+47|À voir d’abord : retourner de fines bretelles
+48|C’est l’étape où l’on bloque le plus souvent sur cette robe : mieux vaut la voir avant de commencer. Dans cette vidéo de Seamwork (en anglais), quatre façons de faire et de retourner des bretelles spaghetti sont comparées : le retourne-biais, l’épingle à cheveux, le cordon cousu dans le tube et une méthode sans retournement. Pour ce patron, coupez les bretelles dans la pièce 6, entoilez-les d’abord et gardez la marge de 1 cm ; si votre tissu est très glissant, la méthode du cordon donne le résultat le plus net. Revenez ensuite à l’étape Bretelles ci-dessous.
+49|Marge de couture de 1 cm sauf indication contraire. Cousez au point extensible ou à la surjeteuse et repassez légèrement avec une pattemouille au fur et à mesure.
+50|**Côtés du corsage.** Cousez le devant à chaque dos sur les côtés.
+51|**Bretelles.** Pliez chaque bretelle en deux dans la longueur, endroit contre endroit, cousez et retournez-la au retourne-biais. Repassez à plat.
+52|**Parementures.** Surfilez le bas de la parementure du col et des parementures dos. Épinglez les bretelles devant et dos aux crans et essayez le corsage pour vérifier leur longueur.
+53|**Col, emmanchures et bord du dos.** Pliez la parementure du col sur la ligne de pliure, cousez les parementures aux emmanchures et au bord du dos en prenant les bretelles, puis retournez, sous-piquez et repassez.
+54|**Milieu dos de la jupe.** Cousez la couture dos de la jupe du cran de fermeture à l’ourlet.
+55|**Côtés de la jupe.** Cousez la jupe devant à la jupe dos sur les côtés.
+56|**Jupe et corsage.** Assemblez la jupe au corsage à la couture de taille haute en faisant coïncider les milieux et les côtés.
+57|**Fermeture invisible.** Posez la fermeture invisible au milieu dos, puis refermez les parementures sur le ruban.
+58|**Ourlet.** Repliez 2 cm et piquez à l’aiguille double ou au zigzag étroit. Laissez le col se placer et donnez un dernier coup de fer léger.
+60|Schémas illustrés pour chaque étape, des fines bretelles et de la parementure du col à la fermeture invisible et à l’ourlet
+62|**Un col qui ne drape pas.** Le plus souvent, le tissu est trop raide ou la parementure a été repassée trop fort sur le pli. Prenez un tissu fluide et repassez le pli légèrement, sans le marquer.
+63|**Bretelles qui glissent.** Essayez le corsage avant de coudre la parementure et raccourcissez-les si besoin ; le bord haut du dos ne les retient que si elles sont bien ajustées.
+64|**Fermeture qui ondule.** Les tissus extensibles s’allongent quand on y pose une fermeture. Collez d’abord d’étroites bandes d’entoilage le long des deux bords.
+65|**Traces brillantes sur le satin.** Repassez toujours le satin sur l’envers ou avec une pattemouille, à basse température.
+66|Comment porter une robe nuisette
+67|**Soirée de fête :** en satin couleur pierre précieuse avec des sandales à talon, une pochette et des boucles dorées, comme notre version émeraude. Ajoutez une étole en fausse fourrure ou un long manteau les nuits froides.
+68|**Tous les jours :** en jersey de viscose noir ou imprimé avec un gilet ajusté ou une veste courte, ou par-dessus un t-shirt fin pour un look de jour décontracté.
+69|**Été :** vous aimez les fines bretelles ? Notre [patron robe à fines bretelles](p:spaghetti-strap-dress-sewing-pattern) gratuit est une version longue à coudre ensuite.
+70|Lavez selon votre tissu, sur l’envers, cycle délicat, et séchez à plat ou sur cintre ; pas de sèche-linge. Repassez à basse température avec une pattemouille.
+71|Pour une robe un peu plus structurée, essayez ensuite le [patron robe midi col carré](p:square-neck-midi-dress-sewing-pattern) gratuit.
+72|Oui : 1 cm à chaque couture et 2 cm d’ourlet à la jupe. Le bord du col n’a pas de marge, car c’est un pli.
+73|Puis-je coudre cette robe en satin ou en soie non extensible ?
+74|Non. Le corsage est tracé plus petit que le corps et demande au moins 20 % d’élasticité. Prenez un satin stretch, un crêpe stretch ou un jersey fluide.
+75|Faut-il une doublure ?
+76|Non. Le col a sa propre parementure et le dos aussi, la robe est donc proprement finie sans doublure. Avec un tissu très léger, portez un fond de robe dessous.
+77|C’est un projet pour débutante confiante, avec six pièces et neuf étapes. Les fines bretelles et la parementure du col demandent le plus de soin.
+78|Oui. Ajoutez ou retirez la même valeur à l’ourlet devant et dos, en suivant la forme des côtés, pour une robe au genou ou longue.
+@de
+title|Slipdress Schnittmuster – Kostenloses PDF
+slug|slipdress-schnittmuster
+seot|Slipdress Schnittmuster kostenlos – Satinkleid, Gr. 34–54
+desc|Kostenloses Slipdress Schnittmuster: Midikleid mit Wasserfallausschnitt, dünnen Trägern, hoher Taillennaht und Reißverschluss. PDF, Gr. 34–54.
+kw|slipdress schnittmuster,satinkleid schnittmuster kostenlos,kleid wasserfallausschnitt schnittmuster
+exc|Kostenloses Slipdress Schnittmuster: ein Midikleid mit Wasserfallausschnitt, dünnen Trägern, hoher Taillennaht und nahtverdecktem Reißverschluss hinten. PDF in A4 und US Letter, Gr. 34 bis 54.
+cov|Slipdress mit|Wasserfallausschnitt
+sub|Dünne Träger & hohe Taillennaht
+obj|für das Slipdress
+nom|Slipdress
+1|Kostenloses Slipdress Schnittmuster als PDF, Midikleid mit Wasserfallausschnitt, dünnen Trägern und hoher Taillennaht, Größen 34 bis 54, SC1051
+2|**Kleidungsstück** Midi-Slipdress mit Wasserfallausschnitt, dünnen Trägern und nahtverdecktem Reißverschluss
+3|**Stoff** Stretchsatin, Stretchkrepp, Viskose-, matter oder Modaljersey (mindestens 20 % Dehnung)
+4|Dieses kostenlose Slipdress Schnittmuster ergibt ein weich fallendes Midikleid mit Wasserfallausschnitt an dünnen Trägern, mit hoher Naht unter der Brust und schmalem Rock, der den Körper nur streift. Aus Stretchsatin ist es ein unkompliziertes Partykleid für die Feiertage, aus Viskosejersey das Kleid, zu dem du den ganzen Sommer greifst.
+5|**1 cm Nahtzugabe** an allen Teilen enthalten · 2 cm Saum · nahtverdeckter Reißverschluss 55 cm · keine Abnäher, kein Futter
+6|Details des Slipdress
+7|Der Wasserfall ist mit seinem Beleg in einem Stück geschnitten. Die Ausschnittkante ist also ein weicher Bruch statt einer Naht und legt sich von selbst in ein paar lockere Falten. Die dünnen, gewendeten Träger sind in der Belegnaht mitgefasst, und die hintere Kante sitzt recht hoch, so bleiben sie an ihrem Platz. Unter der Brust verbindet eine waagerechte Naht das Oberteil mit einem schmalen, leicht ausgestellten Midirock, der hinten mit einem nahtverdeckten Reißverschluss schließt.
+8|Kostenloses Slipdress Schnittmuster Vorderansicht, smaragdgrünes Satinkleid in Midilänge mit Wasserfallausschnitt und dünnen Trägern
+9|Technische Zeichnung Slipdress Schnittmuster, vorne mit Wasserfallausschnitt, dünnen Trägern und hoher Taillennaht
+10|**Vorderansicht.** Ein drapierter Wasserfallausschnitt an dünnen Trägern, ein enges Oberteil ohne Abnäher, eine hohe Taillennaht und ein schmaler Midirock aus einem Stück.
+11|Kostenloses Slipdress Schnittmuster Rückansicht, hintere Mittelnaht mit nahtverdecktem Reißverschluss und hoher Taillennaht
+12|Technische Zeichnung Slipdress Schnittmuster, Rückansicht mit Mittelnaht und Reißverschluss
+13|**Rückansicht.** Eine gerade, recht hohe Kante, eine Mittelnaht mit nahtverdecktem Reißverschluss und dieselbe hohe Taillennaht.
+14|Vorne sind die gebogenen Linien unter dem Ausschnitt die Falten des Wasserfalls, keine Nähte. Der kurze senkrechte Strich darüber zeigt nur den nach innen geklappten Beleg. Die waagerechte Linie unter der Brust ist die Taillennaht, und der Vorderrock ist ein Teil ohne Mittelnaht.
+15|Hinten ist die lange senkrechte Linie die Mittelnaht. Der kleine Querstrich darauf ist das Ende des Reißverschlusses, alles darüber lässt sich öffnen.
+16|Drapierter Wasserfallausschnitt mit angeschnittenem Beleg, ohne Naht an der Kante
+17|Dünne gewendete Träger, in der Belegnaht mitgefasst
+18|Hohe Taillennaht unter der Brust und enges Oberteil ohne Abnäher
+19|Schmaler, leicht ausgestellter Midirock, etwa 73 cm ab der Taillennaht
+20|Nahtverdeckter Reißverschluss in der hinteren Mitte
+21|Mit negativer Zugabe für fließende, dehnbare Stoffe gezeichnet: eng und glatt
+22|Mit nur sechs Teilen und neun Schritten ist es ein kurzes Projekt, ideal als Partykleid in letzter Minute. Geduld brauchen nur zwei Schritte: das Wenden der dünnen Träger und der Beleg am Wasserfall. Die Bilder in der Anleitung führen dich durch beide.
+23|Wähle nach Brust- und Hüftumfang, nicht nach deiner Konfektionsgröße. Das Oberteil ist in der Weite etwa 8 % kleiner als der Körper gezeichnet und setzt auf die Dehnung. Dehnt sich dein Stoff wenig und du liegst zwischen zwei Größen, nimm die größere. Unsicher? Lies, [wie du Körpermaße richtig misst](t:mes) und [wie du die richtige Größe bestimmst](t:size).
+24|Eine fertige Brustweite gibt es nicht: Das Oberteil ist kleiner als der Körper und dehnt sich. Die Rocklänge ist in der vorderen Mitte von der Taillennaht bis zum Saum gemessen, die Trägerlänge ist der sichtbare Teil.
+25|Berechnet mit allen Teilen in einer Lage, plus etwa 8 %. Die Öffnung ist etwa 51 bis 53 cm lang, ein 55-cm-Reißverschluss wird also gekürzt. Bei Mustern mit Richtung oder Stoffen mit Strich etwas mehr kaufen.
+26|**Länge.** Gib am Saum von Vorder- und Hinterrock gleich viel zu oder nimm gleich viel weg und folge dabei den Seitennähten. Ausführliche Anleitung: [Schnittmuster verlängern oder kürzen](t:long).
+27|**Träger.** Sie sind absichtlich kurz. Stecke sie fest und probiere das Oberteil an, bevor du den Beleg nähst, und ändere dann beide um denselben Betrag.
+28|**Oberstoff:** 1,4 bis 2,2 m fließender, dehnbarer Stoff mit mindestens 20 % Dehnung
+29|**Einlage:** 0,2 m leichte Bügeleinlage für Jersey
+30|**Reißverschluss:** ein nahtverdeckter Reißverschluss, 55 cm oder länger
+31|Polyestergarn, Jersey- oder Stretchnadel 70 bis 80, optional Zwillingsnadel
+32|Nahtreißverschlussfuß und Wendenadel oder Sicherheitsnadel für die Träger
+33|**1 Vorderteil** (mit Beleg für den Wasserfall): 1× in einer Lage zuschneiden
+34|**2 Vorderrock**: 1× in einer Lage zuschneiden
+35|**3 Rückenteil**: 2× zuschneiden (gegengleich)
+36|**4 Hinterrock**: 2× zuschneiden (gegengleich)
+37|**5 Hinterer Beleg**: 2× + 2× aus Einlage
+38|**6 Träger**: 2× + 2× aus Einlage
+39|Der richtige Stoff für ein Slipdress
+40|Ein Wasserfall braucht Fall: Der Stoff muss sich von selbst in Falten legen. Für ein festliches Kleid nimmst du Stretchsatin oder Stretchkrepp mit etwas Elasthan, wie den smaragdgrünen Satin unserer Version. Für den Alltag sind Viskose-, matter oder Modaljersey weich, verzeihend und angenehm zu tragen. In jedem Fall sollte sich der Stoff quer mindestens 20 % dehnen und zurückspringen.
+41|Vermeide steife oder dicke Stoffe, bei denen der Wasserfall absteht, und nicht dehnbare Seide oder Baumwolle, die zu diesem Schnitt nicht passt. Mehr Tipps: [den richtigen Stoff wählen](t:fabric) und [dehnbare Stoffe nähen](t:stretch).
+42|Dehnbarer Stich
+43|Nimm einen schmalen Zickzack (Breite 1–1,5, Länge 2,5–3) oder die Overlock mit Jerseynadel und teste zuerst auf einem Reststück.
+44|Dünne Träger
+45|Zuerst Einlage aufbügeln, langsam nähen und mit der Wendenadel wenden. Flach bügeln, die Naht liegt hinten.
+46|Stabilisiere die Öffnung mit Einlagestreifen, damit der Reißverschluss nicht wellt. Lies, [wie du einen Reißverschluss einnähst](t:zip).
+47|Zuerst ansehen: dünne Träger wenden
+48|Beim Wenden der Träger bleiben die meisten hängen, deshalb hilft es, den Schritt vorher einmal zu sehen. In diesem Video von Seamwork (auf Englisch) werden vier Methoden für Spaghettiträger nebeneinander getestet: Wendenadel, Haarklammer, eine in den Schlauch genähte Kordel und eine Methode ganz ohne Wenden. Für diesen Schnitt schneidest du die Träger nach Teil 6 zu, bügelst zuerst die Einlage auf und behältst 1 cm Nahtzugabe; bei sehr rutschigem Stoff wird es mit der Kordel am saubersten. Danach geht es weiter unten beim Schritt Träger weiter.
+49|Nahtzugabe 1 cm, wenn nicht anders angegeben. Nähe mit dehnbarem Stich oder Overlock und bügle zwischendurch leicht mit Bügeltuch.
+50|**Seitennähte Oberteil.** Nähe das Vorderteil an den Seiten an beide Rückenteile.
+51|**Träger.** Falte jeden Träger längs rechts auf rechts, nähe ihn und wende ihn mit der Wendenadel. Flach bügeln.
+52|**Belege.** Versäubere die Unterkanten von Wasserfallbeleg und hinteren Belegen. Stecke die Träger vorne und hinten an die Knipse und prüfe ihre Länge bei einer Anprobe.
+53|**Wasserfall, Armausschnitte und hintere Kante.** Falte den Beleg an der Bruchlinie, nähe die Belege an Armausschnitte und hintere Oberkante, die Träger werden mitgefasst, dann wenden, Zugabe feststeppen und bügeln.
+54|**Hintere Rockmitte.** Nähe die hintere Rocknaht vom Reißverschlussknips bis zum Saum.
+55|**Seitennähte Rock.** Nähe den Vorderrock an den Seiten an den Hinterrock.
+56|**Rock ans Oberteil.** Nähe den Rock an der hohen Taillennaht ans Oberteil, Mitten und Seitennähte liegen aufeinander.
+57|**Reißverschluss.** Nähe den nahtverdeckten Reißverschluss in die hintere Mitte und nähe die Belege darüber am Band fest.
+58|**Saum.** Schlage 2 cm um und steppe mit Zwillingsnadel oder schmalem Zickzack. Lass den Wasserfall fallen und bügle das Kleid zum Schluss ganz sanft.
+60|Bebilderte Schritte, von dünnen Trägern und Wasserfallbeleg bis zu Reißverschluss und Saum
+62|**Der Wasserfall fällt nicht.** Meist ist der Stoff zu steif oder der Bruch wurde zu fest gebügelt. Nimm fließenden Stoff und bügle den Bruch nur leicht, ohne ihn platt zu drücken.
+63|**Rutschende Träger.** Probiere das Oberteil vor dem Beleg an und kürze die Träger bei Bedarf; die hohe Rückenkante hilft nur, wenn sie gut anliegen.
+64|**Welliger Reißverschluss.** Dehnbare Stoffe werden beim Einnähen länger. Bügle zuerst schmale Einlagestreifen auf beide Kanten der Öffnung.
+65|**Glänzende Stellen auf Satin.** Bügle Satin immer von links oder mit Bügeltuch bei niedriger Temperatur.
+66|So kombinierst du ein Slipdress
+67|**Party:** aus Satin in Edelsteinfarben mit Riemchensandalen, Clutch und Goldohrringen, wie unsere smaragdgrüne Version. An kalten Abenden kommt eine Kunstfellstola oder ein langer Mantel dazu.
+68|**Alltag:** aus schwarzem oder bedrucktem Viskosejersey mit schmaler Strickjacke oder kurzer Jacke, oder mit dünnem T-Shirt darunter für einen lässigen Tageslook.
+69|**Sommer:** Du liebst dünne Träger? Unser kostenloses [Spaghettiträger Kleid](p:spaghetti-strap-dress-sewing-pattern) ist eine lange Version für dein nächstes Projekt.
+70|Nach den Pflegehinweisen deines Stoffs auf links im Schonwaschgang waschen, liegend oder am Bügel trocknen, nicht in den Trockner. Bei niedriger Temperatur mit Bügeltuch bügeln.
+71|Für ein Kleid mit etwas mehr Struktur nähst du als Nächstes das kostenlose [Midikleid mit Karree-Ausschnitt](p:square-neck-midi-dress-sewing-pattern).
+72|Ja: 1 cm an jeder Naht und 2 cm Saum am Rock. Die Kante des Wasserfalls hat keine Zugabe, sie ist ein Bruch.
+73|Kann ich das Slipdress aus nicht dehnbarem Satin oder Seide nähen?
+74|Nein. Das Oberteil ist kleiner als der Körper gezeichnet und braucht mindestens 20 % Dehnung. Nimm Stretchsatin, Stretchkrepp oder fließenden Jersey.
+75|Brauche ich ein Futter?
+76|Nein. Der Wasserfall hat einen eigenen Beleg und der Rücken ebenfalls, das Kleid ist also auch ohne Futter sauber verarbeitet. Bei sehr dünnem Stoff trägst du ein Unterkleid.
+77|Es ist ein Projekt für Anfänger mit etwas Übung, mit sechs Teilen und neun Schritten. Am meisten Sorgfalt brauchen die dünnen Träger und der Beleg am Wasserfall.
+78|Ja. Gib am Saum vorne und hinten gleich viel zu oder nimm gleich viel weg und folge der Form der Seitennähte, für ein knielanges Kleid oder eine Maxiversion.
+@nl
+title|Slip dress naaipatroon – Gratis PDF
+slug|slip-dress-naaipatroon
+seot|Slip dress naaipatroon gratis – satijnen jurk, 34–54
+desc|Gratis slip dress naaipatroon: midi-jurk met watervalhals, dunne bandjes, hoge taillenaad en blinde rits achter. PDF in A4 en US Letter, maten 34–54.
+kw|slip dress naaipatroon,satijnen jurk naaipatroon gratis,jurk watervalhals naaipatroon
+exc|Gratis slip dress naaipatroon: een midi-jurk met watervalhals, dunne bandjes, een hoge taillenaad en een blinde rits achter. PDF in A4 en US Letter, maten 34 tot 54.
+cov|Slip dress met|watervalhals
+sub|Dunne bandjes & hoge taillenaad
+obj|van de slip dress
+nom|slip dress
+1|Gratis slip dress naaipatroon als PDF, midi-jurk met watervalhals, dunne bandjes en hoge taillenaad, maten 34 tot 54, SC1051
+2|**Model** Midi slip dress met watervalhals, dunne bandjes en blinde rits achter
+3|**Stof** Stretchsatijn, stretchcrêpe, viscose-, matte of modaltricot (minstens 20 % rek)
+4|Met dit gratis slip dress naaipatroon maak je een soepel vallende midi-jurk met watervalhals aan dunne bandjes, met een hoge naad onder de borst en een smalle rok die langs het lichaam valt. Van stretchsatijn is het een makkelijke feestjurk voor de feestdagen, van viscosetricot de jurk die je de hele zomer pakt.
+5|**1 cm naadtoeslag** bij alle delen inbegrepen · 2 cm zoom · blinde rits van 55 cm · geen figuurnaden, geen voering
+6|Details van de slip dress
+7|De waterval is aan één stuk geknipt met zijn eigen beleg. De halsrand is dus een zachte vouw in plaats van een naad en valt vanzelf in een paar losse plooien. De dunne gekeerde bandjes zitten vast in de belegnaad, en de rand achter zit vrij hoog, zodat ze op hun plek blijven. Onder de borst verbindt een horizontale naad het bovenstuk met een smalle, licht uitlopende midirok die middenachter sluit met een blinde rits.
+8|Gratis slip dress naaipatroon vooraanzicht, smaragdgroene satijnen midi-jurk met watervalhals en dunne bandjes
+9|Technische tekening slip dress naaipatroon, voor met watervalhals, dunne bandjes en hoge taillenaad
+10|**Vooraanzicht.** Een gedrapeerde watervalhals aan dunne bandjes, een aansluitend bovenstuk zonder figuurnaden, een hoge taillenaad en een smalle midirok uit één stuk.
+11|Gratis slip dress naaipatroon achteraanzicht, middennaad met blinde rits en hoge taillenaad
+12|Technische tekening slip dress naaipatroon, achteraanzicht met middennaad en rits
+13|**Achteraanzicht.** Een rechte, vrij hoge rand, een middennaad met blinde rits en dezelfde hoge taillenaad.
+14|Voor zijn de gebogen lijnen onder de hals de plooien van de waterval, geen naden. Het korte verticale streepje erboven toont alleen het naar binnen gevouwen beleg. De horizontale lijn onder de borst is de taillenaad, en de voorrok is één deel zonder middennaad.
+15|Achter is de lange verticale lijn de middennaad. Het kleine dwarsstreepje erop is het einde van de blinde rits; alles daarboven gaat open.
+16|Gedrapeerde watervalhals met aangeknipt beleg, zonder naad aan de rand
+17|Dunne gekeerde bandjes, vastgezet in de belegnaad
+18|Hoge taillenaad onder de borst en een aansluitend bovenstuk zonder figuurnaden
+19|Smalle, licht uitlopende midirok, ongeveer 73 cm vanaf de taillenaad
+20|Blinde rits in de middennaad achter
+21|Getekend met negatieve ruimte voor soepele rekbare stoffen: nauwsluitend en glad
+22|Het is een kort project met maar zes delen en negen stappen, ideaal als feestjurk op het laatste moment. Twee stappen vragen geduld: de dunne bandjes keren en het beleg van de waterval. De tekeningen in de handleiding helpen je door allebei heen.
+23|Kies je maat op borst- en heupomtrek, niet op je confectiemaat. Het bovenstuk is in de breedte ongeveer 8 % kleiner dan het lichaam getekend en rekent op de rek van de stof. Rekt je stof weinig en zit je tussen twee maten, neem dan de grootste. Weet je niet hoe je meet? Zie [lichaamsmaten opnemen](t:mes) en [de juiste maat kiezen](t:size).
+24|Er is geen borstwijdte van de jurk: het bovenstuk is kleiner dan het lichaam en rekt mee. De roklengte is gemeten middenvoor van taillenaad tot zoom; de lengte van de bandjes is het zichtbare deel.
+25|Berekend met alle delen in enkele laag, plus ongeveer 8 %. De ritsopening is ongeveer 51 tot 53 cm, een rits van 55 cm kort je dus in. Koop iets meer voor een print met richting of een stof met vleug.
+26|**Lengte.** Voeg langs de zoom van voor- en achterrok evenveel toe of haal evenveel weg en volg daarbij de zijnaden. Uitgebreide uitleg: [een naaipatroon verlengen of inkorten](t:long).
+27|**Bandjes.** Ze zijn met opzet kort. Speld ze vast en pas het bovenstuk voordat je het beleg naait, en maak dan beide bandjes evenveel korter of langer.
+28|**Hoofdstof:** 1,4 tot 2,2 m soepele rekbare stof met minstens 20 % rek
+29|**Vlieseline:** 0,2 m lichte strijkvlieseline voor tricot
+30|**Rits:** één blinde rits van 55 cm of langer
+31|Polyester garen, jersey- of stretchnaald 70 tot 80, eventueel een tweelingnaald
+32|Voetje voor blinde ritsen en een keernaald of veiligheidsspeld voor de bandjes
+33|**1 Voorpand** (met watervalbeleg): 1× knippen, enkele laag
+34|**2 Voorrok**: 1× knippen, enkele laag
+35|**3 Achterpand**: 2× knippen (in spiegelbeeld)
+36|**4 Achterrok**: 2× knippen (in spiegelbeeld)
+37|**5 Beleg achter**: 2× + 2× uit vlieseline
+38|**6 Bandje**: 2× + 2× uit vlieseline
+39|Stof kiezen voor een slip dress
+40|Een waterval heeft val nodig: de stof moet vanzelf in plooien vallen. Kies voor een feestelijke jurk stretchsatijn of stretchcrêpe met wat elastaan, zoals het smaragdgroene satijn van onze versie. Voor elke dag zijn viscose-, matte of modaltricot zacht, vergevingsgezind en prettig om te dragen. De stof moet in elk geval minstens 20 % in de breedte rekken en terugveren.
+41|Vermijd stugge of dikke stoffen, waardoor de waterval van je lichaam af staat, en niet-rekbare zijde of katoen, die niet bij dit patroon passen. Meer tips: [stof kiezen](t:fabric) en [rekbare stoffen naaien](t:stretch).
+42|Rekbare steek
+43|Gebruik een smalle zigzag (breedte 1–1,5, lengte 2,5–3) of een lockmachine met jerseynaald en test eerst op een restje.
+44|Dunne bandjes
+45|Strijk eerst de vlieseline op, naai langzaam en keer de bandjes met een keernaald. Strijk ze plat met de naad aan de achterkant.
+46|Verstevig de opening met stroken vlieseline, zodat de rits niet golft. Zie [hoe je een rits inzet](t:zip).
+47|Kijk eerst: dunne bandjes keren
+48|Op het keren van de bandjes lopen de meeste mensen bij deze jurk vast, dus het helpt om het vooraf te zien. In deze video van Seamwork (in het Engels) worden vier manieren om spaghettibandjes te maken en te keren naast elkaar getest: een keernaald, een haarspeld, een koord dat je in het buisje naait en een methode zonder keren. Knip de bandjes voor dit patroon met deel 6, strijk eerst de vlieseline op en houd 1 cm naadtoeslag aan; bij heel gladde stof geeft het koord het netste resultaat. Ga daarna verder bij de stap Bandjes hieronder.
+49|Naadtoeslag 1 cm, tenzij anders vermeld. Naai met een rekbare steek of lockmachine en strijk tussendoor licht met een persdoek.
+50|**Zijnaden bovenstuk.** Naai het voorpand aan de zijkanten aan beide achterpanden.
+51|**Bandjes.** Vouw elk bandje in de lengte dubbel met de goede kanten op elkaar, stik en keer het met een keernaald. Strijk plat.
+52|**Beleg.** Werk de onderranden van het watervalbeleg en het beleg achter af. Speld de bandjes voor en achter bij de merktekens en pas het bovenstuk om de lengte te controleren.
+53|**Waterval, armsgaten en rand achter.** Vouw het watervalbeleg op de vouwlijn, naai de belegdelen aan de armsgaten en de bovenrand achter en neem de bandjes mee, keer daarna, stik de toeslag vast en strijk.
+54|**Middenachter van de rok.** Naai de achternaad van de rok van het ritsteken tot de zoom.
+55|**Zijnaden rok.** Naai de voorrok aan de zijkanten aan de achterrok.
+56|**Rok aan bovenstuk.** Naai de rok bij de hoge taillenaad aan het bovenstuk, met middens en zijnaden op elkaar.
+57|**Blinde rits.** Zet de blinde rits in de opening middenachter en naai de belegdelen over de ritsband dicht.
+58|**Zoom.** Sla 2 cm om en stik met een tweelingnaald of smalle zigzag. Laat de waterval vallen en strijk de jurk tot slot heel licht.
+60|Illustraties bij elke stap, van de dunne bandjes en het watervalbeleg tot de blinde rits en de zoom
+62|**Een waterval die niet valt.** Meestal is de stof te stug of is de vouw te hard gestreken. Kies soepele stof en strijk de vouw licht, zonder hem plat te persen.
+63|**Bandjes die afzakken.** Pas het bovenstuk voordat je het beleg naait en kort de bandjes zo nodig in; de hoge achterrand werkt alleen als ze goed aansluiten.
+64|**Golvende rits.** Rekbare stoffen worden langer als je er een rits in naait. Strijk eerst smalle stroken vlieseline langs beide randen van de opening.
+65|**Glimmende plekken op satijn.** Strijk satijn altijd aan de binnenkant of met een persdoek, op lage temperatuur.
+66|Zo combineer je een slip dress
+67|**Feest:** van satijn in een edelsteenkleur met sandalen met hak, een clutch en gouden oorbellen, zoals onze smaragdgroene versie. Op koude avonden draag je er een stola van nepbont of een lange jas bij.
+68|**Elke dag:** van zwarte of bedrukte viscosetricot met een kort vestje of jasje, of met een dun T-shirt eronder voor een ontspannen look overdag.
+69|**Zomer:** gek op dunne bandjes? Onze gratis [jurk met spaghettibandjes](p:spaghetti-strap-dress-sewing-pattern) is een lange versie voor je volgende project.
+70|Was volgens het advies van je stof, binnenstebuiten, op een fijnwasprogramma en droog liggend of op een hanger; niet in de droger. Strijk op lage stand met een persdoek.
+71|Wil je een jurk met wat meer structuur, naai dan hierna de gratis [midi-jurk met vierkante hals](p:square-neck-midi-dress-sewing-pattern).
+72|Ja: 1 cm bij elke naad en 2 cm zoom aan de rok. De rand van de waterval heeft geen toeslag, want dat is een vouw.
+73|Kan ik deze slip dress van niet-rekbaar satijn of zijde maken?
+74|Nee. Het bovenstuk is kleiner dan het lichaam getekend en heeft minstens 20 % rek nodig. Kies stretchsatijn, stretchcrêpe of soepele tricot.
+75|Heb ik een voering nodig?
+76|Nee. De waterval heeft zijn eigen beleg en achter zit ook beleg, dus de jurk is zonder voering netjes afgewerkt. Draag bij heel dunne stof een onderjurk.
+77|Het is een project voor een beginner met wat ervaring, met zes delen en negen stappen. De dunne bandjes en het watervalbeleg vragen de meeste zorg.
+78|Ja. Voeg bij de zoom voor en achter evenveel toe of haal evenveel weg en volg de vorm van de zijnaden, voor een knielange jurk of een maxi.

@@ -826,5 +826,95 @@
 "slug": "pyjama-dames-naaipatroon",
 "date": "2027-01-03T17:40:00"
 }
+},
+"slip-dress-sewing-pattern": {
+"en": 4039,
+"fr": {
+"id": 0,
+"slug": "patron-robe-nuisette",
+"date": "2027-01-04T09:47:00"
+},
+"de": {
+"id": 0,
+"slug": "slipdress-schnittmuster",
+"date": "2027-01-04T15:23:00"
+},
+"nl": {
+"id": 0,
+"slug": "slip-dress-naaipatroon",
+"date": "2027-01-04T17:48:00"
+}
+},
+"double-breasted-coat-sewing-pattern": {
+"en": 4048,
+"fr": {
+"id": 0,
+"slug": "patron-manteau-croise-femme",
+"date": "2027-01-05T10:07:00"
+},
+"de": {
+"id": 0,
+"slug": "zweireihiger-mantel-schnittmuster",
+"date": "2027-01-05T13:07:00"
+},
+"nl": {
+"id": 0,
+"slug": "double-breasted-jas-naaipatroon",
+"date": "2027-01-05T18:22:00"
+}
+},
+"long-sleeve-maxi-dress-sewing-pattern": {
+"en": 4057,
+"fr": {
+"id": 0,
+"slug": "patron-robe-longue-manches-longues",
+"date": "2027-01-06T11:34:00"
+},
+"de": {
+"id": 0,
+"slug": "maxikleid-lange-aermel-schnittmuster",
+"date": "2027-01-06T13:52:00"
+},
+"nl": {
+"id": 0,
+"slug": "maxi-jurk-lange-mouwen-naaipatroon",
+"date": "2027-01-06T19:35:00"
+}
+},
+"cropped-hoodie-sewing-pattern": {
+"en": 4066,
+"fr": {
+"id": 0,
+"slug": "patron-sweat-a-capuche-femme",
+"date": "2027-01-07T10:16:00"
+},
+"de": {
+"id": 0,
+"slug": "cropped-hoodie-schnittmuster",
+"date": "2027-01-07T15:46:00"
+},
+"nl": {
+"id": 0,
+"slug": "korte-hoodie-met-rits-naaipatroon",
+"date": "2027-01-07T19:32:00"
+}
+},
+"straight-leg-pants-sewing-pattern": {
+"en": 4075,
+"fr": {
+"id": 0,
+"slug": "patron-pantalon-droit-femme",
+"date": "2027-01-08T10:25:00"
+},
+"de": {
+"id": 0,
+"slug": "gerade-damenhose-schnittmuster",
+"date": "2027-01-08T14:28:00"
+},
+"nl": {
+"id": 0,
+"slug": "rechte-broek-dames-naaipatroon",
+"date": "2027-01-08T19:51:00"
+}
 }
 }
