@@ -1006,5 +1006,77 @@
 "slug": "empire-jurk-naaipatroon",
 "date": "2027-01-13T18:21:00"
 }
+},
+"kids-bomber-jacket-sewing-pattern": {
+"en": 4159,
+"fr": {
+"id": 0,
+"slug": "patron-bomber-enfant",
+"date": "2027-01-14T10:29:00"
+},
+"de": {
+"id": 0,
+"slug": "bomberjacke-kinder-schnittmuster",
+"date": "2027-01-14T13:07:00"
+},
+"nl": {
+"id": 0,
+"slug": "bomberjack-kind-naaipatroon",
+"date": "2027-01-14T17:38:00"
+}
+},
+"trench-coat-sewing-pattern": {
+"en": 4168,
+"fr": {
+"id": 0,
+"slug": "patron-trench-femme",
+"date": "2027-01-15T09:28:00"
+},
+"de": {
+"id": 0,
+"slug": "trenchcoat-damen-schnittmuster",
+"date": "2027-01-15T14:19:00"
+},
+"nl": {
+"id": 0,
+"slug": "trenchcoat-dames-naaipatroon",
+"date": "2027-01-15T18:28:00"
+}
+},
+"stand-collar-coat-sewing-pattern": {
+"en": 4177,
+"fr": {
+"id": 0,
+"slug": "patron-manteau-col-montant-femme",
+"date": "2027-01-16T11:55:00"
+},
+"de": {
+"id": 0,
+"slug": "mantel-stehkragen-schnittmuster",
+"date": "2027-01-16T13:21:00"
+},
+"nl": {
+"id": 0,
+"slug": "jas-opstaande-kraag-naaipatroon",
+"date": "2027-01-16T18:17:00"
+}
+},
+"midi-shirt-dress-sewing-pattern": {
+"en": 4186,
+"fr": {
+"id": 0,
+"slug": "patron-robe-chemise-midi",
+"date": "2027-01-17T09:44:00"
+},
+"de": {
+"id": 0,
+"slug": "hemdblusenkleid-midi-schnittmuster",
+"date": "2027-01-17T14:24:00"
+},
+"nl": {
+"id": 0,
+"slug": "midi-blousejurk-naaipatroon",
+"date": "2027-01-17T19:09:00"
+}
 }
 }
