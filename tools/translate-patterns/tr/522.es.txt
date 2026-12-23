@@ -1,0 +1,87 @@
+t|Patrón de pantalón recto con cordón
+la|el pantalón recto con cordón
+desc|Patrón de pantalón recto con cordón para mujer gratis: goma en la cintura, bolsillos en diagonal y pierna recta relajada. PDF, tallas 36 a 56.
+kw|patrón pantalón con goma,patrón pantalón cordón mujer,patrón pantalón cómodo mujer
+cov|Pantalón recto|con cordón
+sub|Goma en la cintura y bolsillos
+1|Patrón gratis de pantalón recto con cordón en PDF, SC1024, con instrucciones paso a paso, tallas XXS a 4XL
+2|**Prenda** Pantalón recto con goma y cordón
+4|**Tela** Puntos o tejidos planos elásticos
+5|Este pantalón recto con cordón es el que coges todos los fines de semana: pierna recta relajada, dos bolsillos delanteros en diagonal lo bastante hondos para el móvil y una cinturilla suave con goma y un cordón que se ata delante. Sin cremallera, sin botones, sin pinzas, solo comodidad que sigue quedando arreglada.
+8|Este patrón gratis de pantalón con cordón está trazado para telas con elasticidad, como el punto roma, el French terry o un seersucker de vichy elástico como el de nuestras fotos. La parte trasera es sencilla y la cinturilla se cose de una vez, así que es un proyecto rápido y agradecido para principiantes con práctica. Practicarás bolsillos en diagonal con vista, una jareta con goma y dos ojales metálicos pequeños para el cordón.
+9|Patrón gratis de pantalón recto con cordón, vista delantera de un pantalón de vichy beis y negro con goma en la cintura y cordón
+10|Dibujo técnico del patrón de pantalón recto con cordón, delantero con cordón en la cintura y bolsillos en diagonal
+11|**Vista delantera.** Una cinturilla con goma y un cordón que sale por dos ojales en el centro, bolsillos en diagonal en la cadera y una pierna recta relajada.
+12|Patrón gratis de pantalón recto con cordón, vista trasera de un pantalón de vichy con goma en la cintura, bolsillo ribeteado y corte relajado
+13|Dibujo técnico del pantalón recto con cordón, trasero con cinturilla de goma
+14|**Vista trasera.** La goma frunce por igual toda la espalda, un solo bolsillo ribeteado en diagonal va en un lado de la cadera y la pierna recta cae en una línea hasta el tobillo.
+15|El dibujo técnico muestra qué pocos pasos necesita este pantalón. En el **delantero**, la banda de arriba es la cinturilla, fruncida por la goma de dentro, y los dos círculos pequeños del centro son los ojales para el cordón. Las líneas diagonales cortas de la cadera son las aberturas de los bolsillos, y la línea de cada pierna es el lateral, así las piernas caen rectas sin rayas ni pinzas.
+16|**Detrás** se ven la misma cinturilla fruncida y las piernas rectas, con la costura del tiro en el medio y un bolsillo ribeteado en diagonal en la cadera. El resto es liso, lo que hace rápida la costura y cómodo el ajuste al sentarte. Un seersucker de vichy como el nuestro da un pantalón fresco de verano; un punto roma o un French terry lo hace más suave y cercano a un pantalón de estar por casa.
+17|Pierna recta relajada, de largo completo
+18|Dos bolsillos delanteros en diagonal con vista de tela dentro de la abertura
+19|Cinturilla separada con goma de 3,3 cm, cosida en un solo paso
+20|Cordón que sale por dos ojales en el centro delantero
+21|Trasero sencillo sin pinzas ni cierre: se mete y listo
+22|El patrón está trazado para una estatura de 168 cm. Queda ceñido en la cadera: la cadera terminada es algo más pequeña que la tuya, y la elasticidad de la tela hace el resto. Por eso la tela debe estirar al menos un 20 % a lo ancho, para que la cinturilla pase por la cadera.
+23|Trazado para una estatura de 168 cm. Elige la talla por la cadera en la tabla de abajo. Si tu tela estira menos de un 20 % a lo ancho, sube una talla. ¿Dudas? Lee [cómo elegir tu talla](t:size).
+26|Cadera, muslo, rodilla y bajo de la pierna son contornos completos del pantalón terminado. El tiro y el largo lateral se miden sin la cinturilla, que añade 3,3 cm.
+27|Tela, goma y cordón
+29|Cordón
+30|Cantidades estimadas colocando las piezas reales de cada talla, más un 8 % por encogimiento y para enderezar la tela. Añade algo más con telas con pelo o para casar cuadros. El largo de la goma también está impreso en la pieza de la cinturilla; el cordón se corta en dos mitades iguales.
+31|**Largo.** Guía completa: [cómo alargar o acortar un patrón](t:long). En resumen: añade o quita largo en el bajo, o corta las piernas en horizontal entre el piquete de la rodilla y el bajo, separa o superpón por igual y corrige los laterales y la entrepierna.
+32|**Comodidad en la cintura.** La goma se pasa antes de cerrar la abertura, así que puedes probarte el pantalón y acortarla o alargarla hasta que quede a tu gusto.
+33|**Tela principal:** 1,4 a 1,9 m de 150 cm de ancho, o 2,4 a 2,5 m de 115 cm, según la talla: punto roma, French terry, doble punto, jersey grueso o un tejido plano con elastano (mira la tabla de telas de abajo)
+34|**Fondos de bolsillo:** 0,3 m de batista de algodón, popelina o jersey ligero
+35|Goma de 3,3 cm de ancho, de 53 a 91 cm de largo según la talla
+36|Cordón de 5 a 8 mm, de 91 a 111 cm de largo
+37|2 ojales metálicos de 7 mm con su herramienta, o 2 ojales pequeños cosidos
+38|Un trozo pequeño de termoadhesiva ligera, de 15 × 10 cm
+39|Hilo de poliéster, una aguja para punto o stretch y un imperdible o pasacintas
+42|**3 Cinturilla**, tela principal: cortar 1, en una sola capa, con la tela abierta
+47|Dobla la tela orillo con orillo para que la mayor elasticidad rodee el cuerpo. La cinturilla está dibujada entera: córtala en una sola capa, con la elasticidad a lo largo. En la talla 56 viene en dos piezas (delantera y trasera), así que las siguientes suben un número.
+49|Para un pantalón de diario, el punto roma es la opción más fácil: es estable, no se enrolla y mantiene la pierna recta. El French terry da la versión más cómoda para viajes y días en casa, y un jersey grueso o un interlock, un pantalón más suave y con caída. Si prefieres el aspecto de un tejido plano, elige uno con elastano, como el seersucker de vichy elástico de nuestras fotos o un lino con viscosa elástico.
+50|Haz la prueba de elasticidad antes de comprar: dobla la tela en 10 cm y tira con suavidad a lo ancho. Debe llegar al menos a 12 cm y volver. Para los fondos de bolsillo, una batista o una popelina ligera mantiene liso el delantero; lava todo antes como vayas a lavar el pantalón.
+51|Elige por la cadera: el pantalón es ceñido ahí y se relaja en la pierna. Pruébatelo después de los laterales y comprueba el largo antes de la cinturilla.
+52|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Puntos de peso medio con buena recuperación (roma, French terry, doble punto) o tejidos planos con elastano. Evita los tejidos sin elasticidad.
+53|¿Coses punto por primera vez? Lee [cómo coser telas elásticas](t:stretch). Usa una aguja para punto o stretch y zigzag estrecho o puntada elástica. Prueba antes en un retal una costura, la entretela y un ojal.
+55|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho con puntada elástica o zigzag estrecho (ancho 0,5 a 1, largo 2,5 a 3) y remata los bordes con remalladora o zigzag.
+56|**Bolsillos en diagonal.** Cose el borde diagonal del fondo pequeño (6) al borde del bolsillo del delantero (1), derecho con derecho. Pespuntea el forro por dentro a unos 3 mm de la costura, vuélvelo, plancha y pespuntea la abertura a 6 mm del borde. Cose con zigzag la vista del bolsillo (4) sobre el fondo grande (5), colócalo bajo el delantero para que la vista asome por la abertura haciendo coincidir las marcas, y une los dos fondos por la curva. Hilvana el bolsillo al delantero en la cintura y el lateral. Repite en el otro.
+57|**Entrepiernas.** Une cada delantero a un trasero (2) por el interior de la pierna haciendo coincidir los piquetes de la rodilla. Cose del tiro al bajo, remata y plancha hacia atrás.
+58|**Tiro.** Vuelve una pierna del derecho y métela en la otra, derecho con derecho, haciendo coincidir las entrepiernas y los piquetes. Cose de la cintura trasera a la delantera, refuerza la curva con una segunda costura a 6 mm, recorta y remata.
+59|**Laterales.** Sujeta los bordes haciendo coincidir los piquetes y la esquina del bolsillo, y comprueba que el fondo queda plano. Cose de la cintura al bajo, remata y plancha hacia atrás. Pruébate el pantalón y comprueba el largo.
+60|**Ojales.** Pega la entretela (7) por el revés de la cinturilla (3) sobre las marcas del centro delantero. Coloca los dos ojales metálicos de 7 mm por el derecho, o cose dos ojales verticales pequeños de 1 cm de largo.
+61|**Anillo de la cinturilla.** Une los extremos cortos para formar un anillo, dejando una abertura de 4 cm en la mitad sin ojales para meter la goma. Abre la costura con la plancha, dobla el anillo por la mitad por su línea, revés con revés, e hilvana los bordes.
+62|**Coloca la cinturilla.** Ponla sobre el pantalón, derecho con derecho, con la capa de los ojales contra el pantalón. Haz coincidir el centro delantero, el trasero y las marcas laterales, con la costura de la cinturilla en el lado izquierdo. Cose, repasa a 6 mm dentro del margen, recorta, remata y plancha hacia el pantalón.
+63|**Goma.** Corta la de tu talla y pásala por la abertura alrededor de toda la jareta con un imperdible, manteniéndola plana. Solapa los extremos 2 cm, pruébate el pantalón, ajusta y une con un zigzag firme.
+64|**Cierra la abertura.** Deja que la goma entre y cierra con puntada invisible. Reparte el fruncido por igual y pespuntea en la costura del centro trasero a través de todas las capas para que la goma no se gire.
+65|**Cordón.** Córtalo en dos mitades y haz un nudo en un extremo de cada una. Mete el extremo libre de una por el ojal derecho y llévalo por la jareta, sobre la goma, hasta el lateral derecho; repite en el izquierdo. Refuerza la cinturilla en cada lateral cogiendo el extremo del cordón.
+66|**Bajo.** Dobla 2 cm y plancha. Cose por el revés con zigzag, o por el derecho con aguja doble stretch a 1,5 cm del doblez. En un tejido plano elástico, dobla 1 cm y otro más para un dobladillo doble y cose junto al doblez interior.
+68|Dibujos ilustrados de cada paso, de los bolsillos en diagonal a la cinturilla con cordón
+69|Tablas de tallas, medidas de la prenda terminada y cantidades de tela, goma y cordón por talla
+72|**No estires la abertura del bolsillo.** El borde diagonal va al bies y cede con facilidad: trátalo con cuidado y pespuntea sin tirar para que el bolsillo no se abra.
+73|**Los ojales, antes del anillo.** Colócalos con la cinturilla aún en plano. Una vez cerrada y cosida es mucho más difícil llegar.
+74|**¿La goma se gira al lavar?** El pespunte en la costura del centro trasero y los refuerzos laterales lo mantienen todo en su sitio. Añade otro en el centro delantero, entre los ojales, si quieres.
+75|**Cuadros que casan.** Con vichy o rayas, alinea las piezas en el mismo cuadro a la altura de los piquetes de cadera y rodilla antes de cortar, y compra algo más de tela.
+77|**A diario:** con un top ceñido y zapatillas blancas, como nuestro [patrón de camiseta de manga larga](p:long-sleeve-tee-sewing-pattern) en un canalé liso.
+78|**Oficina relajada:** con una [camisa](p:button-up-shirt-sewing-pattern) por dentro y mocasines.
+79|**Viajes y casa:** en French terry con una sudadera corta.
+80|**Más pantalones para coser:** para uno con más volumen, prueba nuestro [patrón de pantalón ancho](p:wide-leg-pants-sewing-pattern).
+81|Lava del revés a 30 °C en programa suave. Seca en plano o en secadora suave. Plancha con un paño y no pongas la plancha directamente sobre los ojales metálicos.
+82|**¿Prefieres una pierna más ancha?** Prueba nuestro [patrón de pantalón ancho](p:wide-leg-pants-sewing-pattern) gratis: un pantalón de punto fácil con goma en la cintura y lazada delante.
+83|**Más pantalones gratis:** para uno de sastre, prueba nuestro [patrón de pantalón acampanado](p:flare-pants-sewing-pattern), de tiro alto con bolsillos ribeteados y bragueta.
+84|**Más pantalones con goma gratis:** para una pierna curva que se estrecha en el tobillo, prueba nuestro [patrón de pantalón barrel](p:barrel-pants-sewing-pattern).
+85|**Más conjuntos gratis:** ¿quieres pantalón y camiseta a juego para estar en casa? Prueba nuestro [patrón de pijama](p:pajama-set-sewing-pattern).
+86|Sí: 1 cm en todas las costuras y 2 cm de dobladillo en las piernas.
+88|Elige por la cadera. Entre dos tallas, sigue la cadera, y si tu tela estira menos de un 20 % a lo ancho, sube una.
+89|Solo un tejido con elastano que estire al menos un 20 % a lo ancho, como un seersucker o un lino con viscosa elásticos. Uno sin elasticidad no pasa por la cadera.
+90|De 1,4 a 1,9 m de tela de 150 cm de ancho, o 2,4 a 2,5 m de 115 cm, más 0,3 m de forro para los fondos de bolsillo. Mira la tabla de telas de arriba.
+91|No tengo herramienta para ojales metálicos. ¿Qué hago?
+92|Cose en su lugar dos ojales verticales pequeños, de 1 cm de largo, sobre las marcas. Recuerda poner antes entretela en esa zona de la cinturilla.
+93|Sí. Un zigzag estrecho o la puntada elástica de tu máquina sirve para todas las costuras, con una aguja para punto o stretch.
+95|Sí, para principiantes con práctica. Los bolsillos en diagonal y la cinturilla con goma y cordón piden algo de cuidado, y todo lo demás son costuras rectas.
+96|¿Qué largo de goma corto?
+97|Empieza con tu cintura menos unos 5 a 8 cm, sujétala alrededor con un alfiler y ajústala antes de coser los extremos. Una goma de punto firme del ancho indicado en el patrón mantiene plana la jareta.
+98|¿Puedo prescindir del bolsillo ribeteado trasero?
+99|Sí. Es un detalle pequeño, así que puedes dejarlo fuera para ir más rápido: no cortes las piezas del ribete y cose el trasero liso. El ajuste no cambia.
+100|¿Tengo que usar el cordón?
+101|No. Con goma en todo el contorno, el pantalón se sujeta solo. Deja fuera los ojales y el cordón, o cose delante un lazo corto decorativo.

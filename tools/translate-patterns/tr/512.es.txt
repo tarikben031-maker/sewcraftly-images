@@ -1,0 +1,77 @@
+t|Patrón de camiseta de manga larga para mujer
+la|la camiseta de manga larga
+desc|Patrón de camiseta de manga larga para mujer gratis: camiseta ceñida de punto con cuello redondo ribeteado, solo 4 piezas. PDF, tallas 36 a 56.
+kw|patrón camiseta manga larga,patrón camiseta mujer,patrón camiseta mujer gratis
+cov|Camiseta mujer|manga larga
+sub|Corte ceñido y cuello redondo
+1|Patrón gratis de camiseta ceñida de manga larga para mujer en PDF, SC1023, con instrucciones paso a paso, tallas XXS a 4XL
+2|**Prenda** Camiseta de punto ceñida de manga larga
+4|**Tela** Punto elástico (jersey, canalé, interlock)
+5|**Piezas** 4
+6|La camiseta ceñida de manga larga es el básico que acabas llevando siempre: pegada al cuerpo, lisa en el pecho, con la cintura suavemente marcada, un cuello redondo ribeteado y limpio y mangas largas completas. Funciona sola con vaqueros, por dentro de una falda, o como capa calentita bajo un pichi o una camisa abierta.
+7|**Margen de costura de 1 cm · dobladillo de 2 cm incluido · el escote no lleva margen (el ribete lo envuelve)**
+9|Este patrón gratis de camiseta de manga larga está trazado para puntos elásticos con un poco de holgura negativa, así que abraza sin tirar. Con solo cuatro piezas (delantero, espalda, manga y ribete del cuello) se cose rápido, y es un gran primer proyecto de punto: practicarás un ribete, mangas cosidas en plano y un bajo con aguja doble. Puedes coserla en la remalladora o en una máquina normal con zigzag estrecho.
+10|Patrón gratis de camiseta de manga larga para mujer, vista delantera de una camiseta negra ceñida con cuello ribeteado y pantalón crema
+11|Dibujo técnico del patrón de camiseta de manga larga, delantero con cuello ribeteado
+12|**Vista delantera.** Un cuello redondo rematado con un ribete estrecho de punto, mangas largas ajustadas y un corte ceñido hasta la cadera.
+13|Patrón gratis de camiseta de manga larga para mujer, vista trasera de una camiseta negra ceñida con espalda lisa
+14|Dibujo técnico de la camiseta de manga larga, espalda lisa y mangas largas
+15|**Vista trasera.** Una espalda lisa sin costuras ni pinzas, un escote algo más alto que el delantero y las mismas mangas largas ajustadas.
+16|Es uno de los dibujos más sencillos de la web, y de eso se trata. En el **delantero**, la doble línea del cuello es el ribete, y los lados se curvan con suavidad en la cintura, lo que muestra el ajuste ceñido que da la holgura negativa. Las líneas de la muñeca y del bajo son dobladillos con aguja doble, así que no hay puños ni tiras que coser.
+17|En la **espalda** no hay pinzas ni costura central: es una sola pieza, y el escote queda un poco más alto que el delantero. Como el ajuste viene solo de la elasticidad de la tela, lo que más cuenta es el punto que elijas. Un jersey de algodón con elastano como el nuestro conserva la forma, un canalé abraza aún más el cuerpo, y un jersey de viscosa cae con suavidad pero pide una mano más ligera al coser.
+18|Corte ceñido con ligera holgura negativa, trazado para puntos con al menos 30 % de elasticidad
+19|Cuello redondo rematado con ribete cerrado de 1 cm y pespunte
+20|Mangas largas ajustadas y montadas, cosidas en plano antes de los laterales
+21|Laterales suavemente curvos para marcar la cintura, algo más larga detrás
+22|Bajos del cuerpo y de las mangas doblados 2 cm y cosidos con aguja doble o zigzag
+23|El patrón está trazado para una estatura de 168 cm. El pecho terminado es 1 a 2 cm menor que el tuyo: esa holgura negativa da el ajuste liso y ceñido, así que el punto que elijas importa. Lee una vez el paso del ribete antes de empezar: es lo único que pide un poco de cuidado.
+24|Trazado para una estatura de 168 cm. Elige la talla por el pecho en la tabla de abajo. Entre dos tallas, coge la mayor para un ajuste más suave o si tu punto estira poco. ¿Dudas? Lee [cómo elegir tu talla](t:size).
+26|Pecho, cintura y ancho del bajo son contornos completos de la camiseta terminada. El pecho es algo menor que el del cuerpo: esa holgura negativa da el ajuste ceñido. El largo se mide en el centro de la espalda, del escote al bajo.
+28|Estimado colocando las piezas de todas las tallas en el ancho de la tela, más un 8 % por encogimiento y para enderezarla, redondeado hacia arriba. Añade algo más con rayas o estampados de una dirección, y lava antes el punto como vayas a lavar la camiseta: suele encoger a lo largo.
+29|**Largo.** Guía completa: [cómo alargar o acortar un patrón](t:long). En resumen: alarga o acorta lo mismo el delantero y la espalda entre el piquete de la cintura y el bajo, y la manga entre el codo y el bajo, con los lados suaves.
+30|**Elasticidad de la tela.** Tu punto debe estirar al menos un 30 % a lo ancho: 10 cm de tela deben llegar a 13 cm y volver. Con un punto más firme, sube una talla; con un canalé muy elástico, quédate en la tuya o baja una.
+31|**Tela principal:** 1,2 a 1,5 m de punto elástico de 150 cm de ancho, o 1,4 a 1,7 m de 115 cm, según la talla: jersey de algodón con elastano, de viscosa, modal o bambú, canalé fino o interlock (mira la tabla de telas de abajo)
+32|Hilo de poliéster a juego (2 carretes para una aguja doble, o 3 a 4 conos para la remalladora)
+33|Una aguja para punto o stretch, de 75 a 90, y una aguja doble stretch de 4 mm opcional para los bajos
+34|Opcional: cinta termoadhesiva de 1 cm o goma transparente para estabilizar los hombros
+35|Alfileres para punto o pinzas de costura, y tiza o un rotulador lavable
+39|**4 Ribete del cuello**, tela principal: cortar 1, con el largo a lo ancho de la tela (el sentido de mayor elasticidad)
+40|El delantero y la espalda están impresos enteros, con la línea del centro marcada: córtalos en una sola capa, no al doblez, con la flecha del hilo paralela a las columnas del punto. No hacen falta forro ni entretela.
+42|Un jersey de algodón con un 5 % de elastano es la opción clásica: estable, fácil de cortar y coser, y conserva la forma después de lavar. Los de viscosa, modal y bambú son más suaves y con más caída, perfectos para una camiseta sedosa sobre la piel, pero algo más resbaladizos de manejar. Un canalé fino o un interlock da un aire más liso y deportivo, y un canalé en un color liso, como el negro de nuestras fotos, una camiseta que llevarás con todo.
+43|Comprueba la elasticidad antes de comprar: dobla la tela en 10 cm y tira con suavidad a lo ancho. Debe llegar al menos a 13 cm y volver sin quedarse dada de sí. Cose con una aguja para punto o stretch de 75 a 90 e hilo de poliéster, que cede un poco.
+44|Elige por el pecho: la camiseta es ceñida, con ligera holgura negativa. Pruébatela después de los laterales y entra o saca un poco si hace falta.
+45|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Puntos ligeros o medios (160 a 240 g/m²) con buena recuperación: jersey de algodón con elastano, de viscosa o modal, canalé fino o interlock. Los tejidos planos no sirven.
+46|¿Coses punto por primera vez? Lee [cómo coser telas elásticas](t:stretch). Usa una aguja para punto o stretch y deja que la máquina arrastre la tela sin tirar. Prueba antes en un retal la puntada y el bajo con aguja doble.
+48|Margen de costura de 1 cm salvo que se indique otra cosa. Cose el punto con remalladora, o con zigzag estrecho (ancho 0,5 a 1 mm, largo 2,5 mm) o puntada elástica, y remata luego los bordes juntos. Plancha cada costura sobre la marcha, levantando la plancha en vez de arrastrarla.
+49|**Prepara.** Corta los piquetes (solo 2 a 3 mm) y marca los del centro delantero, el trasero y el hombro y la línea FOLD en el ribete (4). Opcional: pega una tira de cinta, o coloca goma transparente, en la línea de los hombros de la espalda (2), por el revés, para que no se estiren.
+50|**Hombros.** Une el delantero (1) y la espalda (2) por los hombros, derecho con derecho, haciendo coincidir los bordes del escote y de la sisa. Cose a 1 cm y plancha los márgenes hacia atrás.
+51|**Prepara el ribete.** Une los dos extremos cortos, derecho con derecho, a 1 cm del borde, para formar un anillo, y abre la costura con la plancha. Por el revés, dobla 1 cm los dos bordes largos por las líneas de costura y luego plancha el ribete por la mitad por la línea FOLD. Desdóblalo: las marcas son tu guía.
+52|**Cose el ribete.** Abre un borde largo y colócalo derecho con derecho sobre la camiseta, borde con borde en el escote. Pon la costura del ribete en un hombro, el piquete del hombro en el otro, y los del centro en los centros delantero y trasero. Sujeta con alfileres en esos puntos. Cose por la marca, a 1 cm del borde, con zigzag estrecho o puntada elástica, estirando un poco el ribete entre los alfileres para que quede plano, pero nunca el escote.
+53|**Envuelve y pespuntea el ribete.** Dóblalo sobre el borde hacia el revés por la línea FOLD, con el segundo borde planchado hacia dentro para que tape justo la primera costura. Sujeta por el derecho y pespuntea junto al borde del ribete (o en la costura), cogiéndolo por debajo. Plancha con vapor sin estirar el escote.
+54|**Mangas en plano.** Sujeta la copa (3) a la sisa, derecho con derecho: el piquete sencillo delante, el doble detrás y el superior en el hombro. Sujeta los extremos y embebe la copa por igual entre ellos. Cose a 1 cm con la manga arriba y plancha los márgenes hacia la manga. Repite con la segunda, comprobando que es el espejo de la primera.
+55|**Laterales y mangas.** Une el delantero y la espalda por los lados, derecho con derecho, haciendo coincidir los piquetes de la cintura, y luego los bordes de la manga, con las axilas bien alineadas. Cose en una sola costura continua del bajo de la manga, por la axila, hasta el bajo del cuerpo. Plancha los márgenes hacia atrás y pruébate la camiseta.
+56|**Bajos de las mangas y del cuerpo.** Remata los bordes si quieres (el punto apenas se deshilacha). Dobla 2 cm en las mangas por la línea del bajo y en el cuerpo, y sujeta o hilvana. Cose por el revés con zigzag junto al borde, o por el derecho con aguja doble stretch a 1,5 cm del doblez. Cose los bajos de las mangas en el brazo libre de la máquina y no tires de la tela, o el bajo hará ondas. Dale a la camiseta un último planchado con vapor.
+58|Dibujos ilustrados de cada paso, del ribete del cuello al bajo con aguja doble
+63|**Estira el ribete, no el escote.** El escote no lleva margen, así que si se estira al coser, se abre. Sujeta en las cuatro marcas y deja que solo el ribete estire un poco entre ellas.
+64|**Un bajo con ondas viene de tirar.** Alarga un poco la puntada, usa un prensatelas de doble arrastre si tienes y deja que los dientes muevan la tela. Un poco de vapor recoge las ondas pequeñas.
+65|**¿La aguja doble hace túnel?** Si se forma un relieve entre las dos filas, afloja un poco la tensión de la aguja o pon debajo del bajo una tira de estabilizador que se rasga o cinta soluble.
+66|**Las puntadas saltadas** casi siempre significan una aguja equivocada: pon una nueva para punto o stretch.
+68|**A diario:** en canalé negro o blanco, por dentro de un pantalón de tiro alto como nuestro [patrón de pantalón ancho](p:wide-leg-pants-sewing-pattern).
+69|**Por capas:** bajo un pichi, un vestido lencero o una [camisa](p:button-up-shirt-sewing-pattern) abierta.
+70|**Fin de semana:** con vaqueros, de rayas o en un jersey suave de viscosa.
+71|**Más tops para coser:** prueba nuestro [patrón de camisa con corte princesa](p:princess-seam-shirt-sewing-pattern) para una versión en tejido plano con el mismo ajuste.
+72|Lava del revés a 30 °C en programa suave, o según la etiqueta de tu tela. Seca en plano o en percha para conservar la forma y evita la secadora caliente, que encoge el punto. Plancha a temperatura baja o media sin estirar el escote.
+73|**Más camisetas gratis:** ¿coses también para él? Nuestro [patrón de camiseta para hombre](p:mens-t-shirt-sewing-pattern) es una camiseta de cuello redondo con tira y puños de canalé, en tallas de hombre XS a 2XL.
+74|**Más tops gratis:** para una capa calentita, prueba nuestro [patrón de sudadera corta con capucha](p:cropped-hoodie-sewing-pattern).
+75|Sí: 1 cm en todas las costuras y 2 cm de dobladillo en el cuerpo y las mangas. El escote no lleva margen, porque el ribete envuelve el borde.
+77|Elige por el pecho en la tabla de medidas del cuerpo. La camiseta lleva una ligera holgura negativa, así que entre dos tallas coge la mayor para un ajuste más suave o si tu punto estira poco.
+79|Un punto elástico ligero o medio con al menos 30 % de elasticidad a lo ancho y buena recuperación: jersey de algodón con elastano, de viscosa, modal o bambú, canalé fino o interlock. Los tejidos planos no sirven.
+80|De 1,2 a 1,5 m de punto de 150 cm de ancho, o 1,4 a 1,7 m de 115 cm, según la talla. Mira la tabla de telas de arriba.
+81|Sí. Usa un zigzag estrecho (ancho 0,5 a 1 mm, largo 2,5 mm) o la puntada elástica de tu máquina con una aguja para punto, y cose el bajo con zigzag o aguja doble stretch.
+83|El patrón está trazado para 168 cm. Cambia el delantero y la espalda entre el piquete de la cintura y el bajo, y la manga entre el codo y el bajo.
+85|Sí, es un gran primer proyecto de punto para principiantes con práctica: cuatro piezas, mangas cosidas en plano y un solo paso, el ribete del cuello, que pide un poco de cuidado.
+86|¿Cuánta elasticidad necesita mi tela?
+87|Elige un punto con al menos un 30 % de elasticidad a lo ancho y buena recuperación. Estira 10 cm de tela a lo ancho: si llega a 13 cm con facilidad y vuelve, funcionará.
+89|Sí. Corta la manga al largo que quieras más el dobladillo y deja la copa como está. El cuerpo y el escote no cambian.
+90|¿Por qué mi cuello hace ondas?
+91|El ribete se estiró demasiado poco. Córtalo algo más corto que el escote, estíralo por igual al coser y plánchalo después con vapor para que quede plano.

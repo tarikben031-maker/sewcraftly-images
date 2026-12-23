@@ -1,0 +1,79 @@
+t|Patrón de vestido midi con escote cuadrado
+la|el vestido midi con escote cuadrado
+desc|Patrón de vestido midi con escote cuadrado gratis: vestido de punto entallado con manga corta abullonada, falda fruncida y bolsillos. PDF, 36 a 56.
+kw|patrón vestido escote cuadrado,patrón vestido midi,patrón vestido manga abullonada
+cov|Vestido midi|escote cuadrado
+sub|Manga abullonada y bolsillos
+1|Patrón gratis de vestido midi con escote cuadrado y manga abullonada en PDF, SC1025, con instrucciones paso a paso, tallas XXS a 4XL
+2|**Prenda** Vestido midi con escote cuadrado y manga abullonada
+5|Este vestido midi con escote cuadrado es el que querrás llevar toda la primavera y el verano: un cuerpo entallado con escote cuadrado limpio, mangas cortas abullonadas fruncidas en la copa y una falda suavemente fruncida que cae hasta media pantorrilla. Los bolsillos se esconden en los laterales y una cremallera invisible cierra la espalda.
+6|**Margen de costura de 1 cm · dobladillo de 3 cm en la falda y 2 cm en las mangas incluido**
+8|Este patrón gratis de vestido con escote cuadrado está trazado para puntos estables con elasticidad moderada, como el roma, el crepé de punto o un jersey de viscosa con más peso. El punto mantiene el cuerpo ceñido y cómodo sin ajustes complicados. Por el camino practicarás pinzas laterales de pecho, una copa de manga fruncida, bolsillos en la costura, una cremallera invisible que cruza la cintura y una vista de escote con esquinas nítidas. Un cuadro vichy, como el de nuestras fotos, le da un aire fresco de pícnic.
+9|Patrón gratis de vestido midi con escote cuadrado, vista delantera de un vestido de vichy azul con manga abullonada, cuerpo entallado y falda fruncida
+10|Dibujo técnico del patrón de vestido midi con escote cuadrado, delantero con manga abullonada y falda fruncida
+11|**Vista delantera.** Escote cuadrado, mangas cortas abullonadas, un cuerpo entallado con pinzas laterales de pecho y una falda fruncida que cae hasta media pantorrilla.
+12|Patrón gratis de vestido midi con escote cuadrado, vista trasera de un vestido de vichy azul con escote cuadrado, cremallera invisible y falda fruncida
+13|Dibujo técnico del vestido midi con escote cuadrado, espalda con cremallera central y costura en la cintura
+14|**Vista trasera.** Un escote cuadrado más alto, una cremallera invisible que baja del cuello y cruza la cintura, y el mismo fruncido suave por toda la falda.
+15|El dibujo técnico hace fácil leer la construcción. En el **delantero**, el cuerpo tiene un escote cuadrado de esquinas nítidas y acaba en una costura en la cintura; las líneas cortas de los lados son las pinzas de pecho. Las mangas van fruncidas en la copa, lo que les da volumen, y las líneas verticales de la falda muestran el fruncido suave que empieza en la cintura.
+16|En la **espalda**, el escote también es cuadrado pero más alto, y la línea del medio, del cuello hasta debajo de la cintura, es la cremallera invisible. Cruza la costura de la cintura, así que hazla coincidir en los dos lados antes de coser la segunda mitad. En un vichy como el nuestro, los cuadros también ayudan a alinear la cintura y la cremallera, mientras que un punto roma liso da un vestido más minimalista.
+17|Escote cuadrado rematado con vista y entretela
+19|Mangas cortas abullonadas, fruncidas entre los piquetes de la copa
+20|Costura en la cintura natural con falda midi evasé fruncida
+22|Costura central en la espalda con cremallera invisible de 56 cm
+23|El patrón está trazado para una estatura de 168 cm. El cuerpo lleva un poco de holgura negativa: el pecho terminado es algo más pequeño que el tuyo y el punto estira para ajustar, así el vestido abraza el pecho y la cintura mientras la falda queda suelta y con movimiento.
+24|Elige la talla sobre todo por el pecho en la tabla de abajo. ¿Entre dos tallas? Coge la mayor. Tu punto debe estirar al menos un 20 % a lo ancho: 10 cm de tela deben llegar a 12 cm sin esfuerzo. ¿Dudas? Lee [cómo elegir tu talla](t:size).
+26|Pecho y bajo son contornos completos del vestido terminado. El largo se mide en el centro de la espalda, del escote al bajo; el de la manga, del punto del hombro a su bajo.
+29|Cantidades calculadas colocando todas las piezas de la talla mayor de cada grupo, más un poco para enderezar la tela. Compra algo más con estampados grandes, rayas, cuadros o dibujos de una dirección.
+30|**Largo.** Guía completa: [cómo alargar o acortar un patrón](t:long). En resumen: alarga o acorta el cuerpo en la costura de la cintura y la falda en el bajo. Mantén rectos los laterales de la falda al cambiar el largo.
+31|**Pecho.** Elige por el pecho y luego compara tu cintura con la tabla: si es mayor, pasa a la talla siguiente en la cintura del cuerpo y de la falda.
+32|**Tela principal:** 2,2 a 2,6 m de 150 cm de ancho, o 2,5 a 3,4 m de 115 cm, según la talla: punto roma, doble punto, crepé de punto o un jersey de viscosa con elastano y más peso
+33|**Fondos de bolsillo:** 0,4 m de punto ligero o forro de algodón
+34|**Entretela termoadhesiva:** 0,3 m para las vistas del escote
+35|Una cremallera invisible de 56 cm y su prensatelas
+36|Cinta termoadhesiva o dos tiras de entretela de 2 cm para los bordes de la cremallera
+37|Hilo de poliéster, una aguja para punto o stretch y una aguja doble stretch para los bajos
+46|Coloca el hilo paralelo al orillo para que la mayor elasticidad rodee el cuerpo. El delantero y el delantero de la falda están dibujados enteros: córtalos en una sola capa, no al doblez. Solo en tela de 115 cm se pueden doblar por la línea del centro los delanteros de falda más grandes y cortarlos al doblez.
+48|El punto roma o el doble punto es la opción más fácil: liso, estable y con cuerpo para sostener el escote cuadrado y la forma de la falda. Un crepé de punto o un crepé scuba da una caída más suave con acabado mate que queda más vestida. Para una versión ligera de verano, elige un jersey de viscosa con elastano y algo de peso, fresco y con un movimiento precioso.
+49|Haz la prueba de elasticidad antes de comprar: dobla la tela en 10 cm y tira con suavidad a lo ancho. Debe llegar al menos a 12 cm y volver. Para los fondos de bolsillo, un punto ligero o un forro de algodón mantiene lisa la cadera. Lava todo antes como vayas a lavar el vestido.
+50|El cuerpo es ceñido y la falda va suavemente fruncida. Pruébate el cuerpo después de los laterales, antes de montar las mangas.
+51|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Puntos estables con elasticidad moderada y buena recuperación: roma, doble punto, crepé de punto o jersey de viscosa con más peso. Evita los puntos muy finos o resbaladizos.
+52|¿Coses punto por primera vez? Lee [cómo coser telas elásticas](t:stretch). Usa una aguja para punto o stretch y zigzag estrecho o remalladora. Plancha con un paño, levantando la plancha para que el punto no se estire.
+54|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho con zigzag estrecho (0,5 mm de ancho, 2,5 a 3 mm de largo) o remalladora, y remata los bordes con remalladora o zigzag.
+55|**Pinzas de pecho.** Por el revés del delantero (1), dobla cada pinza derecho con derecho haciendo coincidir sus líneas. Cose del lateral a la punta, anuda los hilos y plánchalas hacia abajo.
+56|**Hombros.** Une el delantero a las espaldas (3) por los hombros. Remata y abre con la plancha. Para que no se estiren, cose en la costura una tira de cinta o de goma transparente.
+57|**Laterales del cuerpo.** Une el delantero a las espaldas por los lados haciendo coincidir los piquetes. Cose de la axila a la cintura, remata y abre con la plancha.
+58|**Mangas abullonadas.** En cada manga (5), cose dos filas de puntadas largas entre los piquetes EASE, a 8 y 4 mm del borde. Cierra la manga. Tira de los hilos de la canilla para fruncir la copa, sujeta la manga en la sisa haciendo coincidir las axilas, los piquetes y lo alto de la copa con el hombro, y reparte el fruncido por igual. Cose, repasa a 6 mm dentro del margen, remata y plancha hacia el cuerpo. Dobla los 2 cm del bajo y cose con aguja doble o zigzag.
+59|**Centro trasero de la falda.** Une los dos traseros (4) por el centro, solo del bajo hasta el piquete ZIP. Remata y abre con la plancha, también la parte abierta.
+60|**Frunce la falda.** Cose dos filas de puntadas largas en el borde superior del delantero de la falda (2) y de cada trasero, a 8 y 4 mm del borde. No tires todavía.
+61|**Bolsillos y laterales de la falda.** Cose un fondo (8) a cada borde lateral del delantero y de los traseros de la falda, entre los piquetes del bolsillo. Plánchalos hacia fuera y pespuntea por dentro. Une el delantero y el trasero por los lados: cose hasta el bolsillo, alrededor de los fondos y hasta el bajo. Remata y plancha los bolsillos hacia delante.
+62|**Bajo de la falda.** Remata el borde, dobla 3 cm y plancha. Cose con zigzag por el revés o con aguja doble por el derecho, a unos 2,5 cm del doblez.
+63|**Falda y cuerpo.** Tira de los hilos hasta que la cintura de la falda coincida con la del cuerpo y reparte el fruncido por igual. Sujeta derecho con derecho haciendo coincidir el centro delantero, los laterales y los bordes de la espalda. Cose, repasa a 6 mm dentro del margen, remata y plancha hacia la falda.
+64|**Cremallera invisible.** Pega cinta por el revés en los dos bordes del centro de la espalda. Plancha los dientes en plano y sujeta una cinta boca abajo sobre un borde, con el extremo en el escote y los dientes en la línea de costura. Cose junto a los dientes con su prensatelas y luego el otro lado, comprobando que las costuras de la cintura coinciden. Cierra la cremallera y cose el resto de la costura central hasta el piquete ZIP.
+65|**Vista del escote.** Une la vista delantera con entretela (6) a las traseras (7) por los hombros y remata el borde exterior. Sujétala al escote doblando los extremos 3 mm más allá de los dientes, y cose todo el contorno. Recorta, corta las esquinas en diagonal, pespuntea por dentro, vuelve la vista y plancha. Cose los extremos a mano a la cinta de la cremallera y fíjala en los hombros.
+67|Dibujos ilustrados de cada paso, de las mangas abullonadas a la cremallera invisible
+71|**Esquinas cuadradas nítidas.** Cose justo hasta el punto de giro, gira con la aguja clavada y corta el piquete en diagonal hasta la costura. Empuja las esquinas con suavidad con un punzón después de volver.
+72|**Mangas abullonadas regulares.** Deja todo el fruncido entre los piquetes EASE y repártelo por igual antes de coser. Cose con la manga arriba para ver los fruncidos y evitar pliegues.
+73|**¿Una cremallera con ondas?** Estabiliza siempre el punto en la abertura con cinta o tiras de entretela antes de coserla.
+74|**Cuadros que casan.** Con vichy, alinea las piezas del cuerpo y de la falda en el mismo cuadro a la altura de los piquetes de la cintura antes de cortar, y compra algo más de tela.
+76|**Fin de semana:** con zapatillas blancas y cazadora vaquera.
+77|**Verano:** con sandalias de tiras y un bolso de paja para mercados y pícnics.
+78|**Otoño:** con botines, medias y una rebeca corta, o un [blazer entallado](p:fitted-blazer-sewing-pattern) por encima.
+79|**Más vestidos para coser:** para una versión en tejido plano con más volumen, prueba nuestro [patrón de vestido midi con manga abullonada](p:puff-sleeve-midi-dress-sewing-pattern), o el [patrón de vestido camisero largo](p:maxi-shirt-dress-sewing-pattern) para un estilo con botones.
+80|Lava a máquina en frío en programa suave, del revés y con la cremallera cerrada. Seca en plano o colgado, sin secadora. Plancha a temperatura media con un paño.
+81|**¿Quieres un vestido de verano más largo?** Nuestro [patrón de vestido de tirantes finos](p:spaghetti-strap-dress-sewing-pattern) gratis es un vestido lencero hasta el tobillo con tirantes estrechos y cuerpo forrado.
+82|**Más vestidos gratis:** ¿quieres algo para los días más fríos? Cose nuestro [patrón de vestido con cuello alto](p:mock-neck-dress-sewing-pattern), un midi de manga larga en punto roma u otro punto estable.
+83|Más vestidos gratis para coser después de este: el [patrón de vestido cruzado](p:wrap-dress-sewing-pattern) y el [patrón de vestido lencero](p:slip-dress-sewing-pattern).
+84|Sí: 1 cm en todas las costuras, 3 cm de dobladillo en la falda y 2 cm en las mangas.
+86|Elige sobre todo por el pecho. Si estás entre dos tallas, coge la mayor.
+88|De 2,2 a 2,6 m de tela de 150 cm de ancho, o 2,5 a 3,4 m de 115 cm, más 0,4 m de forro para los fondos de bolsillo. Mira la tabla de telas de arriba.
+89|¿Necesito un prensatelas para cremallera invisible?
+90|Hace la cremallera mucho más fácil y limpia. Si solo tienes uno normal para cremalleras, cose despacio tan cerca de los dientes como puedas.
+91|Sí. Un zigzag estrecho sirve para todas las costuras, con una aguja para punto o stretch, y una aguja doble o zigzag para los bajos.
+92|Sí, para principiantes con práctica. La copa fruncida y la cremallera invisible piden un poco de paciencia; todo lo demás es sencillo.
+93|¿Puedo hacer las mangas menos abullonadas?
+94|Sí. Frunce menos la copa y reparte el fruncido en una zona más amplia, o quita unos centímetros a la altura de la copa en el patrón. La manga quedará más plana y seguirá encajando en la sisa.
+95|¿Tengo que casar los cuadros en la cremallera?
+96|No es obligatorio, pero queda mucho más limpio. Corta las espaldas en una sola capa con la misma línea del cuadro en la cintura en los dos lados, e hilvana la cremallera antes de coserla.
+97|¿Puedo hacerlo sin mangas?
+98|El patrón está trazado con mangas. Para prescindir de ellas, remata las sisas con una vista o un ribete de punto, y comprueba que la sisa no quede demasiado baja.
