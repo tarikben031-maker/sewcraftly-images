@@ -1,7 +1,7 @@
 // Draft pages (tutorials, tools, info) in one language. Signed-in wp-admin tab: SHA set, eval browser.js, browser-draft.js, browser-covers.js, then this file.
 // runP('es',['115','117',…]) (not awaited; hub 115 first), poll LOG.join('\n')+ST.done. Reads tmpup/pg<ID>.<lang>.json (pg.py build).
 // Safe to run again: a page with the same slug gets the new content + Rank Math again (status is never changed), links are checked.
-window.HUB={fr:963,de:962,nl:1970};window.XT={'2421':{en:'2421',fr:'2464',de:'2465',nl:'2466'}};   // refund pages were never linked together
+window.HUB={fr:963,de:962,nl:1970,es:5785,it:5852};window.XT={'2421':{en:'2421',fr:'2464',de:'2465',nl:'2466'}};   // refund pages were never linked together
 window.oneP=async(L,id)=>{
  const p=await fetch(`https://raw.githubusercontent.com/tarikben031-maker/sewcraftly-images/${SHA}/tmpup/pg${id}.${L}.json`).then(r=>{if(!r.ok)throw new Error('raw '+r.status);return r.json()});
  let c=p.content,fm=0;
