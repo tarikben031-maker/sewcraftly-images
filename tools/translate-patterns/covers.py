@@ -2,10 +2,11 @@
 import sys,json,glob,os,re
 from cover import make
 from build import parse,LANGS
+from lib import HERE
 REPO=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
 S=json.load(open(sys.argv[1])); od=sys.argv[2]
 for i in sys.argv[3:]:
-    p=S[i]; R=parse(i); c=p['code']; f=sorted(x for x in glob.glob('%s/%s/*'%(REPO,c)) if re.search(r'(?i)pattern-pdf-%s\.jpg$'%c,x)) or [x for x in ['/home/claude/tr/cov/%s.jpg'%i] if os.path.exists(x)]
+    p=S[i]; R=parse(i); c=p['code']; f=sorted(x for x in glob.glob('%s/%s/*'%(REPO,c)) if re.search(r'(?i)pattern-pdf-%s\.jpg$'%c,x)) or glob.glob('%s/covers-en/%s.jpg'%(HERE,c))
     if not f: print(i,c,'NO COVER'); continue
     fl=re.search(r'<strong>Level</strong>([^<]*)',p['raw']).group(1).lower()
     lv='intermediate' if 'intermediate' in fl else 'confident' if 'confident' in fl else 'advanced' if 'advanced' in fl else 'beginner'

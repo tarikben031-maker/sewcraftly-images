@@ -628,5 +628,113 @@
 "slug": "zwierjurk-meisje-naaipatroon",
 "date": "2026-12-23T17:50:00"
 }
+},
+"girls-peter-pan-collar-dress-sewing-pattern": {
+"en": 2735,
+"fr": {
+"id": 0,
+"slug": "patron-robe-col-claudine-fille",
+"date": "2026-12-24T10:16:00"
+},
+"de": {
+"id": 0,
+"slug": "maedchenkleid-bubikragen-schnittmuster",
+"date": "2026-12-24T13:49:00"
+},
+"nl": {
+"id": 0,
+"slug": "meisjesjurk-peter-pan-kraag-naaipatroon",
+"date": "2026-12-24T17:17:00"
+}
+},
+"mens-chino-shorts-sewing-pattern": {
+"en": 3751,
+"fr": {
+"id": 0,
+"slug": "patron-short-chino-homme",
+"date": "2026-12-25T09:36:00"
+},
+"de": {
+"id": 0,
+"slug": "chino-shorts-herren-schnittmuster",
+"date": "2026-12-25T15:41:00"
+},
+"nl": {
+"id": 0,
+"slug": "chino-short-heren-naaipatroon",
+"date": "2026-12-25T17:21:00"
+}
+},
+"mock-neck-dress-sewing-pattern": {
+"en": 3890,
+"fr": {
+"id": 0,
+"slug": "patron-robe-col-montant",
+"date": "2026-12-26T09:51:00"
+},
+"de": {
+"id": 0,
+"slug": "kleid-stehkragen-schnittmuster",
+"date": "2026-12-26T13:24:00"
+},
+"nl": {
+"id": 0,
+"slug": "jurk-opstaande-kraag-naaipatroon",
+"date": "2026-12-26T18:57:00"
+}
+},
+"mens-t-shirt-sewing-pattern": {
+"en": 3765,
+"fr": {
+"id": 0,
+"slug": "patron-t-shirt-homme",
+"date": "2026-12-27T11:42:00"
+},
+"de": {
+"id": 0,
+"slug": "t-shirt-herren-schnittmuster",
+"date": "2026-12-27T14:19:00"
+},
+"nl": {
+"id": 0,
+"slug": "t-shirt-heren-naaipatroon",
+"date": "2026-12-27T17:54:00"
+}
+},
+"bell-sleeve-top-sewing-pattern": {
+"en": 3835,
+"fr": {
+"id": 0,
+"slug": "patron-haut-manches-evasees",
+"date": "2026-12-28T11:20:00"
+},
+"de": {
+"id": 0,
+"slug": "trompetenaermel-oberteil-schnittmuster",
+"date": "2026-12-28T13:04:00"
+},
+"nl": {
+"id": 0,
+"slug": "top-trompetmouwen-naaipatroon",
+"date": "2026-12-28T19:05:00"
+}
+},
+"batwing-dress-sewing-pattern": {
+"en": 3846,
+"fr": {
+"id": 0,
+"slug": "patron-robe-manches-chauve-souris",
+"date": "2026-12-29T10:05:00"
+},
+"de": {
+"id": 0,
+"slug": "kleid-fledermausaermel-schnittmuster",
+"date": "2026-12-29T13:36:00"
+},
+"nl": {
+"id": 0,
+"slug": "jurk-vleermuismouwen-naaipatroon",
+"date": "2026-12-29T18:53:00"
+}
 }
 }
