@@ -1,0 +1,95 @@
+t|Patrón de short ciclista de tiro alto para mujer
+la|el short ciclista
+desc|Patrón de short ciclista para mujer gratis: tiro alto, punto elástico, cinturilla con goma y solo 2 piezas. Ideal para empezar. PDF, tallas 36 a 56.
+kw|patrón short ciclista mujer,patrón mallas cortas mujer,patrón ciclista tiro alto
+cov|Short ciclista|de tiro alto
+sub|Solo 2 piezas, con goma
+1|Patrón gratis de short ciclista de tiro alto en PDF, SC1005, con instrucciones paso a paso, tallas XXS a 4XL
+2|**Prenda** Short
+3|**Tela** Punto elástico en 4 direcciones
+4|**Piezas** 2
+5|Es un short ciclista ajustado y de tiro alto en punto elástico, con una cinturilla cómoda con goma. Cada pierna se corta en una pieza al doblez por el lateral, así que solo coses el tiro, la entrepierna y la cinturilla. Una prenda básica para entrenar o para llevar cada día bajo otras.
+6|**Margen de costura de 1 cm incluido**
+7|Diseño y ajuste de este short ciclista de tiro alto
+8|El short ciclista es una de esas prendas que usas todas las semanas en cuanto tienes uno bueno, y con este patrón gratis es fácil coser varios. Sube alto en la cintura, abraza la cadera y los muslos y acaba a medio muslo, así que no se mueve bajo un vestido, en el gimnasio ni en un paseo largo. El ajuste viene de la tela elástica en cuatro direcciones y de la holgura negativa, no de costuras que den forma, y por eso solo hay dos piezas. Esa sencillez lo convierte en un primer proyecto de punto estupendo y en una costura rápida y agradecida si ya tienes algo de experiencia. Cóselo en una lycra deportiva atrevida para entrenar o en un jersey de algodón suave para estar en casa.
+9|Patrón gratis de short ciclista de tiro alto, vista delantera de un short elástico negro con cinturilla de goma y largo a medio muslo
+10|Dibujo técnico del patrón de short ciclista de tiro alto, delantero con cinturilla de goma y costura central
+11|**Vista delantera.** Una cinturilla alta con goma, un delantero liso con solo la costura central, y piernas que abrazan el muslo hasta la mitad.
+12|Patrón gratis de short ciclista de tiro alto, vista trasera de un short negro extendido con la costura central y la cinturilla
+13|Dibujo técnico del short ciclista de tiro alto, trasero con costura central
+14|**Vista trasera (en plano).** La costura central va de la cinturilla al tiro; no hay costura lateral, así que los lados quedan lisos.
+15|El dibujo muestra qué pocas costuras tiene de verdad este short. En el **delantero**, la banda fruncida de arriba es la cinturilla doblada con la goma dentro, y la única línea del medio es la costura central, parte de la del tiro. La marca pequeña donde se separan las piernas indica dónde se unen las dos entrepiernas. Fíjate en los bordes exteriores: ahí no hay línea, porque cada pierna se corta en una pieza al doblez por el lateral. En el **trasero**, la costura central sigue la del tiro, y la línea en diagonal de la parte baja muestra la entrepierna que gira hacia atrás. El tiro trasero es más profundo que el delantero, y por eso las dos mitades del patrón no tienen la misma forma.
+16|Sin costuras que den forma, la tela hace todo el ajuste, así que cambia por completo el resultado. Una lycra deportiva firme y mate sujeta y da el short liso y deportivo de las fotos. Un jersey de algodón con elastano es más suave y relajado para estar en casa, y una lycra de baño brillante o estampada hace un short más atrevido para la bici o la playa. Elijas lo que elijas, necesita buena elasticidad en cuatro direcciones y buena recuperación, o el short hará bolsas atrás y en los muslos.
+17|Cada pierna es una sola pieza cortada al doblez por el lateral, así que no hay ninguna costura exterior. Eso deja lisa la parte de fuera de la pierna y hace el short muy cómodo sobre la piel. El largo lateral es de unos 39–40 cm según la talla, que suele caer a medio muslo.
+18|El short está trazado con holgura negativa: el patrón terminado es más pequeño que tu cuerpo, y la elasticidad de la tela hace el ajuste. Una cinturilla doblada con una goma de 3,3 cm dentro queda alta y plana en la cintura sin clavarse. El resultado es un ajuste liso y firme que funciona bajo faldas y vestidos, y también solo.
+20|El patrón es fácil, con cinco pasos cortos. Casi todo el tiempo se va en acostumbrarte a coser punto si no lo has hecho antes. Calcula 1–2 horas con el patrón ya impreso y cortado, y a menudo menos para el segundo.
+21|Necesitas una aguja de punta de bola o stretch, puntada elástica o zigzag (o una remalladora), un imperdible grande para la goma, pinzas o alfileres y, si quieres, un prensatelas de doble arrastre o una aguja doble para el bajo.
+22|Trazado para una estatura de 168 cm. Elige tu talla por la **cadera**: el punto elástico y la goma de la cinturilla dan margen en la cintura y el muslo. ¿Dudas? Lee [cómo elegir tu talla](t:size).
+24|Cadera baja, mitad
+25|Muslo, mitad
+26|Bajo de la pierna, mitad
+27|La cadera baja, el muslo y el bajo de la pierna son medios anchos, medidos en plano en una pieza: multiplícalos por dos para el contorno completo. El short está trazado con holgura negativa, así que mide menos que el cuerpo.
+28|Más o menos tu medida de cintura menos 2,5 a 5 cm. Pruébala alrededor de la cintura antes de cortar.
+29|**Largo de la pierna.** Para hacerlo más corto o más largo, cambia el largo en el bajo y conserva el ancho. Una pierna más larga también pide algo más de tela.
+30|**Tiro.** Si la cinturilla queda demasiado alta o baja, sube o baja lo mismo el borde superior del patrón delante y detrás antes de cortar.
+31|**Cadera.** La talla se elige por la cadera, como explica [cómo elegir tu talla de patrón](t:size). Si tu tela estira menos que una lycra normal, valora subir una talla.
+32|**Cintura.** La goma controla el ajuste. [Mide tu cintura](t:mes), parte de la tabla de la goma y ajusta hasta que la notes firme pero cómoda.
+33|**Tela principal:** 0,7 m de punto elástico en cuatro direcciones: jersey de algodón con elastano, punto de Roma, o lycra deportiva o de baño
+34|**Goma:** de 3,3 cm de ancho, cortada al largo de tu talla (mira la tabla de abajo)
+35|Hilo multiusos, o hilo elástico o de nailon texturizado
+36|Un imperdible grande para pasar la goma
+37|Aguja de máquina de punta de bola o stretch
+38|Calculado para tela de 150–160 cm de ancho. Las tallas 54 y 56 necesitan los 155–160 cm completos, o más o menos el doble de tela si es más estrecha.
+39|**Pierna**, tela principal: cortar 2, cada una al doblez por el lateral
+41|Coloca las piezas al hilo y con la mayor elasticidad alrededor del cuerpo. Corta los piquetes y marca la línea de doblez de la cinturilla, el centro delantero y el centro trasero.
+43|Todo depende de la elasticidad y la recuperación. La lycra deportiva o de baño es la elección clásica: estira en los dos sentidos, vuelve a su forma y no transparenta. El jersey de algodón con elastano es más suave y transpirable para cada día. El punto de Roma es más grueso y muy opaco, bueno para días más frescos.
+44|Evita los tejidos planos y los puntos que solo estiran en un sentido: el short es más pequeño que tu cuerpo y necesita estirar en las dos direcciones para ponértelo. Los jerséis finos sin elastano suelen hacer bolsas tras pocos usos. Antes de comprar, estira la tela con las manos; si se transparenta, será demasiado fina para un short ajustado.
+45|Lava antes el jersey de algodón, que encoge; la lycra casi nunca lo necesita, pero el lavado quita acabados que pueden saltar puntadas. El pelo no suele ser un problema, pero corta las dos piernas en el mismo sentido con estampados y telas aterciopeladas. Este patrón no lleva entretela.
+46|Elige tu talla por la cadera. El short terminado es más pequeño que tu cuerpo: la elasticidad de la tela y la goma hacen el ajuste.
+47|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Usa un punto con buena elasticidad en cuatro direcciones y buena recuperación. Evita los tejidos planos y las telas que estiran poco.
+48|¿Es tu primera vez con punto? Lee [cómo coser telas elásticas](t:stretch). Lava y plancha antes la tela. Usa una aguja de punta de bola, un prensatelas de doble arrastre si tienes, y puntada elástica o zigzag.
+50|Descargar A4 + US Letter
+51|Imprime la página 1 al 100 % y comprueba que el cuadro de calibración mide 101,5 mm. ¿Es tu primer patrón en PDF? Lee [cómo imprimir y montar un patrón en PDF](t:print).
+52|El margen de costura es de 1 cm salvo que se indique otra cosa. Usa siempre puntada elástica o zigzag para que las costuras cedan.
+53|**Costuras del tiro.** Cose la del trasero, derecho con derecho, y pespuntéala a 6 mm del borde. Repite en el delantero.
+54|**Entrepiernas.** Une el delantero y el trasero por el interior de la pierna haciendo coincidir los piquetes. Cose y abre con la plancha.
+55|**Haz y une la cinturilla.** Cierra la jareta en un anillo dejando una abertura para la goma. Dóblala por la mitad y cósela al borde superior del short.
+56|**Pasa la goma.** Métela por la jareta, pruébate el short, une los extremos y cierra la abertura.
+57|**Bajos.** Dobla el bajo y cóselo en zigzag o con aguja doble. Plancha.
+63|Consejos para coser un short elástico
+64|**Prueba la puntada en un retal.** Estira fuerte la costura después de coser. Si saltan los hilos, ensancha el zigzag o cambia a puntada elástica.
+65|**No estires mientras coses.** Deja que la máquina mueva la tela. Si tiras del punto quedan costuras onduladas, sobre todo en la curva del tiro.
+66|**Haz coincidir con exactitud las costuras del tiro.** En la entrepierna, alinea la delantera y la trasera antes de coser; una unión torcida se ve mucho en un short ajustado.
+67|**Pruébatelo antes de cerrar la goma.** Une los extremos con un alfiler y lleva el short un minuto. Ajusta hasta que la cinturilla sujete sin apretar.
+68|**Mantén elástico el bajo.** Una puntada recta en el bajo de la pierna se rompe. Usa zigzag o aguja doble, como dice el paso 5.
+70|**Largo de ciclista clásico.** Alarga la pierna hacia la rodilla para un short más deportivo.
+71|**Cinturilla de contraste.** Córtala en otro color de la misma tela para un aire deportivo.
+72|**Short para debajo del vestido.** Acorta las piernas y hazlo en un jersey suave de tu tono de piel para llevarlo bajo faldas y vestidos los días de calor.
+74|**Entrenamiento:** short de lycra con sujetador deportivo y zapatillas.
+75|**Informal:** short ciclista negro con una camisa o sudadera grande y zapatillas.
+76|**Por capas:** bajo un vestido, o con una chaqueta entallada como la [chaqueta con botones](p:button-front-jacket-sewing-pattern) para un look deportivo y urbano. Para un conjunto de verano, cose un [vestido de tirantes finos](p:spaghetti-strap-dress-sewing-pattern) para llevar con él.
+77|**Más shorts gratis:** ¿coses también para hombre? Prueba nuestro [patrón de bermuda chino para hombre](p:mens-chino-shorts-sewing-pattern), con bolsillos en diagonal, bragueta con cremallera y trabillas.
+78|**Más shorts gratis:** ¿quieres uno más arreglado para los días de calor? Prueba nuestro [patrón de short con pliegues](p:pleated-shorts-sewing-pattern).
+79|¿Qué incluye la guía de pago?
+80|Los mismos pasos de arriba, explicados con más detalle y un dibujo para cada acción, más las tablas completas de tallas y tela en un solo PDF para imprimir. El patrón en sí sigue siendo gratis.
+81|Sí, 1 cm en todos los bordes.
+82|No. El patrón necesita la elasticidad en cuatro direcciones para ajustarse, así que un tejido plano no pasaría por tu cadera.
+83|¿Qué largo debe tener la goma?
+84|Usa la tabla de la goma de arriba y pruébala alrededor de la cintura. Debe quedar firme pero cómoda.
+85|¿Puedo coser un short ciclista sin remalladora?
+86|Sí. Basta una máquina normal con zigzag estrecho o puntada elástica y una aguja de punta de bola. La remalladora es más rápida, pero no hace falta.
+87|¿Cuál es la mejor tela para un short ciclista?
+88|Un punto elástico en cuatro direcciones con buena recuperación: lycra deportiva o de baño para el deporte, jersey de algodón con elastano para cada día, o punto de Roma para un short más grueso y opaco.
+89|¿Por qué el short mide menos que mi cuerpo?
+90|Está trazado con holgura negativa, algo normal en la ropa deportiva ajustada. La tela se estira alrededor del cuerpo y da un ajuste liso y firme.
+91|¿Es un buen primer proyecto de punto?
+92|Sí. Con dos piezas y cinco pasos, es una de las formas más sencillas de practicar con telas elásticas. Empieza con un jersey de algodón con elastano estable antes de pasar a una lycra resbaladiza.
+93|¿Cómo evito que la cinturilla se enrolle?
+94|Usa una goma firme del ancho de la lista de materiales y córtala al largo de la tabla. Una tela con buena recuperación y una goma ajustada mantienen plana la cinturilla.
+95|Alrededor de 1–2 horas después de cortar. Cuando ya has hecho uno, los siguientes van mucho más rápido.
+96|¿Puedo hacerlo más largo o más corto?
+97|Sí. Añade o quita lo mismo en el bajo de la pieza de la pierna y conserva rectas la entrepierna y el doblez lateral. Corta justo por encima de la rodilla para un ciclista clásico, o unos centímetros por debajo del tiro para uno de correr.
+98|¿Puedo añadir un bolsillo para el móvil?
+99|Sí. Un bolsillo de parche en la parte exterior del muslo funciona bien, porque el lateral de la pierna no lleva costura. Córtalo en la misma tela elástica, dobla dos veces el borde superior y pespuntéalo con puntada elástica, y cóselo en zigzag para que siga estirando con la pierna.
+100|¿Hace falta un rombo en la entrepierna?
+101|El patrón no lo necesita: la costura del tiro tiene forma para quedar cómoda. Si piensas hacer mucha bici, puedes añadir un rombo entre las entrepiernas, pero para cada día y para entrenar el short va bien sin él.

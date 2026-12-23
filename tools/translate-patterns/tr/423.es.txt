@@ -1,0 +1,83 @@
+t|Patrón de minifalda globo
+la|la minifalda globo
+desc|Patrón de minifalda globo gratis: falda corta abullonada y forrada con cinturilla, cremallera invisible y bolsillos ocultos. PDF, tallas 36 a 56.
+kw|patrón falda globo,patrón minifalda globo,patrón falda corta mujer
+cov|Minifalda|globo
+sub|Forrada, con bolsillos ocultos
+1|Patrón gratis de minifalda globo en PDF, SC1018, con instrucciones paso a paso, tallas XXS a 4XL
+2|**Prenda** Minifalda globo forrada
+3|**Tela** Tafetán / satén de algodón / popelina
+4|Es una falda globo corta y con volumen. La falda exterior va fruncida en la cintura y en el bajo, y se cose a un forro recto más pequeño, así el bajo gira hacia dentro en un volumen suave. Lleva una cinturilla ajustada con un botón, una cremallera invisible en el centro trasero y dos bolsillos ocultos en las costuras.
+5|**Margen de costura de 1 cm incluido · sin dobladillo aparte**
+7|Este patrón gratis de minifalda globo es un proyecto divertido para practicar fruncidos, una cremallera invisible y un acabado forrado limpio. Lleva forro completo, así que todas las costuras quedan escondidas, y el delantero y su forro se cortan cada uno en una pieza, sin costura central. Solo necesita seis piezas y se cose rápido una vez cortada. Lo único que conviene leer dos veces antes de empezar es el centro trasero (pasos 6 y 7), donde se encuentran la cremallera y el forro.
+8|Patrón gratis de minifalda globo, vista delantera de una falda globo burdeos de tafetán con cinturilla fruncida y punto crema
+9|Dibujo técnico del patrón de minifalda globo, delantero con cinturilla y fruncidos
+10|**Vista delantera.** Una cinturilla recta, fruncidos suaves en toda la cintura y un bajo globo redondeado que vuelve hacia dentro por encima de la rodilla.
+11|Patrón gratis de minifalda globo, vista trasera de una falda burdeos con cremallera invisible central y bajo globo fruncido
+12|Dibujo técnico de la minifalda globo, trasero con cremallera central y botón en la cinturilla
+13|**Vista trasera.** Una costura central con cremallera invisible y un botón pequeño en la cinturilla, con el mismo volumen fruncido que delante.
+14|El dibujo técnico explica de dónde viene la forma globo. En el **delantero**, la banda de arriba es la cinturilla, y las líneas cortas de debajo son los fruncidos que dan volumen. El bajo no cae recto: gira hacia dentro, porque la falda exterior va fruncida a un forro más corto, y ese tirón crea la forma. No hay costura central delante, porque el delantero y su forro se cortan cada uno en una pieza.
+15|**Detrás**, la línea del medio es la costura central, y la pequeña cruz marca dónde acaba la cremallera invisible. El punto de arriba es el botón que cierra la cinturilla por encima. Un tafetán o un satén firme como el nuestro burdeos sostiene bien el globo; una popelina suave da un volumen más delicado e informal.
+16|La forma globo viene de la construcción: una falda exterior fruncida se une en el bajo a un forro recto más corto, que tira del bajo hacia dentro y lo hace abullonarse. La cintura se frunce en una cinturilla recta de 3 cm que cierra en el centro trasero con una cremallera invisible y un botón. La cinturilla es ajustada, con solo 1–2 cm de holgura, así que la cintura es lo que más cuenta al elegir la talla. La falda es muy amplia, así que la cadera tiene espacio de sobra. Entre dos tallas, elige por la cintura.
+17|El patrón está trazado para una estatura de 168 cm, y la falda terminada mide unos 42 cm desde el borde superior de la cinturilla. Para cambiar el largo, alarga o acorta el forro lo que quieras y la falda exterior 1,5 veces esa medida, a media altura de cada pieza, manteniendo iguales los bordes de la cintura y del bajo.
+19|La falda es un buen paso adelante para principiantes con práctica. No tiene costura central delante ni más ojales que uno pequeño, pero fruncirás tres bordes, pondrás una cremallera invisible y cerrarás un forro a mano. Cuenta con una tarde para coser, más otra para imprimir, montar y cortar. Antes de empezar, prueba en un retal una puntada larga de fruncido (4–5 mm) y la entretela.
+20|Un patrón de falda globo para imprimir y coser este fin de semana
+21|Este patrón gratis de falda globo es un PDF hecho para impresoras de casa: descarga la versión en A4 o US Letter, abre el archivo de tu talla (XXS a 4XL) e imprime solo esas páginas al 100 %. Cada archivo empieza con un cuadrado de prueba de 10 cm, así compruebas la escala antes de pegar las páginas y cortar tu talla. Si nunca has montado un patrón en PDF, nuestra guía sobre [cómo imprimir y montar un patrón PDF](t:print) te lo enseña en pocos minutos. ¿Prefieres una copistería? El tutorial para imprimir de más abajo incluye también archivos A0.
+22|Trazado para una estatura de 168 cm. Elige la talla por la **cintura**. ¿Dudas? Lee [cómo elegir tu talla](t:size).
+24|Bajo globo
+25|La cintura es la terminada en su costura, medida en el forro. El bajo globo es el contorno del borde doblado. El largo se mide del borde superior de la cinturilla al doblez del bajo por el lateral; el volumen hace que la falda parezca un poco más corta.
+29|Todas las piezas colocadas en una sola capa y al hilo, más un 8 % por encogimiento y para enderezar la tela. Con un estampado grande que haya que casar, añade algo más.
+30|**Tela principal:** 1,5 a 1,9 m de tejido plano ligero o medio con cuerpo que sostenga el volumen, de 150 cm de ancho: tafetán de poliéster o seda, satén de algodón, popelina firme, faya o dupión. Para el invierno: brocado, jacquard o un crepé de lana ligero
+31|**Forro:** 1,0 a 1,1 m de batista o voile de algodón, o forro de poliéster o viscosa, de 150 cm de ancho. Un forro con algo de cuerpo ayuda a mantener la forma
+32|**Cremallera:** 1 invisible de 20 cm o más (puedes acortarla), para todas las tallas
+33|**Entretela:** 0,2 m de termoadhesiva ligera o media para la cinturilla
+34|1 botón de 1 cm de diámetro e hilo a juego
+35|Lava antes la tela y el forro. Evita los puntos y las telas muy blandas y con caída como el challis de viscosa o el jersey: el globo se hunde.
+36|**Delantero de la falda**: cortar 1 en la tela principal, en una sola capa (dibujado entero)
+37|**Forro del delantero**: cortar 1 en el forro, en una sola capa (dibujado entero)
+38|**Trasero de la falda**: cortar 2 en la tela principal (en espejo)
+39|**Forro del trasero**: cortar 2 en el forro (en espejo)
+40|**Cinturilla**: cortar 1 en la tela principal y 1 en entretela termoadhesiva
+41|**Fondo de bolsillo**: cortar 4 en el forro (dos pares en espejo)
+42|El delantero de la falda y su forro no se cortan al doblez: córtalos en una sola capa. Para los pares, dobla la tela derecho con derecho y corta las dos capas a la vez.
+44|La tela decide lo bien que se mantiene el globo. El tafetán es la opción clásica, porque es firme y conserva el volumen, y el satén de algodón o una popelina nítida dan una versión más suave de diario. La faya y el dupión van bien para fiestas, y un brocado o un jacquard, una falda de invierno con mucha presencia. Elige un forro también con algo de cuerpo, como batista o voile de algodón: sostiene el volumen del bajo.
+45|Plancha cada costura sobre la marcha, pero nunca aplastes el globo. Cuando el bajo esté unido, mantén la plancha por encima de la falda, da vapor al volumen desde dentro y dale forma con las manos mientras se enfría.
+46|Elige la talla por la cintura. La falda es muy amplia, así que la cadera nunca necesita ajuste.
+47|¿No sabes qué comprar? Lee [cómo elegir la tela](t:fabric). Tejidos planos ligeros o medios con cuerpo: tafetán, satén de algodón, popelina o faya. Evita los puntos y las telas blandas con caída.
+48|¿Tu primera cremallera? Lee [cómo coser una cremallera](t:zip). Pasa todos los piquetes y la línea del centro delantero. No aplastes nunca el globo: dale vapor desde dentro y forma con la mano.
+50|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho, remata el principio y el final de cada costura y plancha sobre la marcha.
+51|**Prepara las piezas.** Pega la entretela por el revés de la cinturilla, plánchala por la mitad a lo largo por la línea de doblez y vuelve a abrirla. Pasa sus marcas (centro trasero, laterales, centro delantero, botón y ojal). Remata con zigzag o remalladora los bordes del centro de los traseros y de sus forros, y los laterales de la falda exterior si tu tela se deshilacha. Marca el centro trasero, los laterales y el centro delantero en los bordes de la cintura y del bajo de todas las piezas.
+52|**Bolsillos y laterales exteriores.** Sujeta un fondo a cada borde lateral del delantero y de cada trasero, derecho con derecho, haciendo coincidir los piquetes, y cose a 1 cm. Plánchalos hacia fuera y pespuntéalos junto a la costura. Une el delantero a los traseros por los lados y cose de la cintura al piquete superior del bolsillo, gira, cose alrededor del fondo, gira en el inferior y sigue hasta el bajo. Corta piquetes en el margen trasero por encima y por debajo del bolsillo, abre los laterales con la plancha, lleva los bolsillos hacia delante e hilvana el borde superior de cada fondo a la cintura delantera.
+53|**Laterales del forro.** Une los forros traseros al delantero por los lados, derecho con derecho, a 1 cm. Remata los márgenes y ábrelos con la plancha. Deja abierto por ahora el centro trasero del forro. El forro no se frunce.
+54|**Frunce el bajo exterior.** Con el centro trasero aún abierto, cose dos filas de puntadas largas (4–5 mm) en el borde del bajo, a 5 y 8 mm, dejando hilos largos. Empieza y para las filas en cada lateral para fruncir por separado el delantero y los dos traseros, sin rematar. Tira de los dos hilos de la canilla hasta que el bajo exterior coincida con el del forro entre las mismas marcas (centro trasero, lateral, centro delantero).
+55|**Une la falda y el forro en el bajo.** Coloca el bajo exterior fruncido sobre el del forro, derecho con derecho, haciendo coincidir los bordes del centro trasero, los laterales y el centro delantero. Reparte el fruncido por igual, pon muchos alfileres y cose a 1 cm con la capa fruncida arriba. Remata los dos márgenes juntos y plánchalos hacia el forro. Dobla el forro hacia arriba dentro de la falda, revés con revés: la costura queda dentro del doblez y la falda exterior se abullona. Mantén abierto el centro trasero.
+56|**Cremallera invisible.** Vuelve a bajar el forro para que la falda quede plana y cose la cremallera solo a la falda exterior. Ábrela y plancha los dientes en plano por el revés a baja temperatura. Por el derecho de un trasero, colócala abierta boca abajo con el tope superior en la costura de la cintura (1 cm por debajo del borde) y los dientes en la línea de 1 cm, y cose con su prensatelas de arriba hasta el piquete. Ciérrala, marca la costura de la cintura en la segunda cinta, ábrela y cose el otro lado igual.
+57|**Costura central trasera.** Dobla toda la falda derecho con derecho por el centro trasero, para que los bordes exteriores se unan y los del forro también por debajo, y haz coincidir con exactitud la costura del bajo. Con un prensatelas normal para cremalleras, empieza un poco por encima y a la izquierda del final de la cremallera y cose una sola costura continua: baja por el centro exterior, cruza la costura del bajo y sube por el del forro, hasta su piquete, 20 cm por debajo de la cintura. Abre con la plancha y fija los extremos de la cinta solo a los márgenes.
+58|**Une la cintura.** Vuelve a subir el forro dentro de la falda, revés con revés, y dobla su margen para que no toque los dientes. Cose dos filas de fruncido en la cintura exterior (a 5 y 8 mm del borde), tramo a tramo, y tira hasta que coincida con la del forro en el centro trasero, los laterales y el centro delantero. Sujeta juntas las capas, reparte el fruncido por igual e hilvana a 7 mm. Comprueba que la cintura coincide con la cinturilla de una marca del centro trasero a la otra.
+59|**Cinturilla.** Sujeta un borde largo a la cintura de la falda, derecho con derecho, haciendo coincidir las marcas del centro trasero, los laterales y el centro delantero. El extremo liso queda a ras de un borde de la cremallera, y el de la extensión (marca del botón) sobresale 3 cm del otro. Cose a 1 cm y plancha los márgenes hacia la cinturilla. Dóblala por la línea, derecho con derecho, cose el extremo liso a 1 cm, y en el de la extensión cose el extremo y el borde inferior hasta la costura. Recorta las esquinas, vuélvela del derecho, dobla el margen interior para que tape justo la costura y pespuntea en ella por el derecho o termina a mano con puntada invisible.
+60|**Forro en la cremallera y botón.** Por dentro, dobla el margen del forro a lo largo de la cremallera y fíjalo a la cinta con puntada invisible, lejos de los dientes. Haz un ojal horizontal de 1 cm en el extremo superior de la cinturilla, en su marca, y cose el botón en la extensión, en la suya.
+61|**Último planchado.** Quita los hilvanes que se vean y plancha la cinturilla y los laterales con un paño. No aplastes el doblez del bajo: mantén la plancha por encima, da vapor al globo desde dentro, dale forma con las manos y deja que se enfríe.
+63|Dibujos ilustrados de cada paso, de los bolsillos en la costura a la cremallera invisible
+67|**Lee dos veces los pasos del centro trasero.** La cremallera (paso 6) y la costura continua que cruza el bajo y sube por el forro (paso 7) son lo más delicado. Haz coincidir con exactitud la costura del bajo antes de coser.
+68|**Frunce por tramos.** Para las filas en cada lateral y frunce por separado el delantero y los dos traseros, así el vuelo queda regular en todo el contorno.
+69|**Prueba antes en un retal.** Comprueba que la puntada de fruncido corre con facilidad y que la entretela no hace burbujas ni se transparenta.
+71|**Invierno:** con un jersey de punto fino, medias y botines.
+72|**Verano:** con una camisa por dentro o una camiseta ceñida y bailarinas. El [patrón de camisa con corte princesa](p:princess-seam-shirt-sewing-pattern) combina muy bien.
+73|**Fiestas:** en tafetán o brocado.
+74|**Más faldas gratis:** para una falda más larga de estilo vaquero con bragueta y bolsillos de parche, prueba nuestro [patrón de falda vaquera de línea A](p:a-line-denim-skirt-sewing-pattern).
+75|Sí: 1 cm en todos los bordes. No hay dobladillo aparte, porque la falda exterior y el forro se unen en el bajo con una costura de 1 cm.
+77|¿Por qué la falda lleva forro?
+78|El forro es lo que crea el globo. La falda exterior fruncida se cose en el bajo a un forro recto más corto, y eso tira del bajo hacia dentro en un volumen suave. También esconde todas las costuras.
+80|Tejidos planos ligeros o medios con cuerpo que sostenga el volumen: tafetán, satén de algodón, popelina firme, faya o dupión. Evita los puntos y las telas muy blandas y con caída como el challis de viscosa o el jersey, porque el globo se hunde.
+81|Elige por la cintura, porque la cinturilla es ajustada, con solo 1–2 cm de holgura. La falda es muy amplia, así que la cadera tiene espacio de sobra. Entre dos tallas, elige por la cintura.
+82|¿Cómo hago la falda más larga o más corta?
+83|Alarga o acorta el forro lo que quieras y la falda exterior 1,5 veces esa medida, a media altura de cada pieza. Mantén iguales los bordes de la cintura y del bajo. La falda terminada mide unos 42 cm.
+85|Va bien para principiantes con práctica. Fruncirás, coserás una cremallera invisible y cerrarás un forro, así que ayuda haber hecho antes una falda sencilla. Los pasos del centro trasero son los más delicados: léelos primero.
+86|¿Por qué el bajo gira hacia dentro?
+87|La falda exterior es más larga y ancha que el forro. Al coserlos juntos en el bajo, la tela que sobra se dobla sobre sí misma y forma el globo. Si alargas la falda, alarga también la exterior más que el forro (1,5 veces) para conservar el efecto.
+88|¿Puedo usar botones en vez de la cremallera invisible?
+89|El patrón está trazado para una cremallera invisible en el centro trasero con un botón en la cinturilla. Cambiarla por una abertura completa de botones exige modificar el patrón, así que te recomendamos conservar la cremallera en tu primera falda.
+90|¿Cómo hago un fruncido regular?
+91|Cose dos filas de puntadas largas, divide la falda y la cinturilla en cuartos con alfileres y tira de los hilos hasta que coincidan las marcas. Reparte el fruncido por igual antes de coser entre las dos filas.
+92|¿Este patrón de falda globo se imprime en casa?
+93|Sí. Es un PDF en A4 y US Letter, con un archivo por talla, así que imprimes solo las páginas que necesitas en una impresora normal. Imprime al 100 %, comprueba el cuadrado de prueba de 10 cm y pega las páginas.
