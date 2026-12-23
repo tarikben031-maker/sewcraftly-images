@@ -3,8 +3,9 @@ import sys,json,glob,os,re
 from cover import make
 from build import parse,LANGS
 from lib import HERE
+from list import loadsrc
 REPO=os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
-S=json.load(open(sys.argv[1])); od=sys.argv[2]
+S=loadsrc(sys.argv[1]); od=sys.argv[2]
 for i in sys.argv[3:]:
     p=S[i]; R=parse(i); c=p['code']; f=sorted(x for x in glob.glob('%s/%s/*'%(REPO,c)) if re.search(r'(?i)pattern-pdf-%s\.jpg$'%c,x)) or glob.glob('%s/covers-en/%s.jpg'%(HERE,c))
     if not f: print(i,c,'NO COVER'); continue

@@ -2,7 +2,7 @@
 Dates: one pattern per day (FR, DE, NL at 3 different times). FIRSTDATE = YYYY-MM-DD of the first ID."""
 import sys, json, random, datetime as dt, html, re
 from lib import *
-from list import todo
+from list import todo,loadsrc
 CAT={'fr':{7:74,8:148,9:144,10:150,11:146,13:152,15:76,25:344,32:346,33:351,24:364,27:368,271:273},
 'de':{7:70,8:138,9:134,10:140,11:136,13:142,15:72,25:340,32:342,33:349,24:362,27:366,271:275},
 'nl':{7:287,8:289,9:291,10:293,11:295,13:297,15:285,25:371,32:373,33:375,24:377,27:379,271:299}}
@@ -98,7 +98,7 @@ def build(p,l,tr,date):
         _lang=l,_en=p['id'],_cover=tr['slug']+{'fr':'-gratuit-','de':'-kostenlos-','nl':'-gratis-'}[l]+p['code']+'.jpg',_coveralt=tr['1'],
         _rm={'rank_math_title':tr['seot'],'rank_math_description':tr['desc'],'rank_math_focus_keyword':tr['kw']}),ctx
 if __name__=='__main__':
-    S=json.load(open(sys.argv[1])); od=sys.argv[2]; os.makedirs(od,exist_ok=True); day=dt.date.fromisoformat(sys.argv[3]); bad=0
+    S=loadsrc(sys.argv[1]); od=sys.argv[2]; os.makedirs(od,exist_ok=True); day=dt.date.fromisoformat(sys.argv[3]); bad=0
     for i in sys.argv[4:]:
         p=S[i]; R=parse(i); rnd=random.Random(i+'x')
         ent={'en':p['id']}

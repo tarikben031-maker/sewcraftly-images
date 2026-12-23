@@ -13,8 +13,12 @@ def todo(p,freeze=False):
         seen[s]=1; out.append((len(out)+1,k,s))
     if freeze: json.dump(out,open(f,'w'),ensure_ascii=False)
     return out
+def loadsrc(d):
+    """src/ folder (one JSON per EN post) or a single JSON file"""
+    if os.path.isdir(d): return {f[:-5]:json.load(open(os.path.join(d,f))) for f in os.listdir(d) if f.endswith('.json')}
+    return json.load(open(d))
 if __name__=='__main__':
-    S=json.load(open(sys.argv[1]))
+    S=loadsrc(sys.argv[1])
     for i in sys.argv[2:]:
         p=S[i]; print('#####',i,p['title'],'|',p['slug'],'| kw:',p.get('kw')); print('EXC',p['ex'])
         for n,k,s in todo(p,True): print('%d|%s'%(n,s))
