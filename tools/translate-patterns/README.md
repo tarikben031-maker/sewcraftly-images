@@ -34,13 +34,13 @@ Rule of the user (23 Dec 2026): all 98 patterns are translated into Spanish but 
 - `python3 es.py list <ID>` -> translate -> `python3 es.py build <out> <ID>` (ERR must be [], size WARNs are harmless) -> look at the covers with `sheet.py` -> `./pushes.sh <out> <ID>` prints the sha.
 - Browser (signed-in wp-admin tab): set `SHA`, eval `browser.js` then `browser-es.js`, `runES([ids])` not awaited, poll `LOG` / `ST.done`. It creates the draft, the cover and the Rank Math fields, then links it in Polylang; running it again is safe (EXISTS / ALREADY).
 - Spanish is hidden from visitors by the WPCode snippet "SewCraftly: Spanish (ES) hidden until launch" (id 5041: no menu entry, no hreflang, not in the sitemap, `/es/` redirects to the home page when signed out). **At launch: switch that snippet off.**
-- Still to do before the launch: ES tutorials (the drafts link to the English `/tutorials/...` pages for now; replace the links once the Spanish ones exist), ES menus, ES texts in the interface snippets (download cards, share buttons, search box, category H1).
+- Tutorials, tools, info pages, menus, interface and category texts in Spanish are ready too (drafts / hidden): see "Pages, menus and interface".
 - A new English pattern also gets its ES draft.
 - Run one browser batch at a time (two at once gave a 503) and poll every ~2 minutes, or Edge puts the tab to sleep and the run stops (then open a new tab and run the list again).
 
 ## Italian (IT), drafts only: HOW TO CONTINUE
 **FINISHED on 23 Dec 2026: all 98 patterns are translated (`tr/*.it.txt`, `todo` is empty) and saved as Italian drafts linked in Polylang. Nothing left to translate.** Use the steps below only for a NEW pattern (add its line to `it-keys.txt` first) or to redo one. When AdSense has accepted the site and he asks for it: publish the drafts and take `it` out of the list in WPCode snippet 5041. Checked on 23 Dec 2026: 98 IT posts, all drafts, no dead internal link, nothing Italian visible signed out.
-Still to do before the IT launch (same as Spanish): IT menus, IT texts in the interface snippets and footer ("Sewn by real sewists", "Recent Patterns", "Browse patterns", handbook block are still English), IT tutorials.
+Tutorials, tools, info pages, menus, interface and category texts in Italian are ready too (drafts / hidden): see "Pages, menus and interface".
 If the run logs `"undefined" is not valid JSON` or `Failed to fetch`, the host is showing its "Checking your browser" page: load the wp-admin list again in the tab, wait until it opens by itself, then run the missing IDs again.
 
 Asked on 23 Dec 2026: all 98 patterns in Italian, **one by one, as drafts** (never scheduled or published before AdSense accepts the site), with strong SEO. The setup is finished: language `it` in Polylang, categories and tags (`it-terms.json`), hidden from visitors by WPCode snippet 5041 (list `es`, `it`). Keywords, titles and slugs of all 98 are decided in `it-keys.txt` (Google Italy autocomplete, 23 Dec 2026): do not redo that research, do not change a slug.
@@ -59,3 +59,25 @@ At the end: 98 posts in `edit.php?lang=it`, all drafts; signed out nothing Itali
 **Sizes:** women US 00/0 = 40, 2 = 42, 4/6 = 44, 8 = 46, 10 = 48, 12 = 50, 14 = 52, 16 = 54, 18 = 56, 20 = 58, 22 = 60; men 35-52 and kids US 2-18 as they are. cm only, decimal comma, `20%` without space, "168 cm".
 
 **Words:** tu form. margine di cucitura, orlo, scollo, paramontura (facing), fliselina termoadesiva, pince/pinces, piega, arricciatura, cinturino (waistband), sprone (yoke), giromanica, colmo della manica, polsino, listino del colletto (collar stand), finta (placket), patta (fly), rever, tacche (notches), sulla piega (on the fold), dritto/rovescio, drittofilo, fianchetto (side front/back), cuciture princesse, fianchi/cuciture laterali, cavallo, interno gamba, sfiancato (fitted), svasato, agio (ease), saia (twill), jersey/maglina, tessuto non elastico (woven), punto Milano (ponte), costina (rib), tagliacuci, ago a punta tonda, cucitura di sostegno (staystitch), sottoimpuntura (understitch), filza lenta / molleggiare (easestitch / ease), punto nascosto (slipstitch), punto strega (catchstitch), cucire nel solco (stitch in the ditch), incidere le curve (clip), rifilare (a scalare) (trim, grade), tasca a filetto (welt), tasca applicata (patch), sacchetto tasca, coulisse, occhiello metallico, spalline (straps), spalline imbottite (shoulder pads), baschina/peplum, manica a sbuffo (puff), a palloncino (bishop), a campana (bell), a pipistrello (batwing), foderato, cuscino da sarto, principiante con un po' di pratica (confident beginner).
+
+## Pages, menus and interface (ES, IT; gaps of FR, DE, NL)
+**FINISHED on 23 Dec 2026.** All 28 English pages (tutorials, tools, info pages) exist in ES and IT as **drafts** linked in Polylang, with covers and Rank Math. `how-to-finish-seams` (2256) and `made-by-you` (2805), the only two missing in FR / DE / NL, are drafts there too. The four refund pages are linked together. `how-to-sew-darts` (2279) is still a draft in English and is not translated.
+
+Hub pages: ES 5785, IT 5852 (FR 963, DE 962, NL 1970). Menus: "Menú principal ES" (665) and "Menu principale IT" (666), assigned to the main menu place.
+
+**A new or changed page**
+1. Save the English page as `pages/src/<ID>.json` ({ID, post_name, post_parent, post_title, post_content, post_excerpt}).
+2. `python3 pg.py list <ID>` prints the texts still to translate, `number|text`. Write `pages/tr/p<ID>.txt` with `number|spanish ¦ italian`, and `pages/tr/p<ID>.fr.txt` (`.de`, `.nl`) with `number|text`. The same number is the same text on every page. Links `[text](k)`, `**bold**`, ` // ` = line break.
+3. Add title, slug, SEO title (max 65), description (max 158) and keywords to `pages/meta.json`, then `python3 pages/href.py` (links of all pages, terms and patterns; also makes `more.<lang>.html`).
+4. `python3 pg.py build <lang> ../../tmpup <ID>...`, ERR must be []. Labels in drawings must stay short (compare with the English length).
+5. Covers: tutorials are drawn in the browser over the English cover (`pages/covers.json`, `browser-covers.js`). Tools: screenshot of the calculator in that language (600x710, light mode), then `python3 tool-covers.py <shots> ../../tmpup <lang> <ID>...` (`pages/tool-covers.json`).
+6. Push, then in the signed-in wp-admin tab: set `SHA`, eval `browser.js`, `browser-draft.js`, `browser-covers.js`, `browser-pages.js`, then `await window.nonce(); await cvInit(); runP('es',['<ID>',...])` (not awaited), poll `LOG` / `ST.done`. Each ID needs `draft` and `link ... OK`. `runC(lang,{ID:pageId})` = tool covers, `runT()` = category texts (`python3 terms-text.py` first, texts in `pages/terms-text.txt`), `runL('es')` = links of the pattern posts.
+- **Two languages must never share a slug**: the site finds a page by its slug, and on 23 Dec 2026 the Spanish A4 to A0 page overwrote the French one for about two minutes (same slug; put back from the revision). `browser-pages.js` now stops with SLUG TAKEN.
+
+**Interface texts**: snippet 945 (all languages) reads the ES / IT texts from snippet **5760** "SewCraftly: Spanish and Italian interface (texts, menus)", source in `interface/` (`ix.py` + `ix.tpl.php` -> `ix.php`). To change a snippet: `tmpup/p<ID>.json` = {id, p:[[old,new,count]], sha} and `browser-snip.js` (`runS([ID])`), which saves only if the result is exactly the expected code. Calculators: `browser-tools.js`. A new item in the English menu: add its label to `LAB` in `ix.py`, save 5760, then open `/wp-admin/?sc_ix_menus=<REST nonce>` (rebuilds both menus).
+
+**Launch of ES and IT (only when AdSense has accepted the site and he asks for it)**
+1. Publish the draft pages first (hub, then the rest), then date the pattern drafts.
+2. Take `es` / `it` out of the list in snippet 5041 (or switch it off).
+3. FR / DE / NL: publish the drafts of 2256 and 2805 and add a "finish seams" card to the three tutorial hubs and the item to their menus.
+4. Purge the cache, then check `/es/`, `/it/`, the sitemaps and hreflang signed out.
