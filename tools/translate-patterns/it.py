@@ -1,7 +1,7 @@
 """Italian drafts (user, 23 Dec 2026): every pattern post in IT, kept as DRAFT until AdSense accepts the site. Same as es.py; see README, section Italian.
 python3 it.py list ID…            texts to translate -> write tr/<ID>.it.txt (n|text, plus meta lines la desc cov sub)
 python3 it.py build OUT ID…       OUT/<ID>.it.json + cover jpg   (slug, title and focus keywords come from it-keys.txt)
-python3 it.py todo                IDs without a tr/<ID>.it.txt, newest first"""
+python3 it.py todo                IDs still to translate, biggest Italian search demand first (it-order.txt)"""
 import sys,json,glob,os,re
 import build as B
 from lib import *
@@ -43,7 +43,7 @@ if __name__=='__main__':
                 if s in M or s in D or auto(s,p): c.append(str(n))
                 else: print('%d|%s'%(n,s))
             print('MEMORY:',','.join(c))
-    elif sys.argv[1]=='todo': print(' '.join(i for i in sorted(S,key=lambda x:-int(x)) if not os.path.exists('%s/tr/%s.it.txt'%(HERE,i))))
+    elif sys.argv[1]=='todo': print(' '.join(i for i in (lambda o:o+[x for x in sorted(S,key=int) if x not in o])(open(HERE+'/it-order.txt').read().split()) if i in S and not os.path.exists('%s/tr/%s.it.txt'%(HERE,i))))
     else:
         od=sys.argv[2]; os.makedirs(od,exist_ok=True); from cover import make; bad=0
         REPO=os.path.abspath(HERE+'/../..')
