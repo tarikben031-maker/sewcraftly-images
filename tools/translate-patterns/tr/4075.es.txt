@@ -1,0 +1,79 @@
+t|Patrón de pantalón recto para mujer
+la|el pantalón recto
+desc|Patrón de pantalón recto para mujer gratis: tiro alto, bragueta con cremallera, cuatro bolsillos con tapa y goma detrás. PDF, tallas 36 a 56.
+kw|patrón pantalón recto mujer,patrón pantalón mujer pdf,patrón pantalón tiro alto
+cov|Pantalón recto|para mujer
+sub|Bragueta y bolsillos con tapa
+1|Patrón gratis de pantalón recto para mujer en PDF, tiro alto con bragueta, bolsillos con tapa delante y detrás y cinturilla con goma detrás, tallas XXS a 4XL, SC1055
+2|**Prenda** Pantalón recto de tiro alto con bragueta de cremallera y cuatro bolsillos con tapa
+3|**Tela** Sarga o gabardina con elastano, lana de traje, crepé, lino con viscosa
+4|**Piezas** 14
+5|Este patrón gratis de pantalón recto te da un pantalón de sastre de tiro alto con pierna recta y larga, una bragueta de cremallera de verdad y cuatro bolsillos con tapa, dos delante y dos detrás. La cinturilla es plana delante y lleva goma detrás y a los lados, así el pantalón queda pulido pero cómodo todo el día. Cóselo en tela de traje a juego con nuestro blazer entallado para un traje de dos piezas.
+6|**Margen de costura de 1 cm** incluido · dobladillo de 2 cm · 1 botón + cremallera de pantalón · goma de 3 cm en la parte trasera de la cintura
+8|El delantero queda plano, sin pliegues ni pinzas: la forma de la cintura la da la goma en la parte trasera y lateral de la cinturilla, así por delante sigue pareciendo de sastre. La bragueta lleva un pespunte curvo y cierra con un botón en la cinturilla. Los cuatro bolsillos son bolsillos con tapa de verdad, con un ribete estrecho debajo de cada tapa, lo que da al pantalón un acabado elegante de inspiración masculina.
+9|Patrón gratis de pantalón recto para mujer, vista delantera de un pantalón camel de tiro alto con bragueta y bolsillos con tapa
+10|Dibujo técnico del patrón de pantalón recto, delantero con bragueta, botón en la cinturilla y bolsillos con tapa
+11|**Vista delantera.** Cinturilla plana delante con un botón, bragueta con pespunte y dos bolsillos con tapa en la cadera.
+12|Patrón gratis de pantalón recto para mujer, vista trasera con dos bolsillos con tapa y cinturilla con goma
+13|Dibujo técnico del pantalón recto, trasero con cinturilla con goma, costura central y dos bolsillos con tapa
+14|**Vista trasera.** Cinturilla con goma, costura central y dos bolsillos con tapa y ribete.
+15|Delante, la línea curva junto al centro es el pespunte de la bragueta. Los pequeños fruncidos de los extremos de la cinturilla muestran dónde empieza la goma; el centro queda plano. Los dos rectángulos de debajo son las tapas de los bolsillos.
+16|Detrás, toda la cinturilla va fruncida por la goma, la línea vertical es la costura central y los dos rectángulos más pequeños son los bolsillos con tapa. La línea en diagonal es solo un pliegue de la tela.
+17|Tiro alto con pierna recta y larga
+18|Cinturilla plana delante, con goma detrás y a los lados, un botón
+19|Bragueta con cremallera, tapeta interior y pespunte curvo
+20|Dos bolsillos con tapa delante y dos detrás (tapa sobre dos ribetes estrechos)
+21|Sin pinzas ni pliegues
+22|Dobladillo de 2 cm, a máquina o con puntada invisible
+23|Los bolsillos con tapa son lo más delicado, por eso el tutorial te pide coser primero uno de prueba en un retal. Todo lo demás, de la bragueta a la cinturilla con media goma, se enseña paso a paso con imágenes.
+24|Elige la talla por la cadera: el pantalón queda ceñido ahí, con alrededor de 1 cm de holgura, y la goma adapta la cintura. Con una tela sin elasticidad, o entre dos tallas, elige una más. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+25|Tallas 36 a 56, trazadas para una estatura de 168 cm; la talla 42 tiene una entrepierna de 70,6 cm. Las letras son solo una guía: elige siempre por tus medidas.
+27|Cadera, muslo y bajo de la pierna son contornos completos. El tiro se mide de la costura de la entrepierna a la de la cintura.
+28|Estimado a partir de las piezas del patrón sobre tela doblada, más un 8 % por encogimiento. Añade algo más con estampados de una dirección, telas con pelo o largo extra.
+29|**Largo.** Alarga o acorta las piernas entre los piquetes de rodilla y bajo, lo mismo delante y detrás. Guía completa: [cómo alargar o acortar un patrón](t:long).
+30|**Cadera.** Con alrededor de 1 cm de holgura, una tela sin elasticidad pide una talla más en la cadera; luego puedes entrar los laterales por encima si hace falta.
+31|**Cintura.** Ajusta el largo de la goma (indicado por talla en el cuadernillo) para una cintura más ceñida o más suelta sin tocar el patrón.
+32|**Tela principal:** 1,5 a 2,5 m de 150 cm de ancho, o 2,6 a 2,7 m de 115 cm
+33|**Forro de bolsillos:** 0,4 a 0,5 m
+34|**Entretela:** 0,4 m de termoadhesiva
+35|**Mercería:** cremallera de pantalón de 18 cm (talla US 00) o 23 cm (tallas US 0–22), 1 botón de 1 cm, goma de 3 cm de ancho (38 a 66 cm según la talla)
+36|Hilo a juego y una aguja nueva (de stretch si la tela lleva elastano)
+37|**1 Delantero**, **2 Trasero**: cortar 2 de cada uno
+38|**3 Cinturilla**: cortar 1 (2 piezas en las tallas 52–56) + entretela
+39|**4 Tapa**, **5 Ribete**: bolsillos delanteros, cortar 4 de cada uno
+40|**6–7 Fondos de los bolsillos delanteros**: forro + tela principal
+41|**8 Vista de la bragueta** y **9 Entretela de la bragueta**
+42|**11–14 Bolsillos traseros**: tapas, ribetes y fondos
+44|Elige un tejido plano de peso medio con algo de cuerpo: sarga o gabardina de algodón con elastano para diario, lana de traje ligera o crepé para un aire de sastre, o una mezcla de lino y viscosa para los días de calor. Las telas con 2–3 % de elastano son las más cómodas, porque la cadera tiene muy poca holgura.
+45|Las telas muy blandas o resbaladizas complican los bolsillos con tapa. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo usar la entretela termoadhesiva](t:fuse).
+46|Primero, un bolsillo de prueba
+47|Cose un bolsillo con tapa en un retal antes de cortar los delanteros: son diez minutos y salvan los de verdad.
+49|Pasa los rectángulos de los bolsillos, el círculo de la bragueta y todas las marcas de la cinturilla antes de coser.
+50|Un ribete y una tapa bien planchados dan un bolsillo profesional; con lana, usa un paño.
+51|**Prepara y pon entretela.** Pégala a las tapas, los ribetes, la vista de la bragueta y la cinturilla, y marca los rectángulos de los bolsillos.
+52|**Bolsillos delanteros con tapa.** Cose el ribete y la tapa en cada rectángulo, corta la abertura, vuelve y une los fondos.
+53|**Bolsillos traseros con tapa.** Repite la misma técnica en los dos de detrás.
+54|**Bragueta.** Cose la cremallera y la tapeta interior, y luego el pespunte curvo.
+55|**Tiro.** Une los traseros por el centro y termina el tiro delantero por debajo de la bragueta.
+56|**Entrepierna.** Une el delantero y el trasero de cada pierna por la entrepierna.
+57|**Cinturilla con goma parcial.** Coloca la cinturilla, pasa la goma por la parte trasera y lateral y fíjala en las marcas.
+58|**Ojal y bajo.** Haz el ojal, cose el botón y haz el dobladillo de las piernas.
+60|Dibujos ilustrados de cada paso, de los bolsillos con tapa a la cinturilla con goma
+61|Tablas de tallas, medidas de la prenda terminada, tela y largo de goma por talla
+63|**Esquinas de bolsillo fruncidas.** Corta justo hasta el pespunte en las esquinas del rectángulo y plancha el ribete antes de pespuntear.
+64|**Una bragueta con ondas.** Pon entretela en la vista y pespuntea la curva despacio, siguiendo la línea marcada.
+65|**Piernas retorcidas.** Corta con la línea de hilo paralela al orillo y cose las dos entrepiernas en el mismo sentido.
+66|**Fruncido desigual detrás.** Divide la goma y la cinturilla en cuartos y estira la goma por igual.
+67|Cómo combinar el pantalón recto
+68|**Como traje:** con el [blazer entallado](p:fitted-blazer-sewing-pattern) a juego en la misma tela, un jersey fino de cuello alto y tacones, como nuestra versión camel.
+69|**Días de oficina:** con una camisa por dentro y mocasines; prueba nuestro [patrón de camisa](p:button-up-shirt-sewing-pattern).
+70|**Fin de semana:** con un jersey de punto, zapatillas blancas y abrigo largo.
+71|Sigue los cuidados de tu tela: a la lana de traje le va mejor la tintorería o un lavado suave a mano; la sarga de algodón puede ir a la lavadora a 30 °C. Plancha con un paño siguiendo la raya.
+72|Sí: 1 cm en el pantalón, la cinturilla, la bragueta y los bolsillos, 1,5 cm en los bordes de los fondos de bolsillo y 2 cm de dobladillo.
+73|¿Hay una chaqueta a juego?
+74|Sí. Cose el [patrón de blazer entallado](p:fitted-blazer-sewing-pattern) gratis en la misma tela para un traje de dos piezas a juego.
+75|¿Puedo prescindir de los bolsillos traseros?
+76|Sí. Los bolsillos traseros con tapa decoran y son útiles, pero puedes no hacerlos; el resto de los pasos no cambia.
+77|¿El pantalón lleva pinzas?
+78|No. La goma de la cinturilla, detrás y a los lados, da forma a la cintura, así el delantero queda plano y no hay pinzas que coser.
+79|Es un patrón de nivel intermedio por la bragueta y los cuatro bolsillos con tapa. Con algo de práctica se puede coser siguiendo los pasos ilustrados y haciendo antes un bolsillo de prueba.

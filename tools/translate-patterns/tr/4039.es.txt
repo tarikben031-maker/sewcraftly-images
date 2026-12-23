@@ -1,0 +1,72 @@
+t|Patrón de vestido lencero
+la|el vestido lencero
+desc|Patrón de vestido lencero gratis: vestido midi con escote drapeado, tirantes finos, corte alto y cremallera invisible detrás. PDF, tallas 36 a 56.
+kw|patrón vestido lencero,patrón vestido lencero gratis,patrón vestido tirantes satén
+cov|Vestido lencero|midi
+sub|Escote drapeado y tirantes finos
+1|Patrón gratis de vestido lencero en PDF, vestido midi con escote drapeado, tirantes finos y corte alto, tallas XXS a 4XL, SC1051
+2|**Prenda** Vestido lencero midi con escote drapeado, tirantes finos y cremallera invisible detrás
+3|**Tela** Satén elástico, crepé elástico, viscosa, jersey mate o de modal (al menos 20 % de elasticidad)
+4|Este patrón gratis de vestido lencero te da un vestido midi con escote drapeado suave y tirantes finos, una costura alta bajo el pecho y una falda estrecha que roza el cuerpo. En satén elástico es un vestido de fiesta fácil para las celebraciones; en jersey de viscosa se convierte en el que te pones todo el verano.
+5|**Margen de costura de 1 cm** incluido en todas las piezas · dobladillo de 2 cm · cremallera invisible de 55 cm · sin pinzas ni forro
+7|El escote drapeado se corta en una pieza con su propia vista, así el borde es un doblez suave en vez de una costura, y cae solo en unos pliegues relajados. Los tirantes finos van cogidos en la costura de la vista, y el borde de la espalda queda bastante alto, lo que los mantiene en su sitio. Bajo el pecho, una costura horizontal une el cuerpo a una falda midi estrecha con un poco de vuelo, que cierra con una cremallera invisible en el centro de la espalda.
+8|Patrón gratis de vestido lencero, vista delantera de un vestido midi de satén verde esmeralda con escote drapeado y tirantes finos
+9|Dibujo técnico del patrón de vestido lencero, delantero con escote drapeado, tirantes finos y costura alta
+10|**Vista delantera.** Escote drapeado con tirantes finos, cuerpo ajustado sin pinzas, costura alta y falda midi estrecha cortada en una pieza.
+11|Patrón gratis de vestido lencero, vista trasera con costura central, cremallera invisible y costura alta
+12|Dibujo técnico del vestido lencero, espalda con costura central y cremallera
+13|**Vista trasera.** Borde recto y bastante alto, costura central con cremallera invisible y la misma costura alta.
+14|Delante, las líneas curvas bajo el escote son los pliegues del drapeado; no son costuras. La línea vertical corta sobre el escote solo muestra la vista vuelta hacia dentro. La línea horizontal bajo el pecho es la costura de la cintura, y el delantero de la falda es una pieza sin costura central.
+15|Detrás, la línea vertical larga es la costura central. La pequeña marca que la cruza es el final de la cremallera invisible, así que todo lo que queda por encima se abre.
+16|Escote drapeado cortado en una pieza con su vista, sin costura en el borde
+17|Tirantes finos cosidos en la costura de la vista
+18|Costura alta bajo el pecho y cuerpo ajustado sin pinzas
+19|Falda midi estrecha con un poco de vuelo, de unos 73 cm desde la costura de la cintura
+21|Trazado con holgura negativa para telas elásticas y fluidas: ajuste ceñido y liso
+22|Es un proyecto corto, con solo seis piezas y nueve pasos, perfecto como vestido de última hora para una fiesta. Los dos pasos que piden paciencia son volver los tirantes finos y coser la vista del escote, y las imágenes del tutorial te guían en los dos.
+23|Elige la talla por el pecho y la cadera, no por la que sueles comprar. El cuerpo está trazado un 8 % más estrecho que tus medidas y cuenta con la elasticidad de la tela. Si la tuya estira poco y estás entre dos tallas, elige la mayor. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+24|No hay medida de pecho terminada: el cuerpo es más pequeño que tus medidas y estira para ajustar. El largo de la falda se mide en el centro delantero, de la costura de la cintura al bajo; el del tirante es la parte visible terminada.
+25|Estimado con todas las piezas en una sola capa, más un 8 %. La abertura de la cremallera mide unos 51 a 53 cm, así que una de 55 cm se acorta. Compra algo más con estampados de una dirección o telas con pelo.
+26|**Largo.** Añade o quita lo mismo a lo largo del bajo del delantero y del trasero de la falda, siguiendo los laterales. Guía completa: [cómo alargar o acortar un patrón](t:long).
+27|**Tirantes.** Son cortos a propósito. Sujétalos con alfileres y pruébate el cuerpo antes de coser la vista, y luego acorta o alarga los dos lo mismo.
+28|**Tela principal:** 1,4 a 2,2 m de una tela elástica y fluida con al menos 20 % de elasticidad
+29|**Entretela:** 0,2 m de termoadhesiva ligera para punto
+30|**Cremallera:** una cremallera invisible de 55 cm o más
+31|Hilo de poliéster, aguja para punto o stretch de 70/10 a 80/12, aguja doble opcional
+32|Prensatelas para cremallera invisible y un volteador de tirantes o un imperdible
+33|**1 Delantero** (con la vista del escote): cortar 1, en una sola capa
+40|Un escote drapeado necesita caída: la tela tiene que formar pliegues sola. Para un vestido lencero de fiesta, busca satén o crepé elástico con algo de elastano, como el satén esmeralda de nuestra versión. Para diario, el jersey de viscosa, mate o de modal es suave, agradecido y cómodo. Elijas la que elijas, debe estirar al menos un 20 % a lo ancho y recuperar.
+41|Evita las telas rígidas o voluminosas, que separan el drapeado del cuerpo, y la seda o el algodón sin elasticidad, que no ajustan con este patrón. Más consejos en [cómo elegir la tela](t:fabric) y [cómo coser telas elásticas](t:stretch).
+43|Usa zigzag estrecho (ancho 1–1,5, largo 2,5–3) o remalladora y aguja para punto, y prueba antes en un retal.
+44|Tirantes finos
+45|Pega primero la entretela, cose despacio y vuélvelos con un volteador. Plánchalos con la costura detrás.
+46|Estabiliza la costura de la cremallera con tiras de entretela para que no haga ondas. Mira [cómo coser una cremallera](t:zip).
+47|Míralo antes: volver tirantes finos
+48|Volver los tirantes es el paso en el que más gente se atasca con este vestido, así que ayuda verlo antes de empezar. En este vídeo de Seamwork (en inglés) se comparan cuatro formas de hacer y volver tirantes finos: con un volteador, con una horquilla, con un cordón cosido dentro del tubo y con un método sin volver. Para este patrón, corta los tirantes de la pieza 6, pega antes la entretela y mantén el margen de 1 cm; si tu tela es muy resbaladiza, el cordón da el resultado más limpio. Después vuelve al paso Tirantes de más abajo.
+49|Margen de costura de 1 cm salvo que se indique otra cosa. Cose con puntada elástica o remalladora y plancha suavemente con un paño sobre la marcha.
+50|**Laterales del cuerpo.** Une el delantero a cada espalda por los lados.
+51|**Tirantes.** Dobla cada tirante por la mitad a lo largo, derecho con derecho, cóselo y vuélvelo con un volteador. Plancha en plano.
+52|**Vistas.** Remata los bordes inferiores de la vista del escote y de las vistas de la espalda. Sujeta los tirantes delante y detrás en los piquetes y pruébate el cuerpo para comprobar su largo.
+53|**Escote, sisas y borde de la espalda.** Dobla la vista del escote por la línea, cose las vistas a las sisas y al borde de la espalda cogiendo los tirantes; vuelve, pespuntea por dentro y plancha.
+54|**Centro trasero de la falda.** Cose la costura desde el piquete de la cremallera hasta el bajo.
+55|**Laterales de la falda.** Une el delantero y el trasero de la falda por los lados.
+56|**Falda y cuerpo.** Une la falda al cuerpo en la costura alta haciendo coincidir los centros y los laterales.
+57|**Cremallera invisible.** Cósela en la abertura del centro de la espalda y cierra las vistas sobre la cinta.
+58|**Bajo.** Dobla los 2 cm y cose con aguja doble o zigzag estrecho. Deja asentar el drapeado y dale al vestido un último planchado suave.
+60|Dibujos ilustrados de cada paso, de los tirantes finos y la vista del escote a la cremallera invisible y el bajo
+62|**Un escote que no cae.** Suele ser una tela demasiado rígida o una vista planchada con fuerza en el doblez. Elige una tela fluida y plancha el doblez suavemente, sin marcarlo.
+63|**Tirantes que se caen.** Pruébate el cuerpo antes de coser la vista y acórtalos si hace falta; el borde alto de la espalda solo funciona si los tirantes ajustan.
+64|**Una cremallera con ondas.** Las telas elásticas ceden al coser una cremallera. Pega antes tiras estrechas de entretela en los dos bordes de la abertura.
+65|**Brillos en el satén.** Plánchalo siempre por el revés o con un paño, a baja temperatura.
+67|**Fiesta:** en satén de color joya con sandalias de tacón, bolso de mano y pendientes dorados, como nuestra versión esmeralda. Añade una estola de pelo sintético o un abrigo largo las noches frías.
+68|**A diario:** en jersey de viscosa negro o estampado con una rebeca ajustada o una chaqueta corta, o con una camiseta fina debajo para un look relajado de día.
+69|**Verano:** ¿te gustan los tirantes finos? Nuestro [patrón de vestido de tirantes finos](p:spaghetti-strap-dress-sewing-pattern) gratis es una versión larga para coser después.
+70|Lava según tu tela, del revés, en programa suave, y seca en plano o en percha; no uses secadora. Plancha a baja temperatura con un paño.
+71|Para un vestido con algo más de estructura, prueba después el [patrón de vestido midi con escote cuadrado](p:square-neck-midi-dress-sewing-pattern) gratis.
+72|Sí: 1 cm en todas las costuras y 2 cm de dobladillo en la falda. El borde del escote no lleva margen porque es un doblez.
+73|¿Puedo coser este vestido lencero en satén o seda sin elasticidad?
+74|No. El cuerpo está trazado más pequeño que tus medidas y necesita al menos un 20 % de elasticidad. Elige satén elástico, crepé elástico o un jersey fluido.
+75|¿Necesito forro?
+76|No. El escote lleva su propia vista y la espalda las suyas, así que el vestido queda limpio sin forro. Con una tela muy fina, lleva una combinación debajo.
+77|Es un proyecto para principiantes con práctica, con seis piezas y nueve pasos. Los tirantes finos y la vista del escote son lo que más cuidado pide.
+78|Sí. Añade o quita lo mismo a lo largo del bajo del delantero y del trasero de la falda, siguiendo la forma de los laterales, para una versión a la rodilla o larga.

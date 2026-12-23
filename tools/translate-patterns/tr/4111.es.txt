@@ -1,0 +1,69 @@
+t|Patrón de vestido largo con manga obispo
+la|el vestido largo con manga obispo
+desc|Patrón de vestido largo con manga obispo gratis: línea A hasta el suelo, manga ranglan con puño fruncido, bolsillos y cremallera. PDF, 36 a 56.
+kw|patrón vestido largo gratis,patrón vestido manga larga mujer,patrón vestido manga obispo
+cov|Vestido largo|manga obispo
+sub|Manga ranglan y bolsillos
+1|Patrón gratis de vestido largo con manga obispo en PDF, vestido ranglan con puños fruncidos, bolsillos y cremallera invisible, tallas XXS a 4XL, SC1059
+2|**Prenda** Vestido largo hasta el suelo en línea A con mangas obispo ranglan
+3|**Tela** Crepé de viscosa o lana, challis de viscosa, sarga de rayón, lino con viscosa
+4|Este patrón gratis de vestido largo con manga obispo te da un vestido largo y recatado con hombros ranglan suaves y mangas amplias que se fruncen en un puño pulido. El delantero se corta en una pieza sin costura en la cintura, así el vestido roza el cuerpo y fluye en una línea A cómoda hasta el suelo. Dos bolsillos se esconden en los laterales y una cremallera invisible larga cierra la espalda.
+5|**Margen de costura de 1 cm** incluido · dobladillo de 2 cm · cremallera invisible de 60 cm · bolsillos en la costura · puños fruncidos de 3 cm
+7|Una manga ranglan va en una pieza del escote a la muñeca, así que no hay costura de hombro y los hombros quedan suaves y redondeados. Cada manga se ensancha hacia el antebrazo y se frunce en un puño estrecho, lo que da el volumen típico de la manga obispo. Dos pinzas cortas desde la axila dan forma al pecho, y el escote redondo se remata con una vista limpia con entretela.
+8|Patrón gratis de vestido largo con manga obispo, vista delantera de un vestido ranglan verde salvia con mangas amplias fruncidas
+9|Dibujo técnico del patrón de vestido largo con manga obispo, delantero con costuras ranglan y pinzas de pecho
+10|**Vista delantera.** Escote redondo liso, costuras ranglan del cuello a la axila, pinzas cortas de pecho y delantero de una pieza que se abre hasta el suelo.
+11|Patrón gratis de vestido largo con manga obispo, vista trasera con costuras ranglan y cremallera invisible central
+12|Dibujo técnico del vestido largo con manga obispo, espalda con costura central y cremallera invisible
+13|**Vista trasera.** Costura central con cremallera invisible larga y mangas obispo amplias fruncidas en un puño.
+14|Delante, las dos líneas diagonales del escote a la axila son las costuras ranglan, y las cortas de debajo son las pinzas de pecho. Las líneas verticales largas de la falda son solo pliegues de la tela: no hay costura en la cintura ni en el centro.
+15|Detrás, la línea vertical del medio es la costura central, y la marca corta indica el final de la cremallera. La pequeña curva de cada lateral es la abertura del bolsillo.
+16|Escote redondo liso rematado con vista y entretela, sin cuello
+17|Mangas ranglan: sin costura de hombro
+18|Mangas obispo largas fruncidas en un puño de 3 cm, sin botones
+19|Pinzas cortas de pecho desde la axila
+20|Delantero de una pieza, sin costura en la cintura, falda de línea A hasta el suelo
+21|Cremallera invisible en el centro de la espalda, abertura de 55 cm
+22|Lo que más cuidado pide son la cremallera invisible con los extremos de la vista y los puños fruncidos. Los dos se enseñan paso a paso con imágenes, y el puño es fácil si compruebas su medida alrededor de la mano antes de coserlo.
+23|Elige la talla por el pecho: el vestido es ceñido ahí, con unos 3 cm de holgura, y luego roza la cintura y la cadera. Entre dos tallas, elige la mayor. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+24|Pecho, cintura y ancho del bajo son contornos completos. El largo se mide en el centro de la espalda, de la costura del escote al bajo; el de la manga, del borde del escote a la costura del puño pasando por el hombro.
+25|4,4 m (solo la talla 42)
+26|Estimado colocando todas las piezas de cada talla, más un 8 %. El delantero se corta en una pieza de 103 a 132 cm de ancho, así que la tela de 115 cm solo sirve hasta la talla 42. Añade algo más con estampados de una dirección o telas con pelo.
+27|**Largo.** Añade o quita lo mismo en el bajo del delantero y de las dos espaldas, manteniendo el ángulo de la línea A. Guía completa: [cómo alargar o acortar un patrón](t:long).
+28|**Pecho.** Es la parte más ceñida: si tu tela no tiene nada de elasticidad, valora una talla más en el pecho y pasa a la tuya en la cadera.
+29|**Mangas y puños.** Rodea tu mano con la medida del puño de tu talla: es un anillo cerrado, así que la mano tiene que pasar. Alarga o acorta la manga entre el codo y la muñeca.
+30|**Tela principal:** 3,4 a 3,7 m de 150 cm de ancho (4,4 m de 115 cm, solo tallas 36–42)
+31|**Fondos de bolsillo:** 0,3 m de forro o batista de algodón
+32|**Entretela:** 0,3 m de termoadhesiva ligera para las vistas y los puños
+33|**Mercería:** una cremallera invisible de 60 cm
+34|**1 Delantero**: cortar 1, en una sola capa, con la tela abierta
+43|Un vestido largo con manga obispo necesita una tela de caída suave para que las mangas se abullonen con delicadeza y la falda caiga en pliegues limpios: crepé de viscosa o lana, challis de viscosa, sarga de rayón, lino con viscosa suave o crepé satén. Un poco de elasticidad (2–5 % de elastano) hace más cómodo el pecho ceñido.
+44|Evita las telas rígidas o muy gruesas: los puños fruncidos abultan y la línea A se separa del cuerpo. Para los fondos de bolsillo usa un forro ligero o batista de algodón. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo usar la entretela termoadhesiva](t:fuse).
+45|Marca los piquetes
+46|Las mangas ranglan llevan un piquete delante y dos detrás: pásalos todos, o las mangas pueden acabar intercambiadas.
+47|Dos filas de fruncido
+48|Frunce el extremo de la manga con dos filas de puntadas largas y tira a la vez de los dos hilos para un fruncido suave y regular.
+49|Plancha las pinzas sobre un cojín y las costuras ranglan hacia la manga, así la línea del hombro queda lisa.
+50|**Prepara las piezas.** Pega la entretela a las vistas del escote, las de las mangas y los puños, pasa todos los piquetes y marcas, y haz un pespunte de sujeción en el escote.
+51|**Pinzas de pecho.** Cose las dos pinzas desde el lateral del delantero y plánchalas hacia abajo sobre un cojín.
+52|**Fondos de bolsillo.** Cose un fondo a cada abertura del delantero y las espaldas, pespuntea por dentro y plánchalos hacia fuera.
+53|**Cremallera invisible y centro de la espalda.** Cose la cremallera en la costura central y cierra la costura por debajo hasta el bajo.
+54|**Laterales con bolsillos.** Une el delantero y las espaldas por los lados, cosiendo alrededor de los fondos de una sola vez.
+55|**Mangas ranglan.** Cierra cada manga y móntala en la abertura ranglan, con un piquete delante y dos detrás.
+56|**Manga fruncida y puño.** Frunce el extremo de la manga, cóselo al anillo del puño, dobla el puño y remátalo por dentro.
+57|**Vista del escote.** Une las vistas, cóselas al escote, pespuntea por dentro y vuélvelas; remata los extremos en la cremallera.
+58|**Bajo.** Dobla los 2 cm, plancha y cóselo a máquina o a mano con puntada invisible.
+60|Dibujos ilustrados de cada paso, de las pinzas de pecho al bajo
+62|**Mangas intercambiadas.** La parte de atrás de una manga ranglan lleva dos piquetes y la de delante uno: compruébalo antes de poner los alfileres, o la manga se retuerce.
+63|**Un puño demasiado estrecho para la mano.** No lleva abertura, así que prueba el anillo en tu mano antes de fruncir la manga en él.
+64|**Fruncidos desiguales.** Tira a la vez de los dos hilos y reparte el vuelo por igual, un poco más sobre la parte alta del brazo.
+65|**Una cremallera con ondas.** Usa un prensatelas para cremallera invisible, pon entretela en el margen si tu crepé es muy blando y no estires el borde al coser.
+67|**Bodas y noches especiales:** en crepé satén con sandalias de tacón y pendientes dorados pequeños. Para un vestido con costura en la cintura y manga abullonada, mira nuestro [patrón de vestido midi con manga abullonada](p:puff-sleeve-midi-dress-sewing-pattern).
+68|**A diario:** en challis de viscosa con sandalias planas o zapatillas blancas, y cazadora vaquera los días frescos.
+69|**Otoño e invierno:** en crepé de lana con botines y abrigo largo. Para un vestido largo con botones, prueba el [patrón de vestido camisero largo](p:maxi-shirt-dress-sewing-pattern).
+70|Lava antes la tela como vayas a lavar el vestido. Al crepé y la viscosa les va mejor un programa suave y secar colgados; plancha por el revés con un paño, y cierra la cremallera antes de lavar.
+71|Unos 142 cm en el centro de la espalda, del escote al bajo, así que llega al suelo con una estatura de 168 cm. Acórtalo o alárgalo por el bajo manteniendo el ángulo de la línea A.
+72|Sí, dos bolsillos ocultos en los laterales. Puedes prescindir de ellos y coser los laterales rectos.
+73|¿Puedo usar tela de 115 cm de ancho?
+74|Solo hasta la talla 42: el delantero se corta en una pieza de 103 a 132 cm de ancho. Para tallas mayores necesitas tela de 150 cm.
+75|Es un patrón de nivel intermedio por la cremallera invisible, las mangas ranglan y los puños fruncidos. Con algo de práctica se puede coser siguiendo los pasos ilustrados uno a uno.

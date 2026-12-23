@@ -1,0 +1,72 @@
+t|Patrón de falda asimétrica
+la|la falda asimétrica
+desc|Patrón de falda asimétrica gratis: falda de capa completa, corta delante y larga detrás, forrada y con cremallera invisible. PDF, tallas 36 a 56.
+kw|patrón falda asimétrica,patrón falda corta delante larga detrás,patrón falda de capa
+cov|Falda|asimétrica
+sub|Falda de capa con forro
+1|Patrón gratis de falda asimétrica en PDF, falda de capa completa corta delante y larga detrás con forro y cremallera invisible, tallas XXS a 4XL, SC1057
+2|**Prenda** Falda de capa completa asimétrica, corta delante y hasta el tobillo detrás
+3|**Tela** Satén, crepé satén, crepé, challis de viscosa, georgette (con forro)
+4|Este patrón gratis de falda asimétrica te da una falda de capa completa que es corta delante, justo encima de la rodilla, y baja hasta el tobillo detrás. Queda lisa en la cintura natural sin cinturilla, cierra con una cremallera invisible en el centro trasero y lleva forro completo, así que se mueve de maravilla al caminar. Cósela en satén para bodas y fiestas, o en una viscosa estampada para el verano.
+5|**Margen de costura de 1 cm** incluido · dobladillo de 3 cm · cremallera invisible de 20 cm · forro completo · vista de la cintura con entretela
+7|La falda es una capa completa, cortada en un delantero y dos traseros, así la tela cae en pliegues suaves y regulares por todo el contorno. En lugar de cinturilla, la cintura se remata con una vista estrecha con entretela, que deja la línea limpia y plana bajo un top metido por dentro. El forro tiene la misma forma asimétrica y se cose al borde inferior de la vista, así nada se ve por fuera.
+8|Patrón gratis de falda asimétrica, vista delantera de una falda de capa de satén champán, corta delante
+9|Dibujo técnico del patrón de falda asimétrica, delantero con el bajo corto y curvo
+10|**Vista delantera.** Cintura lisa sin cinturilla, una capa completa que cae en pliegues suaves y un bajo que sube justo por encima de la rodilla.
+11|Patrón gratis de falda asimétrica, vista trasera larga hasta el tobillo con costura central
+12|Dibujo técnico de la falda asimétrica, trasero con costura central y cremallera invisible
+13|**Vista trasera.** Trasero largo hasta el tobillo, costura central y cremallera invisible desde la cintura.
+14|Delante, la línea curva interior es el bajo corto; la línea larga de detrás es la parte trasera de la falda vista por la abertura. Las líneas verticales son solo pliegues de la tela: no hay pinzas, ni tablas, ni costura delantera.
+15|Detrás, la línea vertical del medio es la costura central, y la marca corta de arriba indica el final de la cremallera invisible.
+16|Falda de capa completa con bajo asimétrico: corta delante, hasta el tobillo detrás
+17|Cintura lisa rematada con vista y entretela, sin cinturilla
+18|Cremallera invisible en la costura central trasera, de unos 20 cm
+19|Forro completo con la misma forma asimétrica, cosido a la vista
+20|Sin pinzas, sin tablas, sin bolsillos
+21|Dobladillo de 3 cm, igualado después de dejar la falda colgada 24 horas
+22|Lo más delicado es la cremallera invisible junto con el forro y el bajo largo y curvo. Los dos se enseñan paso a paso con imágenes, y el bajo es más fácil si dejas la falda colgada toda la noche antes de igualarlo.
+23|Elige la talla por la cintura: la falda solo ajusta ahí, con alrededor de 1 cm de holgura, y la capa deja mucho espacio en la cadera. Entre dos tallas, elige la mayor; puedes entrar la costura central por encima de la cremallera. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+24|La cintura y el vuelo del bajo son contornos completos. Los largos se miden de la costura de la cintura al bajo, en el centro delantero y en el centro trasero.
+25|Estimado colocando todas las piezas de cada talla en una sola capa, más un 8 %. Los traseros miden unos 120 cm de ancho, así que la tela de 115 cm es demasiado estrecha. Añade unos 0,5 m con estampados de una dirección o telas con pelo.
+26|**Largo.** Añade o quita lo mismo a lo largo de toda la curva del bajo de la falda y del forro, así la línea asimétrica conserva su forma. Guía completa: [cómo alargar o acortar un patrón](t:long).
+27|**Cintura.** Es lo único que ajusta: entre dos tallas, corta la mayor y entra la costura central por encima de la cremallera.
+28|**Largo delantero.** Para un delantero más largo, baja poco a poco la curva del bajo desde los laterales hasta el centro.
+29|**Tela principal:** 5,1 a 5,4 m de 150 cm de ancho, o 5,2 a 5,4 m de 140 cm
+30|**Forro:** 4,9 a 5,2 m de tela de forro ligera
+31|**Entretela:** 0,3 m de termoadhesiva ligera
+32|**Mercería:** cremallera invisible de 20 cm (19 cm en las tallas 40, 46 y 54), corchete pequeño opcional
+40|Una falda de capa asimétrica necesita caída más que cuerpo: el satén o el crepé satén, el crepé, el challis de viscosa, el georgette o la gasa (siempre con forro) y el crepé de lana ligero caen en las ondas suaves que hacen esta falda. Para el forro, elige un forro ligero de poliéster o viscosa, o voile de algodón.
+41|Evita las telas rígidas, gruesas o elásticas: se separan del cuerpo y esconden la línea asimétrica. Gran parte de una falda de capa va al bies, así que haz un pespunte de sujeción en la cintura nada más cortar. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo usar la entretela termoadhesiva](t:fuse).
+42|Pespunte de sujeción en la cintura
+43|Cose a 8 mm del borde de la cintura, delante y detrás, nada más cortar, así las partes al bies no se estiran.
+44|Cuelga la falda por la cintura 24 horas antes de igualar y coser el bajo: las partes al bies bajarán.
+45|Plancha con suavidad
+46|Plancha levantando y apoyando, con un paño si es satén; nunca arrastres la plancha por el bies.
+47|**Prepara las piezas.** Pega la entretela a las vistas, pasa los piquetes y la marca de la cremallera, y haz un pespunte de sujeción en los bordes de la cintura.
+48|**Cremallera y centro trasero.** Cose la cremallera invisible en la costura central de la falda y cierra la costura por debajo.
+49|**Laterales de la falda.** Une el delantero y los traseros por los lados.
+50|**Vistas y forro.** Une las vistas por los lados y cóselas al borde superior del forro.
+51|**Laterales del forro.** Cose los laterales del forro.
+52|**Centro trasero del forro.** Cierra la costura central del forro por debajo de la abertura de la cremallera.
+53|**Forro y cremallera.** Cose la vista y el forro a la cinta de la cremallera para que el interior quede limpio.
+54|**Vista de la cintura.** Cose la vista a la cintura, pespuntéala por dentro y vuélvela.
+55|**Cuelga e iguala.** Deja la falda colgada 24 horas y luego iguala el bajo.
+56|**Bajo de la falda.** Haz un dobladillo estrecho o enrollado a lo largo de la curva.
+57|**Bajo del forro.** Recorta el forro 2–3 cm más corto que la falda y hazle el dobladillo.
+59|Dibujos ilustrados de cada paso, de la cremallera trasera al bajo del forro
+60|Tablas de tallas, medidas de la prenda terminada y cantidades de tela y forro por talla
+62|**Una cintura con ondas.** Haz el pespunte de sujeción nada más cortar y pon entretela en las vistas; maneja las piezas en plano.
+63|**Un bajo irregular.** Una falda de capa cede al bies: déjala colgada un día e iguala el bajo desde el suelo con ayuda de alguien o de un maniquí.
+64|**Una cremallera con ondas.** Usa un prensatelas para cremallera invisible y no estires el borde al bies al coserla.
+65|**Un forro que asoma.** Recórtalo 2–3 cm más corto que la falda después de igualar, y pespuntea la vista por dentro.
+67|**Noche y bodas:** en satén, con un top ceñido de manga larga o una camisola de seda y botines de tacón o sandalias, como nuestra versión champán.
+68|**A diario:** en una viscosa estampada con camiseta por dentro y sandalias planas. Para una falda más corta y divertida, prueba nuestro [patrón de minifalda globo](p:bubble-mini-skirt-sewing-pattern).
+69|**Otoño:** con un jersey grueso y botines; para una midi informal, mira el [patrón de falda vaquera de línea A](p:a-line-denim-skirt-sewing-pattern).
+70|Sigue los cuidados de tu tela: el satén y el georgette se lavan mejor a mano o en programa delicado, y se secan colgados por la cintura. Guarda la falda colgada para que conserve su caída, y plancha el bajo por el revés.
+71|Sí: 1 cm en todas las costuras y 3 cm de dobladillo en la falda, lo que deja espacio para igualar el bajo después de colgarla.
+72|¿Qué largo tiene la falda asimétrica?
+73|Unos 55 cm desde la cintura por delante, justo encima de la rodilla, y unos 106 cm por detrás, hasta el tobillo, para una estatura de 168 cm.
+74|¿Tengo que ponerle forro?
+75|El forro forma parte del patrón y da a la falda su caída suave y su movimiento. Con un crepé opaco puedes prescindir de él y rematar el borde de la vista con remalladora.
+77|No. Los traseros miden unos 120 cm de ancho, así que necesitas tela de al menos 140 cm.
+78|Es un patrón de nivel intermedio por la cremallera invisible con el forro y el bajo largo y curvo. Con algo de práctica se puede coser siguiendo los pasos ilustrados y dejando la falda colgada antes de hacer el bajo.

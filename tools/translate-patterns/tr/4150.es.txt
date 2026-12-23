@@ -1,0 +1,68 @@
+t|Patrón de vestido regencia
+la|el vestido regencia
+desc|Patrón de vestido regencia gratis: vestido largo de corte imperio con escote cuadrado, manga corta abullonada y bolsillos. PDF, 36 a 56.
+kw|patrón vestido regencia,patrón vestido corte imperio,patrón vestido largo gratis
+cov|Vestido regencia|largo
+sub|Corte imperio y manga abullonada
+1|Patrón gratis de vestido regencia en PDF, vestido largo con escote cuadrado, manga abullonada y corte imperio, tallas XXS a 4XL
+2|**Prenda** Vestido largo hasta el tobillo de corte imperio con escote cuadrado y manga abullonada
+3|**Tela** Lino, lino con viscosa, crepé o challis de viscosa, batista o popelina de algodón
+4|Este patrón gratis de vestido regencia te da un vestido largo y romántico con escote cuadrado amplio, manga corta abullonada y una costura imperio alta justo debajo del pecho. El cuerpo entallado toma forma con costuras princesa que nacen en la mitad del hombro, y la falda de línea A suave cae hasta el tobillo con dos bolsillos ocultos en los laterales.
+5|**Margen de costura de 1 cm** incluido · dobladillo de 2 cm · cremallera invisible de 60 cm · bolsillos en la costura · mangas abullonadas fruncidas
+7|El corte imperio va alto, justo debajo del pecho, y da la línea larga y elegante de un vestido de la época de la Regencia sin dejar de ser cómodo a diario. El escote cuadrado se remata con una vista con entretela, así las esquinas quedan nítidas, y cada manga corta se frunce solo en la copa para un volumen ligero y redondo.
+8|Patrón gratis de vestido regencia, vista delantera de un vestido largo de lino amarillo suave con escote cuadrado y manga abullonada
+9|Dibujo técnico del patrón de vestido regencia, delantero con escote cuadrado, corte princesa y costura imperio
+10|**Vista delantera.** Escote cuadrado amplio, costuras princesa de la mitad del hombro a la costura imperio, manga corta abullonada y dos pinzas cortas arriba de la falda.
+11|Patrón gratis de vestido regencia, vista trasera con costura central, cremallera invisible y corte princesa
+12|Dibujo técnico del vestido regencia, espalda con costura central y cremallera invisible
+13|**Vista trasera.** Costuras princesa, costura imperio alta y costura central con cremallera invisible larga.
+14|Delante, las dos líneas curvas del hombro a la costura horizontal son las costuras princesa: dan forma al pecho sin pinzas. La línea horizontal bajo el pecho es la costura imperio, y las dos líneas cortas de debajo son las pinzas de la falda.
+15|Detrás, la línea vertical del medio es la costura central, y la marca corta indica dónde acaba la cremallera. Las pequeñas curvas de los laterales de la falda son las aberturas de los bolsillos.
+16|Escote cuadrado amplio rematado con vista y entretela
+17|Corte princesa delante y detrás, desde la mitad del hombro
+18|Costura imperio alta justo debajo del pecho
+19|Mangas cortas abullonadas, fruncidas solo en la copa, con bajo liso
+20|Falda de línea A suave hasta el tobillo con pinzas delante y detrás
+21|Cremallera invisible en el centro de la espalda, abertura de unos 56 cm
+22|Lo que más cuidado pide son las esquinas del escote cuadrado y la cremallera invisible con los extremos de la vista. Los dos se enseñan paso a paso con imágenes; haz primero el pespunte de sujeción en el escote y corta los piquetes justo en las esquinas.
+23|Elige la talla por el pecho: el cuerpo es ceñido, con unos 7 a 8 cm de holgura en el pecho, y la falda roza la cadera. Entre dos tallas, elige la mayor. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+24|Pecho, bajo pecho, cadera y ancho del bajo son contornos completos. El largo se mide delante, del hombro (junto al cuello) al bajo pasando por la costura imperio; el de la manga, del hombro a su bajo.
+25|Estimado colocando todas las piezas de cada talla en el ancho de la tela, más un 8 %. Añade unos 0,4 m con estampados de una dirección o telas con pelo.
+26|**Largo.** Añade o quita lo mismo en el bajo del delantero y de los dos traseros de la falda, manteniendo el ángulo de la línea A. Guía completa: [cómo alargar o acortar un patrón](t:long).
+27|**Altura de la costura imperio.** Debe quedar justo debajo del pecho. Ponte las piezas del cuerpo por encima antes de cortar: si la costura cae sobre el pecho, alarga lo mismo el borde inferior de todas las piezas del cuerpo.
+28|**Pecho.** Las costuras princesa facilitan el ajuste: añade o quita un poco en la curva del pecho de los costados y vuelve a la línea original en el hombro y la costura imperio.
+29|**Tela principal:** 1,9 a 2,5 m de 150 cm de ancho (2,5 a 3,3 m de 115 cm)
+30|**Fondos de bolsillo:** 0,4 m de forro o batista de algodón
+31|**Entretela:** 0,3 m de termoadhesiva ligera para las vistas del escote
+32|**Mercería:** una cremallera invisible de 60 cm
+44|Un vestido largo de regencia queda mejor en un tejido plano ligero o medio con algo de caída: lino lavado, lino con viscosa, crepé o challis de viscosa, batista o voile de algodón. Una tela suave da un volumen delicado y una falda fluida; una popelina más firme, mangas más redondas y una línea con más estructura.
+45|Evita las telas gruesas o rígidas: abultan las esquinas del escote y las copas fruncidas. Un tejido con 2–3 % de elastano resulta algo más cómodo en la cadera. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo usar la entretela termoadhesiva](t:fuse).
+46|Primero, el pespunte de sujeción
+47|Hazlo en el escote cuadrado nada más cortar las piezas, girando justo en las esquinas, para que no se estire.
+48|Embebe las costuras princesa
+49|Haz coincidir los piquetes y embebe la pieza curva en la más recta; corta piquetes en el margen solo donde tire.
+50|Frunce solo la copa
+51|Frunce la manga entre los dos círculos con dos filas de puntadas largas y deja plana la parte de la axila.
+52|**Prepara las piezas.** Pega la entretela a las vistas, pasa todos los piquetes, pinzas y círculos, y haz el pespunte de sujeción en el escote cuadrado.
+53|**Costuras princesa delanteras.** Cose los costados al centro delantero embebiendo las curvas y abre las costuras sobre un cojín.
+54|**Costuras princesa de la espalda.** Cose cada costado a su centro de la misma manera.
+55|**Hombros y laterales del cuerpo.** Une el delantero y la espalda por los hombros y los laterales.
+56|**Pinzas de la falda.** Cose las pinzas del delantero y los traseros y plánchalas hacia el centro.
+57|**Bolsillos y laterales de la falda.** Cose los fondos a las aberturas y cierra los laterales alrededor.
+58|**Costura imperio.** Cose la falda al cuerpo haciendo coincidir laterales, costuras princesa y pinzas.
+59|**Cremallera invisible y centro de la espalda.** Cose la cremallera desde el escote hacia abajo y cierra el centro hasta el bajo.
+60|**Vista del escote.** Une las vistas, cóselas al escote, corta los piquetes en las esquinas, pespuntea por dentro y vuélvelas.
+61|**Mangas abullonadas.** Haz el bajo de las mangas, frunce las copas, ciérralas y móntalas en las sisas.
+62|**Bajo y planchado final.** Dobla los 2 cm de dobladillo, cóselo y dale al vestido un último planchado.
+66|**Esquinas del escote fruncidas.** Corta el piquete hasta el pespunte en cada esquina antes de volver la vista y plancha la esquina nítida desde dentro.
+67|**Una costura imperio que no coincide.** Sujeta primero las costuras princesa del cuerpo con las pinzas de la falda, y luego el resto.
+68|**Mangas sin volumen.** Tira del fruncido solo entre los círculos y repártelo por igual sobre el hombro; la axila debe quedar lisa.
+69|**Una cremallera con ondas.** Usa un prensatelas para cremallera invisible, pon entretela en el margen si la tela es muy blanda y no estires el borde al coser.
+71|**Días de verano:** en lino lavado con zapatillas blancas o sandalias planas y un bolso de paja. Para un vestido largo con mangas amplias, mira nuestro [patrón de vestido largo con manga obispo](p:bishop-sleeve-dress-sewing-pattern).
+72|**Fiestas en el jardín y bodas:** en crepé de viscosa con sandalias de tacón y pendientes de perla, o con una cinta fina atada en la costura imperio.
+73|**Días más frescos:** con una rebeca corta o una cazadora vaquera y botines. Para un estilo más corto con escote cuadrado, prueba el [patrón de vestido midi con manga abullonada](p:puff-sleeve-midi-dress-sewing-pattern).
+74|Lava antes la tela como vayas a lavar el vestido. Lávalo del revés con la cremallera cerrada, cuélgalo para secar y plancha con un paño, dando forma con cuidado a las mangas.
+75|Unos 145 a 151 cm del hombro al bajo, así que llega al tobillo con una estatura de 168 cm. Acórtalo o alárgalo por el bajo de las piezas de la falda.
+76|Sí, dos bolsillos ocultos en los laterales de la falda. Puedes prescindir de ellos y coser los laterales rectos.
+77|Sí. Acorta lo mismo el delantero y los traseros de la falda por el bajo para un largo midi; deja al menos 20 cm por debajo de las aberturas de los bolsillos.
+78|Es un patrón de nivel intermedio por el corte princesa, la vista del escote cuadrado y la cremallera invisible. Con algo de práctica se puede coser siguiendo los pasos ilustrados uno a uno.

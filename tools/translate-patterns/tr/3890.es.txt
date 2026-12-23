@@ -1,0 +1,72 @@
+t|Patrón de vestido con cuello alto
+la|el vestido con cuello alto
+desc|Patrón de vestido con cuello alto gratis: vestido midi entallado de manga larga en punto roma, sin pinzas y con cremallera invisible. PDF, tallas 36 a 56.
+kw|patrón vestido cuello alto,patrón vestido punto roma,patrón vestido midi manga larga
+cov|Vestido midi|cuello alto
+sub|Manga larga, sin pinzas
+1|Patrón gratis de vestido con cuello alto en PDF, vestido midi entallado de manga larga con cuello tira, tallas XXS a 4XL, SC1048
+2|**Prenda** Vestido midi entallado con cuello alto y manga larga
+3|**Tela** Punto roma, doble punto, crepé scuba, jersey grueso o canalé firme
+5|Este patrón gratis de vestido con cuello alto te da un vestido midi pulido y ceñido con un cuello tira de 3 cm, mangas largas ajustadas y una falda recta que llega a media pantorrilla. Está trazado para puntos estables como el roma, no lleva ninguna pinza y cierra con dos cremalleras invisibles, así que se ve sencillo y limpio por todos los lados.
+6|**Margen de costura de 1 cm** incluido en todas las piezas · dobladillo de 2 cm en el vestido y las mangas · cremalleras invisibles de 20 y 30 cm
+8|El delantero y la espalda se cortan cada uno en una pieza larga del hombro al bajo, así que la forma viene solo de los laterales y de la costura central: no hay ni una pinza. El cuello alto es un cuello tira de verdad, con entretela y rematado por dentro con vistas delante y detrás, y se abre en la espalda con un botón pequeño por encima de la cremallera.
+9|Patrón gratis de vestido con cuello alto, vista delantera de un vestido midi negro de punto roma con manga larga y cuello tira
+10|Dibujo técnico del patrón de vestido con cuello alto, delantero con cuello tira y mangas largas ajustadas
+11|**Vista delantera.** Cuello alto de 3 cm, mangas largas montadas y un delantero liso sin pinzas ni costuras, con forma solo en los laterales.
+12|Patrón gratis de vestido con cuello alto, vista trasera con costura central, cremallera invisible y cuello con un botón
+13|Dibujo técnico del vestido con cuello alto, vista trasera
+14|**Vista trasera.** Una costura central recta con una cremallera invisible corta en el cuello, y el cuello tira que cierra con un botón pequeño.
+15|Delante, la doble línea curva del cuello es el cuello tira: las líneas interiores son su parte de dentro vista desde delante, y las verticales cortas marcan la abertura del centro de la espalda. Las líneas largas y curvas desde los hombros son las costuras de las mangas, y las curvas de los lados muestran la forma de los laterales, no pinzas.
+16|Detrás, la línea larga del medio es la costura central. La línea corta que la cruza bajo el cuello marca el final de la cremallera invisible, y el círculo pequeño de arriba es el botón. La falda no lleva abertura.
+17|Cuello tira alto de 3 cm con cierre de un botón en la espalda
+18|Escote rematado por dentro con vistas delante y detrás
+19|Mangas largas ajustadas y montadas con dobladillo de 2 cm
+20|Sin pinzas: el ajuste viene de los laterales y de la costura central
+21|Costura central en la espalda con cremallera invisible de 20 cm en el cuello
+22|Cremallera invisible de 30 cm en el lateral izquierdo
+23|Falda midi recta, unos 120 cm desde el escote trasero
+24|Es un vestido atemporal para la oficina, las cenas y los días fríos, y un buen siguiente paso si ya coses camisetas de punto: aprenderás un cuello tira con vista, dos cremalleras invisibles y mangas montadas en un punto estable.
+25|Mide el pecho por la parte más ancha y busca la talla en la tabla; luego comprueba la cintura y la cadera. El vestido es ceñido: entre dos tallas, elige la mayor. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+27|El vestido lleva unos 3 a 4 cm de holgura en pecho, cintura y cadera. Los largos se miden en el centro de la espalda sin márgenes de costura; el brazo y el bajo de la manga son el contorno completo de una manga.
+28|Estimado con todas las piezas de cada talla en una sola capa (el delantero se corta entero), más un 8 % por encogimiento y para enderezar la tela. Compra algo más con estampados de una dirección y lava la tela antes de cortar.
+29|**Largo.** La falda acaba a media pantorrilla y es recta, así que puedes acortar lo mismo el delantero y las dos espaldas por el bajo para un vestido a la rodilla. Guía completa: [cómo alargar o acortar un patrón](t:long).
+30|**Espacio para caminar.** La falda es una columna recta y estrecha. Para dar pasos más largos, deja abiertos los últimos 25 a 30 cm de la costura central y pespuntea los márgenes hacia los lados.
+31|**Tela principal:** 1,6 a 2,9 m de un punto estable con 20 a 40 % de elasticidad y buena recuperación
+32|**Entretela:** 0,3 m de termoadhesiva elástica para punto, para el cuello y las vistas
+33|**Cremalleras:** una invisible de 20 cm y una invisible de 30 cm
+34|**Botón:** uno de 1 cm para el cuello
+35|**Herramientas:** aguja para punto o stretch, prensatelas para cremallera invisible, aguja doble para los bajos (opcional)
+36|Cinta termoadhesiva para las costuras de las cremalleras (opcional), alfileres o pinzas, tiza
+42|**6 Cuello tira con cierre trasero**: cortar 2 + 2 en entretela (dibujado entero)
+44|Este vestido necesita un punto estable con 20 a 40 % de elasticidad a lo ancho y buena recuperación. El punto roma da el aspecto liso y mate de nuestra versión negra y mantiene el cuello en pie; el doble punto y el crepé scuba van igual de bien, y un jersey grueso o un canalé firme dan un vestido más suave y abrigado para el invierno.
+45|Un tejido plano medio con 3 a 5 % de elastano puede funcionar gracias a las dos cremalleras, pero quedará más ceñido: sube una talla y prueba antes el cuerpo. Más consejos en [cómo elegir la tela](t:fabric) y [cómo coser telas elásticas](t:stretch).
+46|Ajuste ceñido con 3 a 4 cm de holgura y sin pinzas. Si estás entre dos tallas, hilvana los laterales y pruébate el vestido antes de la cremallera lateral.
+47|Solo puntos estables, o un tejido plano elástico en una talla más. Usa aguja para punto y zigzag estrecho o puntada elástica, y no estires las costuras.
+49|Dos cremalleras invisibles, en el escote trasero y en el lateral izquierdo. Mira [cómo coser una cremallera](t:zip).
+50|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho con zigzag estrecho, puntada elástica o remalladora, y plancha cada costura antes de cruzarla con otra.
+51|**Prepara.** Pega entretela elástica a la vista del escote delantero, a las dos de la espalda y a las dos piezas del cuello. Haz un pespunte de sujeción en el escote a 8 mm del borde y remata los bordes del centro de la espalda y del lateral izquierdo donde van las cremalleras.
+52|**Hombros.** Une el delantero a las dos espaldas por los hombros, remata los márgenes y ábrelos con la plancha.
+53|**Cuello tira.** Une las dos piezas derecho con derecho por el borde superior y los dos extremos cortos, recorta, vuelve y plancha. Haz el ojal y cose el botón en las marcas; luego hilvana el cuello al escote haciendo coincidir el centro delantero, los hombros y las marcas del centro de la espalda.
+54|**Cremallera trasera.** Cose la cremallera invisible de 20 cm en la costura central desde el cuello hasta la marca ZIP, y cierra el resto de la costura hasta el bajo.
+55|**Vista del escote.** Une las vistas por los hombros y remata el borde exterior. Cósela sobre el cuello tira a lo largo del escote, recorta, corta piquetes y pespuntea por dentro; vuélvela, dobla los extremos en la cremallera y fíjalos a la cinta con puntada invisible.
+56|**Laterales.** Cose el lateral derecho de la axila al bajo. Cose el izquierdo por encima y por debajo de las marcas ZIP, dejando unos 24 cm abiertos.
+57|**Cremallera lateral.** Cose la cremallera invisible de 30 cm en la abertura del lateral izquierdo, cerrada por los dos extremos, y fija las cintas a los márgenes.
+58|**Mangas.** Haz el pespunte de embebido en las copas, cierra las mangas y haz su dobladillo de 2 cm. Monta cada manga en su sisa haciendo coincidir los piquetes, con el superior en el hombro.
+59|**Bajo.** Pruébate el vestido, remata el borde, dobla 2 cm y cose con aguja doble o zigzag estrecho. Dale un último planchado con un paño sobre el cuello.
+61|Dibujos ilustrados de cada paso, del cuello tira y la vista del escote a las dos cremalleras invisibles y el bajo
+63|**Un cuello que se cae.** Pon entretela elástica en las dos piezas y recorta los márgenes por dentro, así se mantiene en pie sin quedar rígido.
+64|**Costuras de cremallera con ondas.** El punto se estira al coser las cremalleras. Pega antes una tira de cinta termoadhesiva en los márgenes y deja que la máquina arrastre la tela.
+65|**Una vista que se sale.** Pespuntéala por dentro hasta donde llegues, fíjala a las costuras de los hombros y plancha el escote con un paño.
+66|**Demasiado justo en la cadera.** Hilvana los laterales y pruébate el vestido antes de la cremallera lateral; con solo 3 a 4 cm de holgura, una tela que estire menos puede pedir la talla siguiente.
+68|**Oficina:** en punto roma negro o gris oscuro con un abrigo largo de lana, bailarinas de punta o botines y pendientes pequeños.
+69|**De noche:** con botas de tacón, joyas doradas y un cinturón fino en la cintura. Para un escote más suave, prueba nuestro [patrón de vestido midi con escote cuadrado](p:square-neck-midi-dress-sewing-pattern) gratis.
+70|**Fin de semana:** en canalé con zapatillas blancas y cazadora vaquera, o compáralo con nuestro [patrón de vestido midi con manga abullonada](p:puff-sleeve-midi-dress-sewing-pattern) gratis para una opción en tejido plano.
+71|Lava a 30 °C en programa suave, del revés y con las dos cremalleras cerradas. Seca en plano o en percha, nunca en secadora, y plancha a baja temperatura con un paño sobre el cuello.
+72|**Más vestidos gratis:** si te gustan las formas fáciles y holgadas, prueba después nuestro [patrón de vestido con manga murciélago](p:batwing-dress-sewing-pattern).
+73|Sí: 1 cm en todas las costuras y 2 cm de dobladillo en el vestido y en las dos mangas.
+74|Elige por el pecho en la tabla de tallas y luego comprueba la cintura y la cadera. El vestido es ceñido, con unos 3 a 4 cm de holgura. Entre dos tallas, elige la mayor.
+76|Está trazado para puntos estables como el roma. Un tejido plano con 3 a 5 % de elastano también funciona gracias a las dos cremalleras invisibles, pero quedará más ceñido: sube una talla y haz antes una prueba del cuerpo.
+78|Una cremallera invisible corta de 20 cm en el centro de la espalda abre el cuello para pasar la cabeza, y una de 30 cm en el lateral izquierdo deja pasar la cintura entallada por el pecho y la cadera. Las dos desaparecen en las costuras.
+79|¿Es difícil coser este vestido con cuello alto?
+80|Es un proyecto de nivel intermedio. Solo tiene seis piezas y ninguna pinza, pero coserás un cuello tira con vista, dos cremalleras invisibles y mangas montadas en punto.
+82|Sí. El patrón está trazado para una estatura de 168 cm y acaba a media pantorrilla. La falda es recta, así que puedes acortarla por el bajo para un vestido a la rodilla sin cambiar nada más.

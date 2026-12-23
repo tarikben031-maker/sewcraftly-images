@@ -1,0 +1,69 @@
+t|Patrón de vestido cruzado con manga acampanada
+la|el vestido cruzado
+desc|Patrón de vestido cruzado gratis: vestido largo de punto con escote de pico cruzado, manga ranglan acampanada y falda recta. PDF, tallas 36 a 56.
+kw|patrón vestido cruzado,patrón vestido cruzado mujer,patrón vestido cruzado largo
+cov|Vestido cruzado|largo
+sub|Manga ranglan acampanada
+1|Patrón gratis de vestido cruzado en PDF, vestido largo de falso cruzado con manga acampanada y costuras ranglan, tallas XXS a 4XL, SC1047
+2|**Prenda** Vestido largo de falso cruzado con manga ranglan acampanada
+3|**Tela** Crepé de punto, crepé scuba, jersey ITY, jersey de viscosa o mate
+4|Este patrón gratis de vestido cruzado te da un vestido largo y elegante de falso cruzado con escote de pico, mangas ranglan que se abren en campanas amplias y una falda recta hasta el tobillo. Está trazado para puntos elásticos, así que roza el cuerpo y se pone por la cabeza con solo una cremallera invisible corta en el escote trasero.
+5|**Margen de costura de 1 cm** incluido en todas las piezas · dobladillo de 2 cm en la falda y las mangas · cremallera invisible de 20 cm
+7|Dos delanteros cruzados, cada uno con una pinza corta lateral de pecho, se cosen en una costura en la cintura natural, así el cruce parece de verdad pero no se abre en todo el día. Las mangas ranglan van del escote a la axila y se abren en campanas largas que se mueven con cada paso, y el escote de pico se remata con una vista con entretela que sigue por el borde del cruce hasta la cintura.
+8|Patrón gratis de vestido cruzado, vista delantera de un vestido largo verde esmeralda de crepé de punto con escote de pico y manga acampanada
+9|Dibujo técnico del patrón de vestido cruzado, delantero con escote de pico cruzado, pinzas de pecho y mangas ranglan acampanadas
+10|**Vista delantera.** Escote de pico cruzado con el delantero derecho sobre el izquierdo, pinzas laterales cortas, costuras ranglan y una costura recta en la cintura sobre la falda recta.
+11|Patrón gratis de vestido cruzado, vista trasera con costura central, mangas ranglan y costura en la cintura
+12|Dibujo técnico del vestido cruzado, vista trasera
+13|**Vista trasera.** Una costura central recta con una cremallera invisible corta en el cuello, costuras ranglan, costura en la cintura y una falda lisa sin abertura.
+14|Delante, la línea diagonal larga del hombro a la cintura es el borde del delantero derecho que cruza sobre el izquierdo; la vertical corta dentro del escote es la cremallera trasera vista por el pico. Las líneas horizontales cortas de los lados son las pinzas de pecho, y las curvas del cuello a la axila son las costuras ranglan. Las líneas dentro de la manga derecha son solo pliegues de caída.
+15|Detrás, la línea larga del medio es la costura central, y la corta que la cruza junto al cuello marca el final de la cremallera. No hay pinzas detrás ni abertura en la falda.
+16|Escote de pico de falso cruzado, rematado con vista y entretela hasta la cintura
+17|Mangas ranglan que se abren en campanas largas, con dobladillo de 2 cm
+18|Pinzas laterales cortas de pecho en cada delantero
+19|Costura en la cintura natural y falda recta hasta el tobillo
+20|Costura central en la espalda con cremallera invisible de 20 cm en el cuello
+21|Es un vestido precioso para bodas, noches especiales y cenas de fiesta, y un buen paso adelante si ya coses camisetas de punto: aprenderás mangas ranglan, la vista de un cruce y una cremallera invisible corta en tela elástica.
+22|Mide el pecho por la parte más ancha y busca la talla en la tabla; luego comprueba la cintura y la cadera. El vestido es ceñido y está trazado para punto: entre dos tallas, elige por el pecho. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+23|La cadera terminada es alrededor de 1 cm menor que la del cuerpo: la elasticidad del punto da la comodidad. Los largos se miden en el centro de la espalda sin márgenes de costura; el bajo de la manga es el contorno completo de una manga.
+24|Estimado con todas las piezas de cada talla en una sola capa, más un 8 % por encogimiento y para enderezar la tela. Compra algo más con estampados de una dirección y lava la tela antes de cortar. Una cremallera invisible más larga también sirve: acórtala por abajo.
+25|**Largo.** La falda acaba en el tobillo. Para un largo midi, acorta lo mismo el delantero y los dos traseros de la falda por el bajo; es recta, así que no cambia nada más. Guía completa: [cómo alargar o acortar un patrón](t:long).
+26|**Espacio para caminar.** La falda es una columna estrecha. Para dar pasos más largos, deja abiertos los últimos 30 a 40 cm de la costura central y pespuntea los márgenes hacia los lados.
+27|**Tela principal:** 2,0 a 3,4 m de un punto de peso medio con caída suave y 25 a 40 % de elasticidad
+28|**Entretela:** 0,5 m de termoadhesiva elástica para punto, para las vistas
+29|**Cremallera:** una invisible de 20 cm
+30|**Herramientas:** aguja para punto o stretch de 75 a 80, aguja doble para los bajos (opcional), prensatelas para cremallera invisible
+40|Este vestido necesita un punto con buena caída y 25 a 40 % de elasticidad a lo ancho. Un crepé de punto o un crepé scuba da el aspecto liso y algo mate de nuestra versión esmeralda y sostiene bien la falda recta; el jersey ITY, el de viscosa con elastano y el mate son más suaves y dan aún más movimiento a las mangas. El punto roma también sirve para un vestido con más estructura.
+41|Los tejidos planos no sirven: el vestido no lleva cremallera lateral y solo tiene una abertura corta en el escote trasero. Más consejos en [cómo elegir la tela](t:fabric) y [cómo coser telas elásticas](t:stretch).
+42|Ajuste ceñido en el cuerpo y la cadera. Si estás entre dos tallas, hilvana los delanteros en la cintura y pruébate el cuerpo antes de la cremallera.
+43|Solo puntos. Usa aguja para punto, puntada elástica o remalladora, y no estires los bordes largos del cruce al coser.
+44|Una cremallera invisible corta en el escote trasero. Mira [cómo coser una cremallera](t:zip).
+45|Margen de costura de 1 cm salvo que se indique otra cosa. Cose derecho con derecho con puntada elástica o remalladora y plancha cada costura antes de cruzarla con otra.
+46|**Prepara.** Pega entretela elástica a las vistas de las mangas, del escote delantero y de la espalda. Haz un pespunte de sujeción a 8 mm del borde en el cruce de cada delantero, el escote de cada manga y el de la espalda, sin estirar.
+47|**Pinzas de pecho.** Cose las pinzas cortas de los dos delanteros, del lateral a la punta, anuda los hilos y plánchalas hacia abajo.
+48|**Laterales del cuerpo.** Une cada delantero a su espalda por el lateral. Ya tienes una mitad izquierda y una derecha.
+49|**Mangas.** Cierra cada manga y haz su dobladillo: dobla 2 cm y cose con aguja doble embebiendo la curva. Monta la manga en la sisa ranglan de una sola vez, con el borde de un piquete delante y el de dos detrás.
+50|**Vista del escote.** En cada mitad, une la vista del escote delantero, la de la manga y la de la espalda haciendo coincidir las costuras ranglan, y remata el borde exterior. Cósela al escote desde la cintura, subiendo por el cruce, sobre la manga y hasta el centro de la espalda. Recorta, corta piquetes, pespuntea por dentro, vuélvela y fíjala a las costuras ranglan.
+51|**Cruza los delanteros.** Coloca el derecho sobre el izquierdo para que las dos líneas del centro delantero coincidan en la cintura, alinea los piquetes e hilvana el borde de la cintura.
+52|**Cremallera y centro de la espalda.** Cose la cremallera invisible de 20 cm en la costura central desde el cuello hasta la marca ZIP y cierra la costura hasta la cintura. Dobla los extremos de la vista y fíjalos a la cinta con puntada invisible.
+53|**Falda.** Une el delantero a los dos traseros por los lados y cose la costura central de la falda de la cintura al bajo.
+54|**Costura de la cintura.** Mete la falda dentro del cuerpo, derecho con derecho, y haz coincidir los laterales, el centro de la espalda y el punto donde se cruzan los delanteros con el centro delantero de la falda. Cose, repasa a 6 mm hacia dentro y remata.
+55|**Bajo.** Pruébate el vestido, remata el borde, dobla 2 cm y cose con aguja doble o zigzag estrecho. Dale un último planchado con un paño.
+57|Dibujos ilustrados de cada paso, de las mangas ranglan y la vista del cruce a la cremallera invisible y el bajo
+59|**Bordes del cruce con ondas.** Los bordes largos van en diagonal y se estiran con facilidad. Hazles primero un pespunte de sujeción, añade una cinta si tu punto es muy blando y no tires de la tela al coser la vista.
+60|**Un escote que se abre.** Hilvana los delanteros cruzados en la cintura y pruébate el cuerpo antes de cerrar la espalda. Pespuntea la vista por dentro hasta donde llegues para que gire hacia el interior.
+61|**Costuras ranglan fruncidas.** Haz coincidir los piquetes (uno delante, dos detrás) y cose con la manga arriba, dejando que la máquina arrastre el punto.
+62|**Una cremallera que se ve.** Plancha los dientes en plano por el revés, aparta la vista y cose tan cerca de los dientes como permita el prensatelas para cremallera invisible.
+64|**Invitada de boda:** en crepé de punto esmeralda o burdeos con sandalias de tacón, pendientes dorados pequeños y un bolso de mano.
+65|**De noche:** en jersey mate negro con un cinturón fino sobre la costura de la cintura. Para otra silueta larga, prueba nuestro [patrón de vestido largo con escote halter](p:halter-neck-maxi-dress-sewing-pattern) gratis.
+66|**De día:** en jersey ITY de flores suaves con sandalias planas y cazadora vaquera, o compáralo con nuestro [patrón de vestido camisero largo](p:maxi-shirt-dress-sewing-pattern) gratis para una opción en tejido plano.
+67|Lava a 30 °C en programa suave, del revés y con la cremallera cerrada. Seca en plano o en percha, nunca en secadora, y plancha a baja temperatura con un paño.
+68|¿Buscas otro vestido para los días de calor? Nuestro [patrón de vestido con escote cuadrado](p:square-neck-midi-dress-sewing-pattern) también es gratis, en tallas XXS a 4XL.
+69|Sí: 1 cm en todas las costuras y 2 cm de dobladillo en la falda y las mangas. Los bordes exteriores de las vistas solo se rematan.
+70|Elige por el pecho en la tabla de tallas, no por la que sueles comprar. El vestido es ceñido y está hecho para punto: la cadera terminada es alrededor de 1 cm menor que la del cuerpo, y la elasticidad lo absorbe. Si tu tela estira menos de un 25 %, sube una talla.
+71|¿Es un vestido cruzado de verdad?
+72|Es un falso cruzado: los dos delanteros van cosidos en la costura de la cintura, así el escote no se mueve, no hay nada que atar y nada se abre. Una cremallera invisible corta en el escote trasero permite ponérselo por la cabeza.
+73|No. Con solo una cremallera corta en el escote trasero, la costura de la cintura tiene que estirar para pasar por los hombros. Usa un punto con 25 a 40 % de elasticidad: crepé de punto, crepé scuba, jersey ITY, jersey de viscosa o mate.
+74|¿Es difícil coser este vestido cruzado?
+75|Es un proyecto para principiantes con práctica. Tiene ocho piezas, y practicarás pinzas, mangas ranglan, la vista del escote, el cruce de los delanteros y una cremallera invisible corta, todo en punto.
+76|Sí. El patrón está trazado para una estatura de 168 cm y acaba en el tobillo. Acorta lo mismo el delantero y los dos traseros de la falda por el bajo para un largo midi.
