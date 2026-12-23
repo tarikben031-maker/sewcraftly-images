@@ -1,0 +1,88 @@
+la|il pigiama
+desc|Cartamodello pigiama donna gratis: maglia aderente a maniche lunghe e pantaloni larghi con elastico in vita e tasche. PDF da stampare, taglie 40–60.
+cov|Pigiama|donna
+sub|Maglia e pantaloni con elastico
+1|Cartamodello pigiama donna gratis in PDF, maglia aderente a maniche lunghe e pantaloni larghi con elastico in vita, taglie da XXS a 4XL, SC1050
+2|**Capo** Pigiama in due pezzi: maglia a maniche lunghe in jersey + pantaloni larghi da infilare
+3|**Taglie** Maglia 40 – 60 (US 00–22, XXS – 4XL) · Pantaloni XS – XL
+4|**Stoffa** Jersey elastico per la maglia; flanella di cotone, popeline, vichy o doppia garza per i pantaloni
+5|**Pezzi** 10 (4 per la maglia, 6 per i pantaloni)
+6|Questo cartamodello pigiama donna gratuito ti dà due pezzi facili per le serate sul divano e le mattine lente: una maglia aderente a maniche lunghe in jersey morbido e pantaloni larghi a vita alta con elastico e tasche laterali. Cucili coordinati per un classico pigiama di Natale, oppure abbina una maglia in tinta unita a pantaloni di flanella a quadri, come nella nostra versione.
+7|**Margine di cucitura di 1 cm** compreso su tutti i pezzi · orli di 2 cm sulla maglia · orlo di 5 cm sui pantaloni · elastico alto 4 cm · senza zip né bottoni
+9|La parte sopra del pigiama è una semplice maglia aderente in jersey. Lo scollo girocollo è rifinito con un bordo stretto di 1 cm che avvolge il bordo vivo ed è impunturato a filo, quindi è pulito da entrambi i lati. Le maniche si cuciono in piano prima dei fianchi, il che le rende molto più facili su un capo aderente. I pantaloni sono la metà rilassata del set: vita alta, gambe dritte e larghe, cinturino arricciato con elastico e file di impunture, e due tasche nascoste nelle cuciture laterali.
+10|Cartamodello pigiama donna gratis, vista davanti di una maglia color avorio e pantaloni larghi in flanella a quadri rossi
+11|Disegno tecnico del cartamodello pigiama donna, davanti della maglia a maniche lunghe e dei pantaloni larghi
+12|**Vista davanti.** Una maglia aderente con girocollo bordato e maniche lunghe a giro, sopra pantaloni larghi con cinturino elastico arricciato e tasche laterali nascoste.
+13|Cartamodello pigiama donna gratis, vista dietro della maglia a maniche lunghe e dei pantaloni larghi con elastico in vita
+14|Disegno tecnico del pigiama donna, dietro della maglia e dei pantaloni
+15|**Vista dietro.** Un dietro liscio sulla maglia, appena più lungo del davanti, e lo stesso cinturino arricciato con gambe dritte e larghe sui pantaloni.
+16|Sulla maglia, la doppia linea tratteggiata intorno al collo è il bordo con la sua impuntura a filo. Le linee curve ai lati mostrano la leggera modellatura in vita; non ci sono pinces.
+17|Sui pantaloni, le linee corte sotto il cinturino sono le arricciature create dall'elastico, e le linee tratteggiate sul cinturino sono le file di impunture. La linea inclinata vicino a ogni fianco davanti è l'apertura della tasca, e quella tratteggiata in fondo a ogni gamba è l'orlo alto.
+18|Maglia aderente con leggera vestibilità negativa, per jersey che cede almeno del 30%
+19|Girocollo rifinito con un bordo chiuso di 1 cm, impunturato a filo
+20|Maniche lunghe aderenti, cucite in piano; corpo appena più lungo dietro
+21|Pantaloni a vita alta da infilare: senza zip, senza bottoni, senza cordoncino
+22|Cinturino davanti e dietro separati con elastico alto 4 cm e tre file di impunture
+23|Tasche laterali con sacchetto ripiegato, sottoimpuntura e travette di rinforzo
+24|Gambe dritte e larghe, interno gamba di 71 cm, con orlo alto 4 cm piegato due volte
+25|Maglia e pantaloni sono in file separati, quindi puoi cucire un solo pezzo oppure ognuno in una taglia diversa. La maglia è lo stesso modello aderente del nostro [cartamodello maglia donna maniche lunghe](p:long-sleeve-tee-sewing-pattern) gratuito, qui abbinata ai pantaloni per fare un completo.
+26|Scegli la maglia in base al seno e i pantaloni in base ai fianchi: in vita c'è l'elastico, quindi conta soprattutto il giro fianchi. Puoi mescolare le taglie, per esempio maglia 46 con pantaloni L. Non sai come misurare? Vedi [come prendere le misure](t:mes) e [come scegliere la taglia](t:size).
+27|Maglia: dalla 40 alla 60 (US 00–22), costruita per una statura di 168 cm. Pantaloni: da XS a XL, costruiti per 164 cm, interno gamba di 71 cm. Le taglie in lettere sono solo indicative: scegli sempre in base alle misure.
+28|Misure del corpo: la maglia
+29|Il torace finito è appena più piccolo del seno: questa vestibilità negativa rende la maglia aderente, quindi serve una maglina elastica.
+30|Misure del corpo e del capo finito: i pantaloni
+31|La vita allargata è il massimo che il cinturino raggiunge per infilare i pantaloni. Le lunghezze dell'elastico comprendono 2 cm di sovrapposizione e sono stampate anche sul cartamodello. Interno gamba di 71 cm per tutte le taglie.
+32|1,5 m (XS)
+33|2,4 m (da M a XL)
+34|Dalla taglia M dei pantaloni in su, davanti e dietro non stanno più affiancati su una stoffa alta 150 cm: da qui il salto. Aggiungi 10–20 cm per quadri, righe o fantasie a un solo verso, e lava tutte e due le stoffe prima di tagliare.
+35|**Lunghezza.** Allunga o accorcia la maglia tra la tacca della vita e l'orlo, e le maniche tra gomito e polso. Sui pantaloni aggiungi o togli la stessa misura davanti e dietro. Guida completa: [come allungare o accorciare un cartamodello](t:long).
+36|**Vita comoda.** Un pigiama deve essere comodo. Prova i pantaloni dopo aver infilato l'elastico e accorcialo o allungalo di qualche centimetro prima di chiudere l'apertura.
+37|**Maglia:** 1,2–1,7 m di jersey che ceda almeno del 30% (jersey di cotone con elastan, viscosa, modal o bambù, costina sottile o interlock)
+38|**Pantaloni:** 1,5–2,6 m di un tessuto non elastico morbido, da leggero a medio (flanella di cotone, popeline, vichy, doppia garza, seersucker)
+39|**Elastico:** a maglia, alto 4 cm, con la lunghezza della tabella
+40|Ago a punta tonda o stretch per la maglia, ago universale per i pantaloni
+41|Filo di poliestere, una spilla da balia, facoltativi nastro di rinforzo o elastico trasparente per le spalle e ago gemello
+42|**Maglia 1 Davanti**, **Maglia 2 Dietro**: tagliare 1 di ciascuno, in un solo strato
+44|**Maglia 4 Bordo dello scollo**: tagliare 1, nel senso dell'elasticità
+45|**Pantaloni 1 Davanti**, **Pantaloni 2 Dietro**: tagliare 2 di ciascuno
+46|**Pantaloni 3 Sacchetto tasca**: tagliare 2
+47|**Pantaloni 4 e 5 Cinturino davanti e dietro**: tagliare 1 di ciascuno sulla piega
+48|**Pantaloni 6 Lunghezza dell'elastico**: solo come guida
+50|Per la maglia scegli una maglina morbida che ceda almeno del 30% in larghezza e torni in forma: 10 cm di stoffa devono arrivare a 13 cm. Il jersey di cotone con elastan è il più facile; quelli di viscosa, modal e bambù sono piacevolissimi a letto ma un po' più scivolosi da cucire. I tessuti non elastici non vanno bene per questa maglia.
+51|Per i pantaloni conta la morbidezza. La flanella di cotone garzata è la scelta calda per l'inverno e il classico dei quadri di Natale, popeline e vichy sono più freschi, doppia garza e seersucker perfetti per l'estate. Evita le stoffe rigide o spesse, che rendono grosso il cinturino arricciato. Altri consigli in [come scegliere la stoffa](t:fabric) e [come cucire le stoffe elastiche](t:stretch).
+52|Due stoffe
+53|Cuci prima la maglia in jersey con un punto elastico o la tagliacuci, poi passa al punto dritto e a un ago universale per i pantaloni.
+54|Bordo dello scollo
+55|È la parte più delicata della maglia. Stira prima le pieghe, fai combaciare le tacche e tira solo il bordo, mai lo scollo.
+56|Tasche
+57|Leggi una volta i passaggi delle tasche prima di iniziare, fai la sottoimpuntura dell'apertura e aggiungi le travette, così le tasche resistono all'uso di tutti i giorni.
+58|Cartamodello PDF gratis, un file per taglia per ogni pezzo: maglia dalla 40 alla 60 (US 00–22), pantaloni da XS a XL. Condividi il tuo capo con **#sewcraftly**!
+59|Stampa la pagina 1 al 100% e controlla il quadrato di prova: 10 cm nei file della maglia, 5 cm in quelli dei pantaloni. È il tuo primo cartamodello PDF? Leggi [come stampare e assemblare un cartamodello PDF](t:print).
+60|Margine di cucitura di 1 cm, salvo diversa indicazione. Cuci la maglina con la tagliacuci o uno zigzag stretto, i tessuti non elastici a punto dritto, e stira man mano.
+61|**Maglia: spalle.** Se vuoi, rinforza le spalle dietro con il nastro, poi unisci davanti e dietro alle spalle e stira verso il dietro.
+62|**Maglia: bordo dello scollo.** Chiudi il bordo ad anello, stira le pieghe, appuntalo allo scollo sulle tacche e cuci nella piega tirando leggermente il bordo. Avvolgilo verso l'interno e impuntura a filo dal dritto.
+63|**Maglia: maniche.** Cuci ogni manica al giromanica in piano, facendo combaciare la tacca singola con il davanti, quella doppia con il dietro e quella in alto con la spalla.
+64|**Maglia: fianchi e orli.** Con una sola cucitura vai dall'orlo della manica, passando sotto il braccio, fino al fondo. Piega gli orli di 2 cm su maniche e corpo e cucili a zigzag o con l'ago gemello.
+65|**Pantaloni: tasche.** Cuci ogni sacchetto a un davanti tra i cerchietti, incidi, fai la sottoimpuntura e ripiegalo all'interno. Chiudi il fondo del sacchetto, fai una travetta alle due estremità dell'apertura e imbastisci il sacchetto al suo posto.
+66|**Pantaloni: gambe.** Cuci fianchi e interni gamba lasciando libero il bordo della tasca davanti, poi cuci il cavallo dal davanti al dietro e ripassa due volte la curva.
+67|**Pantaloni: cinturino.** Unisci ad anello il cinturino davanti e quello dietro, cucilo all'interno dei pantaloni, ripiegalo sul dritto e impuntura, lasciando un'apertura di 5 cm dietro.
+68|**Pantaloni: elastico e orlo.** Infila l'elastico, sovrapponi le estremità di 2 cm e cucile, chiudi l'apertura e aggiungi altre due file di impunture. Agli orli piega prima 1 cm e poi 4 cm con il ferro, e cuci.
+70|Disegni illustrati per ogni passaggio, dal bordo dello scollo e dalle maniche in piano alle tasche laterali e al cinturino elastico
+72|**Scollo ondulato.** Succede quando si tira lo scollo invece del bordo. Tieni la maglia in piano sul tavolo, tira solo il bordo tra uno spillo e l'altro e alla fine stira con il vapore.
+73|**Quadri che non combaciano.** Con quadri o vichy taglia le gambe con la stessa riga del quadro all'orlo, così i quadri si incontrano lungo i fianchi.
+74|**Elastico attorcigliato.** Appunta l'estremità dell'elastico al cinturino prima di infilarlo e controlla che sia piatto per tutto il giro prima di cucire insieme le estremità.
+75|**Orli ondulati sulla maglina.** Lascia che la macchina porti avanti la stoffa senza tirare, allunga un po' il punto oppure usa l'ago gemello.
+77|**La mattina di Natale:** una maglia in jersey avorio o rosso con pantaloni di flanella a quadri o tartan, come i nostri. Cucine più di uno in taglie diverse e hai i pigiami coordinati per tutta la famiglia o un regalo fatto a mano.
+78|**Tutto l'anno:** una maglia a righe con pantaloni in popeline in tinta unita per la primavera, o in vichy di cotone per le notti d'estate. Se vuoi pantaloni da infilare anche per il giorno, prova il nostro [cartamodello pantaloni palazzo](p:wide-leg-pants-sewing-pattern) gratuito in una maglina morbida.
+79|**In casa:** porta i pantaloni con un maglione corto, o infila la maglia nei jeans: funziona anche come capo di tutti i giorni.
+80|Lava al rovescio a 30–40 °C con un ciclo delicato, come hai lavato le stoffe. Asciuga la maglia in piano o su una gruccia e stendi i pantaloni; l'asciugatrice calda restringe la maglina e rovina l'elastico.
+81|**Altri completi gratis:** per un look coordinato da giorno prova il nostro [cartamodello completo gonna e top](p:skirt-and-top-set-sewing-pattern), oppure abbina un top al nostro [cartamodello gonna asimmetrica](p:high-low-skirt-sewing-pattern).
+82|Sì: 1 cm su ogni cucitura, orli di 2 cm sulla maglia e di 5 cm sui pantaloni. Lo scollo non ha margine, perché il bordo avvolge il bordo vivo.
+83|Il download gratuito contiene i file A4 e US Letter, uno per taglia per la maglia e per i pantaloni, in due cartelle.
+84|Posso cucire maglia e pantaloni in taglie diverse?
+85|Sì. Sono file separati: scegli la maglia in base al seno e i pantaloni in base ai fianchi, per esempio maglia 46 con pantaloni L.
+86|Posso fare la maglia in un tessuto non elastico?
+87|No. La maglia è aderente con vestibilità negativa, quindi serve una maglina che ceda almeno del 30% in larghezza.
+89|Sì, se hai un po' di pratica. I pantaloni sono semplici; il bordo dello scollo e le tasche laterali chiedono più attenzione, e i passaggi li spiegano con calma.
+90|Posso farlo con i pantaloni corti?
+91|Sì. Le gambe sono dritte, quindi puoi tagliarle alla lunghezza che preferisci mantenendo gli stessi 5 cm di orlo.
