@@ -2,7 +2,7 @@
 // await cvInit(); cvDraw('2256','de') -> canvas; await cvUp('2256','de',slug) -> media id (kept if the file name exists already)
 window.CB=`https://raw.githubusercontent.com/tarikben031-maker/sewcraftly-images/${SHA}/tools/translate-patterns/pages/`;
 window.cvInit=async()=>{window.CV=await fetch(CB+'covers.json').then(r=>r.json());window.CI={};
- for(const [w,f] of [[700,'Bold'],[600,'SemiBold'],[500,'Medium'],[400,'Regular'],[300,'Light']]){const x=new FontFace('PopC','url('+CB+'fonts/Poppins-'+f+'.woff2)',{weight:String(w)});await x.load();document.fonts.add(x)}
+ for(const [w,f] of [[700,'Bold'],[500,'Medium'],[400,'Regular'],[300,'Light']]){const x=new FontFace('PopC','url('+CB+'fonts/Poppins-'+f+'.woff2)',{weight:String(w)});await x.load();document.fonts.add(x)}
  const m=await fetch('/wp-json/wp/v2/media?per_page=50&_fields=id,source_url&include='+Object.values(CV.p).map(p=>p.m).join(','),{headers:{'X-WP-Nonce':N}}).then(r=>r.json());
  for(const [k,p] of Object.entries(CV.p)){const i=new Image();i.src=m.find(x=>x.id==p.m).source_url;await i.decode();CI[k]=i}return Object.keys(CI).length};
 window.cvDraw=(k,l,txt)=>{const p=CV.p[k],[t,s]=txt||p[l],L=t.split('|');const c=document.createElement('canvas');c.width=1200;c.height=630;const x=c.getContext('2d');x.drawImage(CI[k],0,0);
