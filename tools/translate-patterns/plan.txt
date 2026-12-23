@@ -1,3 +1,4 @@
+# PAUSED 23 Dec 2026: all FR/DE/NL below are drafts until AdSense accepts the site (x = translated). Dates = old plan, to shift at launch.
 # done | EN id | code | day FR/DE/NL go live | EN title (EN date)
 x 2722 SC1039 2026-12-23 Girls Twirl Dress (2026-11-12)
 x 2735 SC1040 2026-12-24 Girls Peter Pan Collar Dress (2026-11-14)

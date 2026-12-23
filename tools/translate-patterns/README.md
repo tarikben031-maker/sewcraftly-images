@@ -1,5 +1,7 @@
 # FR / DE / NL versions of the English pattern posts
 
+> **PAUSED since 23 Dec 2026, 10:45 (user's decision): only English publishes until AdSense accepts the site.** The 192 scheduled FR/DE/NL posts (64 patterns) were set back to **draft**, none had gone live. The 34 patterns already public in FR/DE/NL stay public. English schedule untouched. Do not schedule or publish any translation (FR, DE, NL, ES) before he says AdSense is accepted. Then: give the drafts new dates, one pattern per day in the order of `plan.txt` (the old dates are in `plan.txt` and `state.json`; the days in the past must be shifted), set `status: "future"` + `date`, never before the English post.
+
 Rule of the user (23 Dec 2026): every English pattern post gets FR, DE and NL; **one pattern per day** goes live (FR 9–12 h, DE 13–16 h, NL 17–20 h, Casablanca time), oldest published post first, then the scheduled ones. A translation never goes live before its English post. No social share for translations.
 
 `plan.txt` = the queue in order (EN post id, SC code, day). A line starting with `x` is done.
