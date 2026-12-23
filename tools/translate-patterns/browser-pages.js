@@ -9,7 +9,7 @@ window.oneP=async(L,id)=>{
  else if(CV.p[id])fm=await cvUp(id,L,p.slug);
  const body={title:p.title,slug:p.slug,content:c,comment_status:'closed',ping_status:'closed'};if(p.excerpt)body.excerpt=p.excerpt;if(fm)body.featured_media=fm;
  if(p._parent=='115'){if(!HUB[L])throw new Error('no hub '+L);body.parent=HUB[L]}
- const ex=(await api('GET',`/wp/v2/pages?slug=${p.slug}&status=publish,future,draft,private&_fields=id,status,slug`)).find(x=>x.slug==p.slug);let q;
+ const ex=(await api('GET',`/wp/v2/pages?slug=${p.slug}&status=publish,future,draft,private&_fields=id,status,slug`)).find(x=>x.slug==p.slug);if(ex&&ex.status!='draft'&&(await trs(id))[L]!=ex.id)throw new Error('SLUG TAKEN by '+ex.id+' '+p.slug);let q;   // never touch a page of another language
  if(ex)q=await api('POST','/wp/v2/pages/'+ex.id,body);else q=await api('POST','/wp/v2/pages?lang='+L,{...body,status:'draft'});
  if(id=='115')HUB[L]=q.id;
  const rm={};for(const k in p._rm)if(p._rm[k]&&p._rm[k].length)rm[k]=p._rm[k];await api('POST','/rankmath/v1/updateMeta',{objectID:q.id,objectType:'post',meta:rm});
@@ -23,4 +23,6 @@ window.oneP=async(L,id)=>{
  LOG.push(`link ${id}: ${L}=${V[L]} lang ${lc} ${V[L]==q.id&&O.every(l=>(V[l]||0)==(T[l]||0))?'OK':'FAILED '+JSON.stringify([T,V])}`)};
 window.runP=async(L,ids)=>{ST.done=0;for(const id of ids)for(let k=0;k<3;k++){const n=LOG.length;try{window.N=await fetch('/wp-admin/admin-ajax.php?action=rest-nonce').then(r=>r.text());await oneP(L,id)}catch(e){LOG.push('ERR '+id+' '+e.message)}
  if(LOG.slice(n).some(x=>/ OK$|ALREADY/.test(x)))break;await new Promise(r=>setTimeout(r,15000))}ST.done=1};
+// category + tag texts: runT() after terms-text.py; writes description + Rank Math title / description
+window.runT=async()=>{ST.done=0;const J=await fetch(`https://raw.githubusercontent.com/tarikben031-maker/sewcraftly-images/${SHA}/tmpup/terms.json`).then(r=>r.json());for(const t of J){try{const u='/wp/v2/'+(t.tax=='category'?'categories/':'tags/')+t.id;if(t.d)await api('POST',u,{description:t.d});await api('POST','/rankmath/v1/updateMeta',{objectID:t.id,objectType:'term',meta:{rank_math_title:t.t,rank_math_description:t.m}});const v=await api('GET',u+'?context=edit');LOG.push(`term ${t.id} ${t.lang} ${v.slug} ${v.description.length}/${t.d.length} ${v.description===t.d?'OK':'DIFF'}`)}catch(e){LOG.push('ERR term '+t.id+' '+e.message)}}ST.done=1};
 'loaded pages'
