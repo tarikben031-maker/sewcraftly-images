@@ -21,6 +21,10 @@ def make(src,out,l,title,sub,code,sizes,level,filled=None):
     wh=(a[:BY-4,1050:].min(axis=2)>=253); ys=np.where(wh.sum(axis=1)>150)[0]; xs=np.where(wh.sum(axis=0)>80)[0]
     x0,x1,y0,y1=xs.min()+1050,xs.max()+1050,ys.min(),ys.max()
     card=im.crop((x0+6,y0+6,x1-5,y1-5)); cw,ch=x1-x0+1,y1-y0+1   # inside of the card, redrawn with a clean shadow below
+    if y1>=BY-8:   # EN card runs into the bottom bar: keep the last rows (hem line) and give it a white margin
+        yb=y1+1
+        while yb<BY+14 and a[yb,x1-34:x1-14].min()>200: yb+=1
+        c2=Image.new('RGB',(card.width,yb-(y0+6)+16),(255,255,255)); c2.paste(im.crop((x0+6,y0+6,x1-5,yb)),(0,0)); card=c2; ch=card.height+11
     ca=np.array(card); g=ca.min(axis=2)<235   # the old EN pill may overlap the top of the card: wipe it
     if g[0].sum()>12:
         xs2=np.where(g[0])[0]; r=0
