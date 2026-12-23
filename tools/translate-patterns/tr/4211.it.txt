@@ -1,0 +1,72 @@
+la|la giacca con cappuccio
+desc|Cartamodello giacca con cappuccio gratis: in lana, senza bottoni né zip, cappuccio foderato che resta su. PDF da stampare, taglie donna 40–60.
+cov|Giacca con|cappuccio
+sub|In lana, senza zip né bottoni
+1|Cartamodello giacca con cappuccio gratis in PDF, giacca in lana sfoderata con pieghe laterali, taglie da XXS a 4XL, SC1067
+2|**Capo** Giacca in lana sfoderata, lunga fino ai fianchi, con cappuccio foderato e davanti bordo a bordo
+3|**Stoffa** Flanella di lana, melton, lana infeltrita, tweed, lana cotta
+4|Con questo cartamodello giacca con cappuccio gratuito cuci una giacca in lana sfiancata, lunga fino ai fianchi, con un cappuccio foderato che sta su intorno al collo come un collo a imbuto. I davanti si incontrano bordo a bordo, senza bottoni né zip, e piccole pieghe laterali danno all'orlo un movimento morbido: uno strato veloce ed elegante per autunno e inverno.
+5|**Margine di cucitura di 1 cm** compreso · orlo della giacca di 3 cm, delle maniche di 2 cm · cappuccio foderato · corpo sfoderato · nessuna chiusura (gancetti facoltativi)
+7|Il davanti ha pinces laterali sul seno e il dietro è tagliato in un solo pezzo con pinces alle spalle, quindi la giacca segue il corpo senza cuciture princesse. Il cappuccio è foderato e cucito allo scollo con una paramontura, così quando è abbassato sta su da solo come un morbido collo a imbuto. I bordi davanti si incontrano al centro senza chiusura, e in basso sui fianchi piccole pieghe si aprono quando cammini. Le maniche sono a giro, in un solo pezzo, con il colmo molleggiato.
+8|Cartamodello giacca con cappuccio gratis, vista davanti di una giacca in lana cammello con davanti bordo a bordo e pinces sul seno
+9|Disegno tecnico del cartamodello giacca con cappuccio, davanti bordo a bordo con pinces sul seno e pieghe laterali
+10|**Vista davanti.** Un cappuccio foderato a imbuto con i bordi impunturati, davanti bordo a bordo senza chiusura, pinces laterali sul seno e piccole pieghe in basso sui fianchi.
+11|Cartamodello giacca con cappuccio gratis, vista dietro con cappuccio alto, dietro in un solo pezzo e pieghe laterali
+12|Disegno tecnico della giacca con cappuccio, dietro in un solo pezzo con cappuccio alto e pieghe laterali
+13|**Vista dietro.** Il cappuccio che sta su intorno al collo, il dietro in un solo pezzo con pinces alle spalle, maniche lunghe a giro e le pieghe laterali.
+14|Sul davanti, la linea tratteggiata intorno all'apertura del cappuccio è l'impuntura che tiene piatti cappuccio e fodera. La linea verticale in mezzo è dove si incontrano i due bordi davanti: non ci sono bottoni né zip. Le linee corte ai lati sono le pinces del seno, e le linee sottili in basso sui fianchi sono le pieghe.
+15|Sul dietro, la linea verticale in alto è solo la cucitura al centro del cappuccio; il corpo è un unico pezzo. Il cappuccio sta su intorno al collo, e le pieghe si vedono in basso sui fianchi.
+16|Cappuccio in due pezzi, foderato, che sta su come un collo a imbuto
+17|Bordo del cappuccio impunturato e paramontura dello scollo per una finitura pulita
+18|Davanti bordo a bordo senza chiusura (gancetti facoltativi)
+20|Dietro in un solo pezzo, senza cucitura al centro
+21|Piccole pieghe in basso sui fianchi
+22|Maniche a giro in un solo pezzo, corpo sfoderato con cuciture ben rifinite
+23|I passaggi da fare con calma sono il cappuccio foderato con la sua paramontura (passaggi 3–5) e le pieghe laterali (passaggio 9). Segna con cura le linee delle pieghe: il resto della giacca si monta in fretta.
+24|Scegli la taglia in base al seno, poi controlla i fianchi; l'agio è già compreso. Tra due taglie prendi la più grande, e con un panno spesso o una lana cotta, o per portarla sopra un maglione caldo, sali di una taglia. Non sai come misurarti? Vedi [come prendere le misure](t:mes) e [come scegliere la taglia di un cartamodello](t:size).
+25|Fianchi e ampiezza dell'orlo sono circonferenze complete della giacca finita. La lunghezza CB si misura al centro dietro dalla cucitura del collo all'orlo, per una statura di 168 cm.
+26|Comprende la fodera del cappuccio nella stessa lana, più circa l'8%. Con una fodera a contrasto te ne servono circa 0,6 m, e 0,3 m in meno di stoffa principale. Aggiungi stoffa per il pelo, una fantasia a un solo verso o i quadri.
+27|**Lunghezza.** Taglia davanti e dietro tra la vita e l'inizio delle pieghe laterali e distanzia o sovrapponi in modo uniforme; per le maniche lavora a metà tra sottomanica e orlo. Guida completa: [come allungare o accorciare un cartamodello](t:long).
+28|**Lana spessa.** Sali di una taglia e rifila a scalare i margini dentro il cappuccio e allo scollo.
+29|**Chiusura.** I davanti si incontrano bordo a bordo; se vuoi chiuderla, cuci 3 gancetti rivestiti o bottoni a pressione grandi.
+30|**Stoffa principale:** 1,9–2,4 m alta 150 cm (2,6–3 m alta 115 cm)
+31|**Fodera del cappuccio:** la stessa lana, oppure 0,6 m di una stoffa più leggera a contrasto
+32|**Facoltativi:** 2 m di nastro termoadesivo di sostegno per i bordi davanti e lo scollo, 3 gancetti rivestiti
+33|Filo in tinta, panno da stiro e gesso o punti lenti
+37|**4 Cappuccio**: tagliare 4 (2 esterni + 2 di fodera)
+40|Scegli una lana o un misto lana di peso medio con un bel corpo, così il cappuccio sta su e la giacca tiene la forma: flanella di lana, melton, lana infeltrita o con texture, tweed, oppure lana cotta o un panno morbido per una giacca più calda. Il cappuccio si può foderare con la stessa lana o con un crêpe di lana o una saia di viscosa più leggeri, per ridurre lo spessore.
+41|Il corpo è sfoderato, quindi rifinisci ogni cucitura con tagliacuci, zigzag o sbieco, e stira con vapore e un panno. Trovi altri consigli in [come scegliere la stoffa per un cartamodello](t:fabric) e [come usare la fliselina termoadesiva](t:fuse).
+42|Rifinisci man mano
+43|La giacca è sfoderata: rifinisci ogni bordo vivo subito dopo aver fatto la cucitura.
+44|Riporta i cerchietti e le linee delle pieghe prima di togliere la carta.
+45|Stabilizza i bordi
+46|Un nastro termoadesivo stretto impedisce ai bordi davanti e allo scollo di allargarsi.
+47|**Pinces.** Cuci le pinces del seno davanti e quelle alle spalle dietro, e stirale.
+48|**Spalle.** Unisci i davanti al dietro lungo le spalle.
+49|**Cappuccio.** Cuci il centro dietro del cappuccio esterno e quello della fodera.
+50|**Attacca il cappuccio.** Cuci il cappuccio esterno allo scollo facendo combaciare le tacche.
+51|**Paramontura dello scollo.** Unisci fodera del cappuccio e paramontura, cucile al bordo del cappuccio, rivolta e impuntura.
+52|**Bordi davanti.** Piega e rifinisci i bordi davanti in modo che si incontrino bordo a bordo.
+53|**Monta le maniche.** Molleggia i colmi e monta le maniche nei giromanica.
+54|**Fianchi e sottomanica.** Cuci ogni fianco e sottomanica in una volta sola, fino al segno della piega.
+55|**Pieghe laterali.** Piega e stira le piccole pieghe in basso sui fianchi e fissale.
+56|**Orlo delle maniche.** Stira 2 cm verso l'alto e cuci l'orlo delle maniche a mano.
+57|**Orlo della giacca.** Stira verso l'alto i 3 cm di orlo curvo, molleggialo e cucilo.
+58|**Finitura.** Dai alla giacca un'ultima stirata con vapore e un panno e, se vuoi, aggiungi i gancetti.
+60|Disegni illustrati per ogni passaggio, dalle pinces alla stiratura finale
+62|**Un cappuccio che si affloscia.** Usa una lana con un po' di corpo e impuntura il bordo del cappuccio come indicato, così la fodera resta all'interno.
+63|**Scollo grosso.** Rifila a scalare e incidi i margini dentro il cappuccio e allo scollo prima di rivoltare.
+64|**Bordi davanti che si allargano.** Metti un nastro termoadesivo sui bordi davanti e sullo scollo prima di cucire.
+65|**Cuciture lucide.** Stira sempre la lana con un panno; un batticostura di legno dà cuciture piatte senza lucido.
+67|**In città:** in lana cammello con un dolcevita crema, pantaloni dritti marroni e mocassini, come nelle foto.
+68|**In autunno:** sopra una maglia sottile e una gonna midi, con il cappuccio abbassato come un collo morbido. Per uno strato più lungo prova il nostro [cartamodello cappotto donna con cappuccio](p:hooded-coat-sewing-pattern).
+69|**Sportiva:** per una versione imbottita vedi il nostro [cartamodello giacca trapuntata con cappuccio](p:quilted-hooded-jacket-sewing-pattern).
+70|Segui l'etichetta della tua lana: di solito a secco, oppure a mano con delicatezza in acqua fredda. Asciuga in piano o su una gruccia imbottita lontano da fonti di calore, e rinfrescala con il vapore tra un uso e l'altro; una spazzola morbida mantiene la lana come nuova.
+71|Sì: 1 cm su tutte le cuciture, 3 cm di orlo sulla giacca e 2 cm sulle maniche.
+72|La giacca si chiude?
+73|No, i davanti si incontrano bordo a bordo. Se vuoi chiuderla puoi cucire 3 gancetti rivestiti o bottoni a pressione grandi.
+74|È foderata?
+75|Solo il cappuccio è foderato. Il corpo è sfoderato, quindi rifinisci bene tutte le cuciture.
+76|Posso portare il cappuccio alzato?
+77|Sì. Quando è abbassato, invece, sta su intorno al collo come un collo a imbuto.
+78|Sì, se hai un po' di pratica: non ci sono asole né zip. Prenditi tempo per il cappuccio e le pieghe.
