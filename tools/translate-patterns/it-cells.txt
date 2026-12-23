@@ -1,0 +1,132 @@
+# IT column: <line number in cells.txt>|text
+2|Giromanica
+3|Lunghezza dietro
+4|Lunghezza dietro fino alla vita
+5|Lunghezza dietro, dal collo all'orlo
+6|Cavallo dietro
+7|Cavallo davanti
+8|Altezza cavallo
+9|Altezza cavallo (con cinturino)
+10|Circonferenza braccio
+11|Circonferenza braccio
+12|Fianchi (corpo)
+13|Vita (corpo)
+14|Seno
+15|Torace
+16|Vita
+17|Fianchi
+18|Fianchi
+19|Fianchi bassi
+20|Statura
+21|Bottone
+22|Lunghezza centro dietro
+23|Lunghezza centro dietro
+24|Costina di cotone
+25|Costina di cotone, tutte le taglie
+26|Costina
+27|Costina, tutte le taglie
+28|Costina (bordo)
+29|Polsino
+30|Denim
+31|Panno per cappotti
+32|Elastico
+33|Lunghezza elastico
+34|Cucitura impero
+35|Sottoseno
+36|Sottoseno (cucitura impero)
+37|Stoffa
+38|Stoffa principale
+39|Stoffa esterna
+40|Fodera
+41|Fodera per i sacchetti tasca
+42|Fodera tasche
+43|Fodera tasche (popeline)
+44|Fodera tasche
+45|Sacchetti tasca
+46|Fliselina termoadesiva
+47|Fliselina termoadesiva leggera
+48|Fliselina leggera
+49|Fliselina
+50|Fliselina termoadesiva a maglia
+51|Fliselina termoadesiva elastica
+52|Fliselina termoadesiva per maglina
+53|Maglina
+54|Jersey
+55|Tessuto non elastico
+56|Pantaloni, tessuto non elastico
+57|Gonna
+58|Top
+59|Top, maglina
+60|Lunghezza davanti
+61|Profondità scollo davanti
+62|Orlo
+63|Circonferenza orlo
+64|Apertura orlo
+65|Ampiezza orlo
+66|Larghezza orlo
+67|Orlo, ogni strato
+68|Orlo, pieghe chiuse
+69|Fianchi, pieghe chiuse
+70|Fianchi e orlo
+71|Fianchi (capo finito)
+72|Interno gamba
+73|Lunghezza fianco
+74|Larghezza fondo gamba
+75|Fondo gamba (ogni gamba)
+76|Fondo gamba, ogni gamba
+77|Coscia
+78|Zip invisibile (cm)
+79|Zip invisibili
+80|Zip
+81|Zip per pantaloni
+82|Apertura per la zip
+83|Lunghezza
+84|Lunghezza (centro dietro)
+85|Lunghezza (centro davanti)
+86|Lunghezza (interno gamba)
+87|Lunghezza cm
+88|Lunghezza con cinturino
+89|Lettera
+90|Lunghezza fodera
+91|Balza inferiore (centro dietro)
+92|Balza superiore
+93|Scollo
+94|Cinturino in costina
+95|Spalla
+96|Spalle
+97|Lunghezza fianco
+98|Lunghezza gonna
+99|Lunghezza gonna, dalla vita all'orlo
+100|Manica
+101|Lunghezza manica
+102|Fondo manica
+103|Lunghezza spallina
+104|Larghezza spallina
+105|Lunghezza totale dietro
+106|Lunghezza totale
+107|Lunghezza totale (fianco, con cinturino)
+108|Taglia US
+109|Vita (cinturino)
+110|Bordo della vita
+111|Cucitura in vita
+112|Vita allungata
+113|Vita allungata
+114|Vita, elastico a riposo
+115|Cinturino
+116|Cinturino (chiuso)
+117|Cinturino (a riposo)
+118|Altezza sprone
+119|Bordo inferiore dello sprone
+120|Sbieco largo 4 cm (cm)
+121|troppo stretta
+122|troppo stretta
+123|vita + 4 cm
+124|Tutte le taglie
+125|Taglie grandi
+126|Taglie medie
+127|Taglie piccole
+128|Pezzo
+129|Taglia
+130|Taglie
+131|Altezza stoffa
+132|cm

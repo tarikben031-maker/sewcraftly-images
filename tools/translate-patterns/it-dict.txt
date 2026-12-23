@@ -1,0 +1,179 @@
+# IT column: <line number in dict.txt>|text
+2|Davanti
+3|Dietro
+4|Scarica A4
+5|Scarica US Letter
+6|Acquista
+7|Cura del capo
+8|Scarica il cartamodello
+9|Occorrente
+10|Ti serve aiuto per finire il progetto?
+11|Pezzi del cartamodello
+12|Domande frequenti
+13|Note di cucito
+14|Istruzioni di cucito
+15|Guida alle taglie
+16|Consigli ed errori comuni
+17|Misure del corpo
+18|Modifiche più comuni
+19|Quantità di stoffa
+20|Stoffe
+21|Linea e stile
+22|Linea e stile
+23|Linea e cucito
+24|Prima volta con i cartamodelli PDF? Inizia da qui
+25|Come leggere il disegno
+26|Zip invisibile
+27|Misure del cappotto finito
+28|Misure dell'abito finito
+29|Misure della felpa finita
+30|Misure della giacca finita
+31|Misure dei jeans finiti
+32|Misure dei pantaloni finiti
+33|Misure della camicia finita
+34|Misure degli shorts finiti
+35|Misure della gonna finita
+36|Misure della felpa finita
+37|Misure del top finito
+38|Misure del capo finito
+39|Tutorial di cucito da stampare
+40|Buon cucito!
+41|→ [Vai al download gratuito](#download)
+42|**Ti piacciono i nostri cartamodelli gratuiti?** Offrici un caffè per aiutarci a continuare, oppure condividi, salva e commenta. Grazie!
+43|Le nostre guide gratuite ti accompagnano passo dopo passo, dalle tue misure al cartamodello stampato:
+44|[**Come prendere le misure**](t:mes): cosa misurare e come, in 10 minuti.
+45|[**Come scegliere la taglia**](t:size): quale misura seguire e cosa fare tra due taglie.
+46|[**Come stampare e assemblare il cartamodello**](t:print): A4 o US Letter, il quadrato di prova e come unire i fogli. Poi impara a [leggere un cartamodello](t:read): simboli e segni spiegati.
+47|[**Come stampare e assemblare il cartamodello**](t:print): A4 o US Letter, il quadrato di prova e come unire i fogli. Poi impara a [cucire le stoffe elastiche](t:stretch): aghi, punti e cuciture per la maglina.
+48|Stampa la pagina 1 al 100% e controlla che il quadrato di prova misuri 10 cm. È il tuo primo cartamodello PDF? Leggi [come stampare e assemblare un cartamodello PDF](t:print).
+49|Cartamodello PDF gratis, un file per taglia, taglie bambini US 2–18. Condividi il tuo capo con **#sewcraftly**!
+50|Cartamodello PDF gratis, un file per taglia, taglie bambini US 2–18. Condividi il tuo capo con **#sewcraftly**!
+51|Cartamodello PDF gratis in A4 e US Letter, un file per taglia, dalla 40 alla 60 (US 00–22). Condividi il tuo capo con **#sewcraftly**!
+52|Cartamodello PDF gratis, un file per taglia, taglie uomo 35–52 (XS–2XL). Condividi il tuo capo con **#sewcraftly**!
+53|Il download gratuito è in A4 e US Letter, in PDF da stampare con un file per taglia, US 2–18.
+54|Il download gratuito comprende i file A4 e US Letter, uno per taglia: stampi solo la taglia che ti serve.
+55|Tredici taglie, dalla 40 alla 60 (US 00–22, XXS–4XL).
+56|Margine di cucitura di 1 cm su tutte le cuciture e 2 cm di orlo. Stira ogni cucitura prima di incrociarla con un'altra.
+57|Margine di cucitura di 1 cm, salvo diversa indicazione. Rifinisci i bordi e stira ogni cucitura prima di incrociarla con un'altra.
+58|Margine di cucitura di 1 cm, salvo diversa indicazione. Stira ogni cucitura prima di incrociarla con un'altra.
+59|Margine di cucitura di 1 cm, salvo diversa indicazione. Cuci dritto contro dritto e stira ogni cucitura e ogni pince prima di incrociarla con un'altra.
+60|Margine di cucitura di 1 cm, salvo diversa indicazione. Cuci dritto contro dritto, rifinisci i bordi con la tagliacuci o a zigzag e stira ogni cucitura man mano. «Sinistra» e «destra» si intendono sempre a capo indossato.
+61|Sì: 1 cm su tutte le cuciture e 2 cm di orlo.
+62|I pezzi sono disegnati interi, senza piega. Con le fantasie a un solo verso o le stoffe con pelo, calcola circa 0,3 m in più.
+63|Il margine di cucitura è compreso?
+64|Quali formati di carta comprende?
+65|Quale taglia scelgo?
+66|Quali taglie comprende?
+67|Quali taglie comprende?
+68|Quanta stoffa mi serve?
+69|È adatto a chi inizia?
+70|È adatto a chi inizia?
+71|Qual è la stoffa migliore?
+72|Quale stoffa devo usare?
+73|Mi serve una tagliacuci?
+74|Posso cucirlo senza tagliacuci?
+75|Posso usare una stoffa elastica?
+76|Posso usare una maglina?
+77|Posso usare un tessuto non elastico?
+78|Posso farlo più lungo o più corto?
+79|Ha le tasche?
+80|L'abito ha le tasche?
+81|Il cappotto è foderato?
+82|L'abito è foderato?
+83|Quanto è lungo il cappotto?
+84|Quanto è lungo l'abito?
+85|Quanto è lunga la gonna?
+86|Quanto tempo ci vuole per cucirlo?
+87|È difficile da cucire?
+88|Questo abito è adatto a chi inizia?
+89|**Formati** A4 e US Letter (gratis), A0 con il tutorial
+90|**Livello** Principiante
+91|**Livello** Principiante con un po' di pratica
+92|**Livello** Principiante con un po' di pratica
+93|**Livello** Facile
+94|**Livello** Facile (principiante con un po' di pratica)
+95|**Livello** Intermedio
+96|**Livello** Intermedio (principiante con un po' di pratica)
+97|**Taglie** 40 – 60 (XXS – 4XL)
+98|**Taglie** 40 – 60 (XXS – 4XL)
+99|**Taglie** 40 – 60 (XXS – 4XL)
+100|**Taglie** 35 – 52 (XS – 2XL)
+101|**Taglie** 35 – 52 (torace in pollici, XS – 2XL)
+102|**Taglie** US 2 – 18 (statura 91 – 165 cm)
+103|**Taglie** bambini US 2 – 18 (12 taglie)
+104|Istruzioni illustrate passo dopo passo
+105|Cartamodello in A4, US Letter e A0 (copisteria)
+106|PDF da stampare con i file del cartamodello in A0, download immediato
+107|Tabelle taglie e quantità di stoffa per 13 taglie
+108|Tabelle taglie e quantità di stoffa per 12 taglie
+109|Tabelle taglie e quantità di stoffa
+110|Tabelle taglie, misure del capo finito e quantità di stoffa per taglia
+111|Video delle tecniche principali, con link e codici QR
+112|13 taglie, dalla 40 alla 60 (US 00–22)
+113|Filo in tinta
+114|Filo per cucire in tinta
+115|Filo in tinta e piedino per zip invisibile
+116|Filo in tinta e piedino per zip invisibile
+117|Piedino per zip invisibile
+118|Spilli o clip, gesso o pennarello lavabile
+119|Filo di poliestere, ago per maglina o stretch
+120|**Filo:** filo di poliestere universale
+121|**Cuciture laterali.** Cuci i fianchi e apri i margini con il ferro.
+122|**Spalle.** Cuci le spalle.
+123|**Cuciture princesse davanti.** Unisci i centri davanti ai fianchetti davanti.
+124|**Cuciture princesse dietro.** Unisci i centri dietro ai fianchetti dietro.
+125|I file riportano le taglie US. Corrispondenza italiana (circa): US 00 = 40 · 0 = 40 · 2 = 42 · 4 = 44 · 6 = 44 · 8 = 46 · 10 = 48 · 12 = 50 · 14 = 52 · 16 = 54 · 18 = 56 · 20 = 58 · 22 = 60. Cartamodello costruito per una statura di 168 cm. Contano le tue misure, non la taglia che compri di solito.
+126|I file riportano le taglie US. Corrispondenza italiana (circa): US 00 = 40 · 0 = 40 · 2 = 42 · 4 = 44 · 6 = 44 · 8 = 46 · 10 = 48 · 12 = 50 · 14 = 52 · 16 = 54 · 18 = 56 · 20 = 58 · 22 = 60. Cartamodello costruito per una statura di 168 cm. Contano le tue misure, non la taglia che compri di solito.
+127|I file riportano le taglie US. Corrispondenza italiana (circa): US 00 = 40 · 0 = 40 · 2 = 42 · 4 = 44 · 6 = 44 · 8 = 46 · 10 = 48 · 12 = 50 · 14 = 52 · 16 = 54 · 18 = 56 · 20 = 58 · 22 = 60. Cartamodello costruito per una statura di 168 cm. Contano le tue misure, non la taglia che compri di solito.
+128|I file riportano le taglie US. Corrispondenza italiana (circa): US 00 = 40 · 0 = 40 · 2 = 42 · 4 = 44 · 6 = 44 · 8 = 46 · 10 = 48 · 12 = 50 · 14 = 52 · 16 = 54 · 18 = 56 · 20 = 58 · 22 = 60. Cartamodello costruito per una statura di 168 cm. Contano le tue misure, non la taglia che compri di solito.
+129|Zip
+130|Chiusure
+131|Posso cucirlo in un tessuto non elastico?
+132|Posso farlo più corto?
+133|Perché ci sono due zip?
+134|Quanti bottoni mi servono?
+135|L'abito va per forza foderato?
+136|L'abito richiede una stoffa elastica?
+137|Come si indossa il capo?
+138|Posso farli più lunghi?
+139|Quale zip mi serve?
+140|Stira man mano che cuci
+141|Usa un punto elastico
+142|Segna le pieghe
+143|Lascialo appeso
+144|Stira con un panno
+145|Tira la costina, non il capo
+146|**Pezzi** 5
+147|**Pezzi** 6
+148|**Pezzi** 7
+149|**Pezzi** 8
+150|**Pezzi** 10
+151|**Pezzi** 12
+152|**Pezzi** 13
+153|Manica (tagliare 2)
+154|Cinturino (tagliare 1 + fliselina)
+155|Fianchetto davanti (tagliare 2)
+156|Fianchetto dietro (tagliare 2)
+157|Dietro (tagliare 2)
+158|Davanti (tagliare 1, disegnato intero)
+159|Davanti dei pantaloni (tagliare 2)
+160|Dietro dei pantaloni (tagliare 2)
+161|Sacchetto tasca (tagliare 4)
+162|Paramontura dello scollo davanti (tagliare 1 + fliselina)
+163|Paramontura dello scollo dietro (tagliare 2 + fliselina)
+164|Gonna, dietro (tagliare 2)
+165|Cuci i fianchi.
+166|Cuci le spalle.
+167|Cuci le pinces del dietro.
+168|Monta le maniche.
+169|Fai l'asola e cuci il bottone.
+170|Prepara i pezzi e applica la fliselina.
+171|Prepara i pezzi e applica la fliselina alle paramonture.
+172|Prepara i pezzi e applica la fliselina al cinturino.
+173|Zip invisibile nella cucitura del fianco sinistro
+174|Zip invisibile nella cucitura al centro dietro
+175|Tasche nascoste nelle due cuciture laterali
+176|0,3 m di fliselina termoadesiva
+177|12 taglie, torace da 35 a 52 pollici
+178|**Pinces con la punta gonfia.** Cuci gli ultimi 2 cm di ogni pince a filo della piega, senza fermare il punto in punta: annoda i fili e stira su un cuscino da sarto.
+179|Una zip invisibile nella cucitura del fianco sinistro si apre dall'orlo fin poco sotto l'ascella: il top aderente si infila facilmente, senza aperture sul dietro.
