@@ -1582,5 +1582,95 @@
 "slug": "culotte-naaipatroon",
 "date": "2027-02-14T19:07:00"
 }
+},
+"empire-waist-dress-sewing-pattern": {
+"en": 4437,
+"fr": {
+"id": 0,
+"slug": "patron-robe-midi-taille-empire",
+"date": "2027-02-15T09:24:00"
+},
+"de": {
+"id": 0,
+"slug": "midikleid-empire-taille-schnittmuster",
+"date": "2027-02-15T13:36:00"
+},
+"nl": {
+"id": 0,
+"slug": "midi-jurk-empiretaille-naaipatroon",
+"date": "2027-02-15T18:37:00"
+}
+},
+"midi-bubble-skirt-sewing-pattern": {
+"en": 4446,
+"fr": {
+"id": 0,
+"slug": "patron-jupe-boule-midi",
+"date": "2027-02-16T11:29:00"
+},
+"de": {
+"id": 0,
+"slug": "ballonrock-midi-schnittmuster",
+"date": "2027-02-16T13:21:00"
+},
+"nl": {
+"id": 0,
+"slug": "ballonrok-midi-naaipatroon",
+"date": "2027-02-16T18:36:00"
+}
+},
+"zip-up-hoodie-sewing-pattern": {
+"en": 4455,
+"fr": {
+"id": 0,
+"slug": "patron-sweat-a-capuche-zippe-femme",
+"date": "2027-02-17T10:32:00"
+},
+"de": {
+"id": 0,
+"slug": "kapuzenjacke-damen-schnittmuster",
+"date": "2027-02-17T13:10:00"
+},
+"nl": {
+"id": 0,
+"slug": "hoodie-met-rits-dames-naaipatroon",
+"date": "2027-02-17T17:40:00"
+}
+},
+"maxi-skirt-sewing-pattern": {
+"en": 4464,
+"fr": {
+"id": 0,
+"slug": "patron-jupe-longue-a-volants",
+"date": "2027-02-18T09:37:00"
+},
+"de": {
+"id": 0,
+"slug": "maxirock-mit-volants-schnittmuster",
+"date": "2027-02-18T14:20:00"
+},
+"nl": {
+"id": 0,
+"slug": "maxirok-met-volants-naaipatroon",
+"date": "2027-02-18T18:04:00"
+}
+},
+"pleated-skirt-sewing-pattern": {
+"en": 4473,
+"fr": {
+"id": 0,
+"slug": "patron-jupe-plissee-soleil",
+"date": "2027-02-19T09:44:00"
+},
+"de": {
+"id": 0,
+"slug": "plisseerock-schnittmuster",
+"date": "2027-02-19T15:24:00"
+},
+"nl": {
+"id": 0,
+"slug": "plisserok-naaipatroon",
+"date": "2027-02-19T18:27:00"
+}
 }
 }
