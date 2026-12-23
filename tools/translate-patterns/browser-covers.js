@@ -11,7 +11,7 @@ window.cvDraw=(k,l,txt)=>{const p=CV.p[k],[t,s]=txt||p[l],L=t.split('|');const c
  const lh=z*1.08,H=46+34+lh*L.length+16+36+22+4;let y=269-H/2;
  x.fillStyle='#111214';x.font=f(700,18);x.letterSpacing='2.9px';const pw=x.measureText(CV.pill[l]).width-2.9;x.beginPath();x.roundRect(80,y,pw+44,46,23);x.fill();x.fillStyle='#fff';x.textBaseline='alphabetic';x.fillText(CV.pill[l],102,y+29.5);y+=46+34;
  x.fillStyle='#111214';x.font=f(700,z);x.letterSpacing='-0.6px';for(const q of L){x.fillText(q,78,y+lh*.8);y+=lh}
- y+=16;x.fillStyle='#55565a';x.letterSpacing='0px';let u=25;for(;u>18;u--){x.font=f(400,u);if(x.measureText(s).width<=640)break}x.fillText(s,80,y+25);y+=36+22;x.fillStyle='#111214';x.fillRect(80,y,64,3);
+ y+=16;x.fillStyle='#4c4d51';x.letterSpacing='0px';let u=24;for(;u>18;u--){x.font=f(400,u);if(x.measureText(s).width<=640)break}x.fillText(s,80,y+25);y+=36+22;x.fillStyle='#111214';x.fillRect(80,y,64,3);
  x.fillStyle='#9a9b9f';x.font=f(700,14);x.letterSpacing='3.4px';const e=CV.sec[p.s][l],ew=x.measureText(e).width-3.4;x.fillText(e,1142-ew,55);return c};
 window.cvUp=async(k,l,slug)=>{const H={'X-WP-Nonce':N},fn=slug+'-'+CV.file[l]+'.jpg';let m=(await fetch('/wp-json/wp/v2/media?per_page=20&_fields=id,source_url&search='+encodeURIComponent(fn.replace('.jpg','')),{headers:H}).then(r=>r.json())).find(x=>x.source_url.endsWith('/'+fn));if(m)return m.id;
  const b=await new Promise(r=>cvDraw(k,l).toBlob(r,'image/jpeg',.9));m=await fetch('/wp-json/wp/v2/media',{method:'POST',headers:{...H,'Content-Disposition':`attachment; filename="${fn}"`,'Content-Type':'image/jpeg'},body:b}).then(r=>r.json());

@@ -160,7 +160,11 @@ if __name__=='__main__':
             r=re.sub(r'<script type="application/ld\+json">(.*?)</script>',ld,r,flags=re.S)
             if i in ('1697','1708','1712','1716','1720','1724','2973'): r=re.sub(r'<!-- wp:block \{"ref":1847\} /-->',lambda m:open(P+'more.%s.html'%lang).read().strip(),r)
             if i=='1708': r=r.replace('<!-- wp:block {"ref":2658} /-->','<!-- wp:html -->\n<script>window.SCT2_I18N=Object.assign(window.SCT2_I18N||{},{'+lang+':'+open(P+'fabric.%s.json'%lang).read().strip()+'});</script>\n<!-- /wp:html -->\n\n<!-- wp:block {"ref":2658} /-->')
-            m=M[i][lang]; j={'id':i,'lang':lang,'title':m['title'],'slug':m['slug'],'content':r,'_rm':{'rank_math_title':m['seot'],'rank_math_description':m['desc'],'rank_math_focus_keyword':m['kw']},'_parent':p['post_parent'],'_tpl':m.get('tpl','')}
+            m=M[i][lang]; j={'id':i,'lang':lang,'title':m['title'],'slug':m['slug'],'content':r,'_rm':{'rank_math_title':m['seot'],'rank_math_description':m['desc'],'rank_math_focus_keyword':m['kw']},'_parent':p['post_parent']}
+            if p.get('post_excerpt') and m['desc']: j['excerpt']=m['desc']
+            if i=='115': j['_slugs']={k:M[k][lang]['slug'] for k in M if lang in M[k]}
+            if i=='701': j['_rm']['rank_math_robots']=['noindex','nofollow']
+            if i=='2421': j['_rm']['rank_math_robots']=['noindex']
             if len(m['seot'])>65 or len(m['desc'])>158: err.append('long seo %d %d'%(len(m['seot']),len(m['desc'])))
             json.dump(j,open('%s/pg%s.%s.json'%(out,i,lang),'w'),ensure_ascii=False)
             print(i,lang,m['slug'],len(r),'ERR',sorted(set(err)))
