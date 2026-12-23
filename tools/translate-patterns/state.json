@@ -1222,5 +1222,95 @@
 "slug": "raglan-sweater-kind-naaipatroon",
 "date": "2027-01-25T18:27:00"
 }
+},
+"wide-leg-jeans-sewing-pattern": {
+"en": 4277,
+"fr": {
+"id": 0,
+"slug": "patron-jean-large",
+"date": "2027-01-26T09:35:00"
+},
+"de": {
+"id": 0,
+"slug": "wide-leg-jeans-schnittmuster",
+"date": "2027-01-26T14:41:00"
+},
+"nl": {
+"id": 0,
+"slug": "wide-leg-jeans-naaipatroon",
+"date": "2027-01-26T18:44:00"
+}
+},
+"girls-wide-leg-pants-sewing-pattern": {
+"en": 4285,
+"fr": {
+"id": 0,
+"slug": "patron-pantalon-large-fille",
+"date": "2027-01-27T09:06:00"
+},
+"de": {
+"id": 0,
+"slug": "weite-hose-maedchen-schnittmuster",
+"date": "2027-01-27T13:18:00"
+},
+"nl": {
+"id": 0,
+"slug": "wijde-broek-meisje-naaipatroon",
+"date": "2027-01-27T17:08:00"
+}
+},
+"linen-pants-sewing-pattern": {
+"en": 4293,
+"fr": {
+"id": 0,
+"slug": "patron-pantalon-lin-femme",
+"date": "2027-01-28T10:49:00"
+},
+"de": {
+"id": 0,
+"slug": "leinenhose-schnittmuster",
+"date": "2027-01-28T13:07:00"
+},
+"nl": {
+"id": 0,
+"slug": "linnen-broek-dames-naaipatroon",
+"date": "2027-01-28T17:42:00"
+}
+},
+"peg-leg-trousers-sewing-pattern": {
+"en": 4301,
+"fr": {
+"id": 0,
+"slug": "patron-pantalon-carotte-femme",
+"date": "2027-01-29T11:23:00"
+},
+"de": {
+"id": 0,
+"slug": "karottenhose-schnittmuster",
+"date": "2027-01-29T13:04:00"
+},
+"nl": {
+"id": 0,
+"slug": "peg-leg-pantalon-naaipatroon",
+"date": "2027-01-29T18:28:00"
+}
+},
+"tie-shoulder-top-sewing-pattern": {
+"en": 4309,
+"fr": {
+"id": 0,
+"slug": "patron-debardeur-a-nouer",
+"date": "2027-01-30T11:53:00"
+},
+"de": {
+"id": 0,
+"slug": "traegertop-zum-binden-schnittmuster",
+"date": "2027-01-30T13:14:00"
+},
+"nl": {
+"id": 0,
+"slug": "top-met-strikbandjes-naaipatroon",
+"date": "2027-01-30T17:08:00"
+}
 }
 }

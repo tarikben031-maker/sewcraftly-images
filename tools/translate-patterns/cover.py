@@ -24,7 +24,7 @@ def make(src,out,l,title,sub,code,sizes,level,filled=None):
     if y1>=BY-8:   # EN card runs into the bottom bar: keep the last rows (hem line) and give it a white margin
         yb=y1+1
         while yb<BY+14 and a[yb,x1-34:x1-14].min()>200: yb+=1
-        c2=Image.new('RGB',(card.width,yb-(y0+6)+16),(255,255,255)); c2.paste(im.crop((x0+6,y0+6,x1-5,yb)),(0,0)); card=c2; ch=card.height+11
+        c2=Image.new('RGB',(card.width,yb-(y0+6)+16),(255,255,255)); c2.paste(im.crop((x0+6,y0+6,x1-5,yb)),(0,0)); cc=np.array(c2); t=cc[y1-y0-46:]; t[t.min(axis=2)>185]=255; card=Image.fromarray(cc); ch=card.height+11
     ca=np.array(card); g=ca.min(axis=2)<235   # the old EN pill may overlap the top of the card: wipe it
     if g[0].sum()>12:
         xs2=np.where(g[0])[0]; r=0

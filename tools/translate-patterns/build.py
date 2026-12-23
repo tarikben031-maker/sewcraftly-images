@@ -89,6 +89,12 @@ def build(p,l,tr,date):
             if hd[1:] and all(x in US for x in hd[1:]):
                 r='<tr><td>'+ROW[l]+'</td>'+''.join('<td>%d</td>'%EU[l][US.index(x)] for x in hd[1:])+'</tr>'
                 t=t.replace('<tbody>','<tbody>'+r,1)
+            else:  # letter-size header with a "US size" row at the bottom: add the local sizes under it
+                m2=re.search(r'<tr><td>[^<]*(?:US|Amerik)[^<]*</td>((?:<td>[\d–]+</td>)+)</tr>',t)
+                c2=[x.split('–') for x in re.findall(r'<td>([\d–]+)</td>',m2[1])] if m2 else []
+                if c2 and all(y in US for x in c2 for y in x):
+                    r='<tr><td>'+ROW[l]+'</td>'+''.join('<td>'+'–'.join(dict.fromkeys(str(EU[l][US.index(y)]) for y in x))+'</td>' for x in c2)+'</tr>'
+                    t=t.replace(m2[0],m2[0]+r,1)
             return t
         out=re.sub(r'<table.*?</table>',tab,out,flags=re.S)
     # FAQ schema
