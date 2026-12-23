@@ -1,0 +1,68 @@
+t|Patrón de vestido con escote cruzado
+la|el vestido con escote cruzado
+desc|Patrón de vestido con escote cruzado gratis: vestido midi de punto con corte imperio, manga larga, falda fruncida y bolsillos. PDF, tallas 36 a 56.
+kw|patrón vestido cruzado gratis,patrón vestido escote cruzado,patrón vestido punto mujer
+cov|Vestido escote|cruzado
+sub|Midi de punto, corte imperio
+1|Patrón gratis de vestido con escote cruzado en PDF, vestido midi de punto con corte imperio, tallas XXS a 4XL
+2|**Prenda** Vestido midi de punto con escote cruzado en V, corte imperio y manga larga
+4|**Tela** Jersey de viscosa, jersey de algodón con modal, jersey ITY, punto crepé ligero
+5|Este patrón gratis de vestido con escote cruzado te da un vestido midi de punto muy femenino con cuerpo de aire envolvente: escote en V cruzado, costura imperio justo debajo del pecho y costuras princesa desde la sisa que ciñen el cuerpo. La falda va suavemente fruncida y cae a media pantorrilla, con mangas largas entalladas, bolsillos en los laterales y una cremallera invisible corta detrás.
+8|El escote cruzado da el efecto favorecedor de un vestido envolvente sin lazos ni aberturas: los delanteros van cosidos en la costura imperio, así que todo se queda en su sitio. Como es de punto, resulta cómodo todo el día, y las costuras princesa ajustan de maravilla en el pecho. En jersey de viscosa verde esmeralda, como en las fotos, está listo para la oficina, una cena o una boda.
+9|Patrón gratis de vestido con escote cruzado, vista delantera de un vestido midi de jersey verde esmeralda
+11|**Vista delantera.** Escote cruzado en V, cuerpo de corte princesa, corte imperio y falda suavemente fruncida.
+12|Patrón gratis de vestido con escote cruzado, vista trasera con corte princesa y cremallera central
+14|**Vista trasera.** Costuras princesa, corte imperio, falda fruncida y una cremallera invisible en el centro.
+15|El cuerpo delantero se compone de dos centros que se cruzan (derecho sobre izquierdo) y dos costados con costuras princesa curvas. Se unen a una falda fruncida en la costura imperio, justo debajo del pecho, así el escote no se mueve.
+16|La espalda repite la forma del delantero con costuras princesa y costura imperio. Una costura central con cremallera invisible facilita ponerse el vestido, y las mangas largas son montadas. El escote se dobla y se cose, sin vista.
+17|Escote cruzado en V (derecha sobre izquierda)
+18|Costura imperio justo debajo del pecho
+19|Costuras princesa desde la sisa, delante y detrás
+20|Falda midi en línea A suavemente fruncida
+21|Mangas largas montadas y entalladas
+22|Bolsillos en las dos costuras laterales
+23|El tutorial ilustrado explica las costuras princesa, el delantero cruzado, los fruncidos y la cremallera en 11 pasos claros.
+24|El vestido viene en trece tallas, de la 36 a la 56 (US 00 a 22, XXS a 4XL). Elige la talla por el pecho: la costura imperio es algo menor que el cuerpo bajo el pecho y el punto se estira para un ajuste liso.
+25|El largo de la espalda es de unos 114 cm desde el escote: a media pantorrilla con 168 cm de estatura. La falda va fruncida, así que la cadera tiene holgura de sobra.
+26|La costura imperio y el vuelo del bajo son contornos completos. El largo se mide en el centro de la espalda, del escote al bajo.
+27|Fondos de bolsillo, 115 cm o más
+28|Hace falta una tela de 150 cm de ancho: el delantero de la falda se corta en una pieza. Compra algo más para estampados grandes o de una dirección. Además, unos 2,5 m de cinta termoadhesiva para punto de 1 cm.
+29|**¿El escote se abre?** Estabiliza los bordes cruzados con cinta para punto y estíralos muy poco al coser.
+30|**¿Más pecho?** Elige la talla por el contorno mayor; las costuras princesa facilitan un pequeño ajuste.
+31|**¿Más largo o más corto?** Alarga o acorta la falda por el bajo.
+32|2,2–2,6 m de tela de punto de 150 cm de ancho
+33|0,3 m de punto ligero o forro para los fondos de bolsillo
+35|2,5 m de cinta termoadhesiva para punto de 1 cm
+36|Agujas stretch o para punto, hilo de poliéster
+41|Elige un punto suave y con caída, de elasticidad moderada (al menos un 20 % a lo ancho) y buena recuperación: jersey de viscosa, jersey de algodón con modal, jersey ITY o un punto crepé ligero.
+42|Un punto doble ligero sirve para la temporada fría, pero evita el punto roma grueso: abulta los fruncidos.
+43|Para los fondos de bolsillo usa un punto ligero o un forro del mismo color, o la tela principal si es fina.
+44|Usa cinta de refuerzo
+45|Pega cinta para punto en los bordes cruzados y en el escote de la espalda para que no se den de sí.
+46|Aguja y puntada para elásticos
+47|Usa una aguja stretch o para punto y un zigzag estrecho o puntada elástica en las costuras.
+48|Mantén la tela sobre la mesa
+49|Un punto que cuelga se estira y deforma las piezas mientras cortas.
+51|Este es el orden de costura en breve. El tutorial ilustrado tiene una imagen por paso y enlaces a vídeos para coser punto y para la cremallera.
+52|Cose las costuras princesa del delantero.
+53|Cose las costuras princesa de la espalda.
+54|Remata los bordes cruzados y el escote de la espalda.
+55|Cose los hombros y los laterales del cuerpo.
+56|Cose los laterales de la falda con los bolsillos.
+57|Cose el centro trasero de la falda.
+59|Frunce la falda y únela al cuerpo.
+60|Cose la cremallera invisible y dale un último planchado.
+61|Las costuras princesa, el delantero cruzado y una cremallera en punto son mucho más fáciles con imágenes. El tutorial para imprimir te guía por los 11 pasos con ilustraciones claras y enlaces a vídeos.
+62|Delantero cruzado y cremallera en punto explicados con imágenes
+64|**Hilvana antes el cruce.** Sujeta e hilvana los dos delanteros en la costura imperio y pruébatelo antes de coser.
+65|**Usa aguja doble en los bajos.** Da un acabado pulido y elástico en mangas y falda.
+66|**Estabiliza la cremallera.** La cinta en los bordes evita que haga ondas en el punto.
+67|**Reparte los fruncidos por igual.** Haz coincidir los piquetes antes de coser la falda al cuerpo.
+69|Con bailarinas de punta y pendientes de perla, como en las fotos, es perfecto para la oficina o una boda. Con botas y cazadora vaquera es un vestido fácil de fin de semana.
+70|Más patrones de vestidos gratis: nuestro [patrón de vestido cruzado](p:wrap-dress-sewing-pattern) y el [patrón de vestido de cuello alto](p:mock-neck-dress-sewing-pattern).
+71|Lava el jersey de viscosa del revés a 30 °C en programa suave y sécalo en plano o colgado. Plancha a baja temperatura por el revés.
+72|¿Este patrón es apto para principiantes?
+73|Tiene nivel intermedio: costuras princesa, delantero cruzado y una cremallera en punto. El tutorial explica cada paso con imágenes.
+74|De 2,2 a 2,6 m de punto de 150 cm de ancho según la talla, más un poco de forro para los bolsillos.
+75|No, está trazado para puntos con al menos un 20 % de elasticidad a lo ancho.
+76|Sí, bolsillos en los dos laterales de la falda.

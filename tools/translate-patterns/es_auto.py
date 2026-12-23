@@ -56,6 +56,14 @@ def gen(s,R,p):
     if m: return 'La descarga gratis está en A4 y US Letter, en PDF con un archivo por talla, de la 36 a la 56 (US 00 a 22).'
     if s.startswith('Letter sizes: 00/0 = XXS · 2/4 = XS') or s.startswith('Letter sizes: 00 = XXS'):
         if len(s)<125: return 'Las tablas llevan las tallas US. Equivalencia española (aprox.): US 00 = 36 · 0 = 36 · 2 = 38 · 4 = 40 · 6 = 40 · 8 = 42 · 10 = 44 · 12 = 46 · 14 = 48 · 16 = 50 · 18 = 52 · 20 = 54 · 22 = 56.'
+    c=lambda x:re.sub(r'(?<=\d)\.(?=\d)',',',x)
+    U={'00':36,'0':36,'2':38,'4':40,'6':40,'8':42,'10':44,'12':46,'14':48,'16':50,'18':52,'20':54,'22':56}
+    m=re.match(r'^From ([\d.]+) m \(150 cm wide, sizes (\d+)–(\d+)\) to ([\d.]+) m \(115 cm wide, sizes (\d+)–(\d+)\)\.$',s)
+    if m: return 'De %s m (150 cm de ancho, tallas %d–%d) a %s m (115 cm de ancho, tallas %d–%d).'%(c(m[1]),U[m[2]],U[m[3]],c(m[4]),U[m[5]],U[m[6]])
+    m=re.match(r'^([\d.]+(?:–[\d.]+)?) m (main fabric|fabric|lining|fusible interfacing|light fusible interfacing|knit fabric)( \(see the table\)|, 150 cm wide)?$',s)
+    if m: return '%s m de %s%s'%(c(m[1]),{'main fabric':'tela principal','fabric':'tela','lining':'forro','fusible interfacing':'entretela termoadhesiva','light fusible interfacing':'entretela termoadhesiva ligera','knit fabric':'tela de punto'}[m[2]],{None:'',' (see the table)':' (ver la tabla)',', 150 cm wide':' de 150 cm de ancho'}[m[3]])
+    m=re.match(r'^1 invisible zip(?:per)?,? (\d+(?:–\d+)?) cm(?: \([^)]*\))?$',s) or re.match(r'^Invisible zip(?:per)?,? (\d+(?:–\d+)?) cm(?: \([^)]*\))?$',s)
+    if m: return '1 cremallera invisible de %s cm'%m[1]
     return EX.get(s)
 EX={'Printable PDF, instant download':'PDF para imprimir, descarga inmediata','Size charts, finished measurements and fabric amounts per size':'Tablas de tallas, medidas terminadas y cantidad de tela por talla','Fabric requirements':'Cantidad de tela','Fabric and notions':'Tela y mercería','Difficulty and sewing time':'Dificultad y tiempo de costura','Variations to try':'Variaciones para probar',
 '**1 cm (3/8″) seam allowance · 2 cm (3/4″) hem allowance included**':'**Margen de costura de 1 cm · dobladillo de 2 cm incluido**','**1 cm (3/8″) seam allowance · 2 cm (3/4″) hem included**':'**Margen de costura de 1 cm · dobladillo de 2 cm incluido**','Is the jacket lined?':'¿La chaqueta lleva forro?','Difficulty and what to know before you start':'Dificultad y qué saber antes de empezar','Illustrated diagrams for every step':'Dibujos ilustrados de cada paso','Do I need shoulder pads?':'¿Necesito hombreras?','Can I add pockets?':'¿Puedo añadir bolsillos?','Knee':'Rodilla','Sizing guide and fabric table per size':'Guía de tallas y tabla de tela por talla','**Level** Easy · confident beginner':'**Nivel** Fácil · principiante con práctica','Can I use a fabric without stretch?':'¿Puedo usar una tela sin elasticidad?',
