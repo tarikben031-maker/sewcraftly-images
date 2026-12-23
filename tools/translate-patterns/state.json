@@ -1312,5 +1312,95 @@
 "slug": "top-met-strikbandjes-naaipatroon",
 "date": "2027-01-30T17:08:00"
 }
+},
+"gathered-skirt-sewing-pattern": {
+"en": 4317,
+"fr": {
+"id": 0,
+"slug": "patron-jupe-froncee-midi",
+"date": "2027-01-31T10:55:00"
+},
+"de": {
+"id": 0,
+"slug": "midirock-gekraeuselt-schnittmuster",
+"date": "2027-01-31T15:08:00"
+},
+"nl": {
+"id": 0,
+"slug": "gerimpelde-midirok-naaipatroon",
+"date": "2027-01-31T17:43:00"
+}
+},
+"a-line-skirt-sewing-pattern": {
+"en": 4325,
+"fr": {
+"id": 0,
+"slug": "patron-jupe-trapeze-courte",
+"date": "2027-02-01T11:41:00"
+},
+"de": {
+"id": 0,
+"slug": "rock-a-linie-schnittmuster",
+"date": "2027-02-01T15:32:00"
+},
+"nl": {
+"id": 0,
+"slug": "a-lijn-rok-naaipatroon",
+"date": "2027-02-01T19:20:00"
+}
+},
+"denim-jacket-sewing-pattern": {
+"en": 4333,
+"fr": {
+"id": 0,
+"slug": "patron-veste-en-jean-femme",
+"date": "2027-02-02T09:10:00"
+},
+"de": {
+"id": 0,
+"slug": "jeansjacke-schnittmuster",
+"date": "2027-02-02T15:36:00"
+},
+"nl": {
+"id": 0,
+"slug": "spijkerjasje-naaipatroon",
+"date": "2027-02-02T18:50:00"
+}
+},
+"girls-jeans-sewing-pattern": {
+"en": 4341,
+"fr": {
+"id": 0,
+"slug": "patron-jean-fille",
+"date": "2027-02-03T11:40:00"
+},
+"de": {
+"id": 0,
+"slug": "jeans-maedchen-schnittmuster",
+"date": "2027-02-03T15:34:00"
+},
+"nl": {
+"id": 0,
+"slug": "jeans-meisje-naaipatroon",
+"date": "2027-02-03T18:39:00"
+}
+},
+"mermaid-skirt-sewing-pattern": {
+"en": 4349,
+"fr": {
+"id": 0,
+"slug": "patron-jupe-sirene-midi",
+"date": "2027-02-04T09:05:00"
+},
+"de": {
+"id": 0,
+"slug": "meerjungfrauenrock-schnittmuster",
+"date": "2027-02-04T13:44:00"
+},
+"nl": {
+"id": 0,
+"slug": "zeemeermin-rok-naaipatroon",
+"date": "2027-02-04T19:28:00"
+}
 }
 }
