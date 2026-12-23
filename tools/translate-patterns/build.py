@@ -15,7 +15,7 @@ TAG={'fr':dict(zip(_t,range(195,232,2))),'de':dict(zip(_t,range(233,270,2))),
 ROW={'fr':'FR (env.)','de':'Gr. (DE)','nl':'Maat (NL)','es':'ES (aprox.)','it':'IT (circa)'}
 KOFI={'fr':'Soutenez-nous sur Ko-fi','de':'Unterstütze uns auf Ko-fi','nl':'Steun ons op Ko-fi','es':'Apóyanos en Ko-fi','it':'Sostienici su Ko-fi'}
 SLOT={'fr':(9,12),'de':(13,16),'nl':(17,20)}
-STATE=json.load(open(HERE+'/state.json'))
+STATE=json.load(open(HERE+'/state.json')); HREF=json.load(open(HERE+'/pages/href.json'))
 def parse(i):
     R={}; cur=None
     for n,l in enumerate(open('%s/tr/%s.txt'%(HERE,i),encoding='utf-8')):
@@ -30,8 +30,7 @@ def tohtml(s,l,ctx,attr=False):
     def link(m):
         txt,u=m.group(1),m.group(2)
         if u=='#download' or u.startswith('http'): href=u
-        elif l in NOTUT and u.startswith('t:'):   # no Spanish/Italian tutorials yet: English page, said so
-            return '<a href="%s">%s</a> (en inglés)'%('/tutorials/' if u=='t:hub' else '/tutorials/'+T[u[2:]][0]+'/',txt) if l=='es' else '<a href="%s">%s</a> (in inglese)'%('/tutorials/' if u=='t:hub' else '/tutorials/'+T[u[2:]][0]+'/',txt)
+        elif l in NOTUT and u.startswith('t:'): href=HREF[l]['/tutorials/' if u=='t:hub' else '/tutorials/'+T[u[2:]][0]+'/']   # ES / IT tutorials: pages/href.json
         elif l in NOTUT and u.startswith('p:'):
             if u[2:] not in ESLUG: ctx['err'].append('no slug: '+u); return txt
             href='/'+l+'/'+ESLUG[u[2:]]+'/'
