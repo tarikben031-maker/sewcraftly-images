@@ -24,3 +24,13 @@ At the start of a batch, list the English pattern posts (publish + future, conte
 
 ## Existing categories without translation
 Jumpsuits, men's tops and men's shorts were created in FR/DE/NL on 23 Dec 2026 (`extra_cats.json`). Another missing category: create it with `POST /wp/v2/categories?lang=xx`, link it from `term.php` (`term_tr_lang[..]`), add it to `extra_cats.json`.
+
+## Spanish (ES), drafts only
+Rule of the user (23 Dec 2026): all 98 patterns are translated into Spanish but **not scheduled and not published**: they stay drafts until AdSense accepts the site. When he says AdSense is accepted, give each draft a date (one pattern per day, oldest first) and launch the language.
+
+- Format `tr/<ID>.es.txt`: `t|` title, `la|` "la falda ..." / "el vestido ...", `desc|` (max 155), `kw|`, `cov|line1|line2`, `sub|`, then `n|text`. Style: tu, es_ES, women 36-56 (US 00/0 = 36, then +2 as FR), decimal comma, cm only. Fixed sentences and tables: `es-dict.txt`, `es-cells.txt`, `es-terms.json` (categories, tags), slugs `es-slugs.txt`.
+- `python3 es.py list <ID>` -> translate -> `python3 es.py build <out> <ID>` (ERR must be [], size WARNs are harmless) -> look at the covers with `sheet.py` -> `./pushes.sh <out> <ID>` prints the sha.
+- Browser (signed-in wp-admin tab): set `SHA`, eval `browser.js` then `browser-es.js`, `runES([ids])` not awaited, poll `LOG` / `ST.done`. It creates the draft, the cover and the Rank Math fields, then links it in Polylang; running it again is safe (EXISTS / ALREADY).
+- Spanish is hidden from visitors by the WPCode snippet "SewCraftly: Spanish (ES) hidden until launch" (no menu entry, no hreflang, `/es/` redirects to the home page when signed out). **At launch: switch that snippet off.**
+- Still to do before the launch: ES tutorials (the drafts link to the English `/tutorials/...` pages for now; replace the links once the Spanish ones exist), ES menus, ES texts in the interface snippets (download cards, share buttons, search box, category H1).
+- A new English pattern also gets its ES draft.
