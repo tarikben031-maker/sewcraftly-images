@@ -43,6 +43,17 @@ def tohtml(s,l,ctx,attr=False):
     h=re.sub(r'\*\*(.+?)\*\*',r'<strong>\1</strong>',h)
     h=re.sub(r'(?<![\w/])_([^_]+)_(?!\w)',r'<em>\1</em>',h).replace(' // ','<br>')
     return h
+def template(s,l,tr):
+    """sentences that only differ by the garment: uses obj (FR de ce haut, DE für das Oberteil, NL van de top) and nom (robe midi, Midikleid, midi-jurk)"""
+    if re.match(r'(Get|Buy|Download) the full printable tutorial for .*list of materials you need\.$',s) and 'obj' in tr:
+        return {'fr':'Recevez le tutoriel complet à imprimer %s : instructions détaillées pas à pas avec illustrations claires, guide des tailles, métrage par taille et liste des fournitures. Le tutoriel est en anglais ; une autre langue est possible sur demande après l’achat.',
+        'de':'Hol dir die komplette Nähanleitung zum Ausdrucken %s: ausführliche Schritte mit klaren Illustrationen, Größentabelle, Stoffbedarf pro Größe und Materialliste. Die Anleitung ist auf Englisch; eine andere Sprache bekommst du nach dem Kauf auf Anfrage.',
+        'nl':'Koop de complete naaihandleiding %s om te printen: uitgebreide stappen met duidelijke illustraties, maattabel, stofverbruik per maat en materiaallijst. De handleiding is in het Engels; een andere taal is na aankoop op aanvraag mogelijk.'}[l]%tr['obj']
+    if re.search(r'printable sewing tutorial PDF with illustrated step-by-step instructions',s) and 'nom' in tr:
+        return {'fr':'Tutoriel de couture %s en PDF à imprimer, instructions illustrées pas à pas, patron en A4, US Letter et A0',
+        'de':'%s Nähanleitung als druckbares PDF mit bebilderten Schritten, Schnittmuster in A4, US Letter und A0',
+        'nl':'Naaihandleiding %s als PDF om te printen met geïllustreerde stappen, patroon in A4, US Letter en A0'}[l]%tr['nom']
+    return None
 def nums(s):
     s=re.sub(r'\([^()]*(?:″|"|\bin\b|yd|ft)[^()]*\)','',s); s=re.sub(r'\]\([^)]*\)','',s)
     return sorted(set(x.replace(',','.') for x in re.findall(r'\d+(?:[.,]\d+)?',s)))
@@ -50,12 +61,15 @@ def build(p,l,tr,date):
     raw=p['raw']; women=15 in p['cat']; ctx={'err':[],'date':date,'warn':[]}
     td={s:n for n,k,s in todo(p)}
     for s,n in td.items():
-        if str(n) not in tr: ctx['err'].append('missing %d'%n)
+        if str(n) not in tr:
+            v=D[s][LI[l]] if s in D else template(s,l,tr)
+            if v: tr[str(n)]=v
+            else: ctx['err'].append('missing %d'%n)
     out=raw
     for a,b,t,k in reversed(units(raw)):
         s=md(t)
         if k in('td','th') and cell(t,l,women) is not None: v=html.escape(cell(t,l,women),quote=False)
-        elif s in D: v=tohtml(D[s][LI[l]],l,ctx,k=='alt')
+        elif s in D and not (s in td and str(td[s]) in tr): v=tohtml(D[s][LI[l]],l,ctx,k=='alt')
         elif s in td:
             x=tr.get(str(td[s]),''); v=tohtml(x,l,ctx,k=='alt')
             d=[y for y in nums(s) if y not in nums(x)]

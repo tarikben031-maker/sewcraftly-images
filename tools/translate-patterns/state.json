@@ -736,5 +736,95 @@
 "slug": "jurk-vleermuismouwen-naaipatroon",
 "date": "2026-12-29T18:53:00"
 }
+},
+"sweetheart-corset-top-sewing-pattern": {
+"en": 3860,
+"fr": {
+"id": 0,
+"slug": "patron-haut-corset-decollete-coeur",
+"date": "2026-12-30T09:55:00"
+},
+"de": {
+"id": 0,
+"slug": "corsagentop-herzausschnitt-schnittmuster",
+"date": "2026-12-30T13:04:00"
+},
+"nl": {
+"id": 0,
+"slug": "corsettop-hartvormige-hals-naaipatroon",
+"date": "2026-12-30T17:41:00"
+}
+},
+"v-neck-top-sewing-pattern": {
+"en": 3870,
+"fr": {
+"id": 0,
+"slug": "patron-blouse-col-v",
+"date": "2026-12-31T11:13:00"
+},
+"de": {
+"id": 0,
+"slug": "bluse-v-ausschnitt-schnittmuster",
+"date": "2026-12-31T15:38:00"
+},
+"nl": {
+"id": 0,
+"slug": "blouse-v-hals-naaipatroon",
+"date": "2026-12-31T19:29:00"
+}
+},
+"wrap-dress-sewing-pattern": {
+"en": 3881,
+"fr": {
+"id": 0,
+"slug": "patron-robe-portefeuille",
+"date": "2027-01-01T11:52:00"
+},
+"de": {
+"id": 0,
+"slug": "wickelkleid-schnittmuster",
+"date": "2027-01-01T13:42:00"
+},
+"nl": {
+"id": 0,
+"slug": "wikkeljurk-naaipatroon",
+"date": "2027-01-01T19:19:00"
+}
+},
+"pleated-shorts-sewing-pattern": {
+"en": 3923,
+"fr": {
+"id": 0,
+"slug": "patron-short-femme-taille-haute",
+"date": "2027-01-02T10:21:00"
+},
+"de": {
+"id": 0,
+"slug": "bundfaltenshorts-damen-schnittmuster",
+"date": "2027-01-02T13:05:00"
+},
+"nl": {
+"id": 0,
+"slug": "short-dames-hoge-taille-naaipatroon",
+"date": "2027-01-02T19:36:00"
+}
+},
+"pajama-set-sewing-pattern": {
+"en": 4030,
+"fr": {
+"id": 0,
+"slug": "patron-pyjama-femme",
+"date": "2027-01-03T09:33:00"
+},
+"de": {
+"id": 0,
+"slug": "pyjama-damen-schnittmuster",
+"date": "2027-01-03T13:43:00"
+},
+"nl": {
+"id": 0,
+"slug": "pyjama-dames-naaipatroon",
+"date": "2027-01-03T17:40:00"
+}
 }
 }
