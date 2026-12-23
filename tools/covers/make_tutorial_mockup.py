@@ -55,7 +55,7 @@ body{font-family:'Poppins',sans-serif;position:relative;
 <div class="pg pB"><img src="%(PB)s"></div>
 <div class="photo"><img src="%(PHOTO)s"></div>
 <div class="chips">
-  <div class="chip hl"><span class="dot"></span>A4 · US Letter · A0</div>
+  <div class="chip hl"><span class="dot"></span>A4 · US Letter · A0 · Projector</div>
   <div class="chip"><span class="dot"></span>%(SIZES)s</div>
 </div>
 <div class="band">
