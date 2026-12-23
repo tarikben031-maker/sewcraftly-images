@@ -76,6 +76,8 @@ Hub pages: ES 5785, IT 5852 (FR 963, DE 962, NL 1970). Menus: "Menú principal E
 
 **Interface texts**: snippet 945 (all languages) reads the ES / IT texts from snippet **5760** "SewCraftly: Spanish and Italian interface (texts, menus)", source in `interface/` (`ix.py` + `ix.tpl.php` -> `ix.php`). To change a snippet: `tmpup/p<ID>.json` = {id, p:[[old,new,count]], sha} and `browser-snip.js` (`runS([ID])`), which saves only if the result is exactly the expected code. Calculators: `browser-tools.js`. A new item in the English menu: add its label to `LAB` in `ix.py`, save 5760, then open `/wp-admin/?sc_ix_menus=<REST nonce>` (rebuilds both menus).
 
+Checked on 23 Dec 2026: 62 new pages, all drafts; signed out nothing ES / IT on the home pages, `/es/`, `/it/`, hreflang or the sitemaps; no English text left on the ES / IT pages (only the picture of The Sewist's Handbook and the customers' reviews). Fixed on the same day in 945 (copy in `interface/snippet-945.php`): the footer of the FR, DE and NL pages linked to the English About, Contact, Privacy and Terms pages; now each language links to its own. After a change in 945 or 5760: LiteSpeed Cache > Purge All.
+
 **Launch of ES and IT (only when AdSense has accepted the site and he asks for it)**
 1. Publish the draft pages first (hub, then the rest), then date the pattern drafts.
 2. Take `es` / `it` out of the list in snippet 5041 (or switch it off).
