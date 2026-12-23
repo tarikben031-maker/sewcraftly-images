@@ -1,5 +1,5 @@
 """python3 list.py src.json ID [ID...] -> segments still to translate (idx|md-lite)"""
-import sys, json
+import sys, json, re
 from lib import *
 def todo(p,freeze=False):
     """segments to translate; frozen in tr/<ID>.seg.json once listed, so later dictionary additions never shift the numbers"""
@@ -21,4 +21,8 @@ if __name__=='__main__':
     S=loadsrc(sys.argv[1])
     for i in sys.argv[2:]:
         p=S[i]; print('#####',i,p['title'],'|',p['slug'],'| kw:',p.get('kw')); print('EXC',p['ex'])
-        for n,k,s in todo(p,True): print('%d|%s'%(n,s))
+        TM=load_tm(i); c=[]
+        for n,k,s in todo(p,True):
+            if s in TM or s in D or re.match(r'Get the full printable tutorial for .*list of materials you need\.$',s) or 'printable sewing tutorial PDF with illustrated' in s: c.append(str(n))
+            else: print('%d|%s'%(n,s))
+        print('FILLED BY MEMORY (leave out):',','.join(c))

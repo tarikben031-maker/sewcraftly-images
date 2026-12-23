@@ -72,3 +72,21 @@ def cell(t,l,women):
         w={'fr':'%s cm de large','de':'%s cm breit','nl':'%s cm breed'}[l]%m.group(2)
         return D[m.group(1)][i]+', '+w+(m.group(4) or '')
     return None
+
+def load_tm(skip=None):
+    """translation memory: EN segment -> {fr,de,nl} from the finished tr/<ID>.txt (exact match, no pattern links)"""
+    import glob,json as _j
+    M={}
+    for f in sorted(glob.glob(os.path.join(HERE,'tr','*.seg.json'))):
+        i=os.path.basename(f)[:-9]; x=os.path.join(HERE,'tr',i+'.txt')
+        if i==str(skip) or not os.path.exists(x): continue
+        cur=None; R={}
+        for l in open(x,encoding='utf-8'):
+            l=l.rstrip('\n')
+            if l.startswith('@'): cur=R.setdefault(l[1:].strip(),{}); continue
+            k,s,v=l.partition('|')
+            if s and cur is not None: cur[k]=v.strip()
+        for n,k,s in _j.load(open(f)):
+            if '(p:' in s or k=='alt' or len(s)<3: continue
+            if all(str(n) in R.get(l,{}) for l in ('fr','de','nl')): M[s]={l:R[l][str(n)] for l in ('fr','de','nl')}
+    return M

@@ -54,6 +54,8 @@ def template(s,l,tr):
         'de':'%s Nähanleitung als druckbares PDF mit bebilderten Schritten, Schnittmuster in A4, US Letter und A0',
         'nl':'Naaihandleiding %s als PDF om te printen met geïllustreerde stappen, patroon in A4, US Letter en A0'}[l]%tr['nom']
     return None
+TM=load_tm()
+NOTE={'fr':(' Le tutoriel est en anglais ; une autre langue est possible sur demande après l’achat.','anglais'),'de':(' Die Anleitung ist auf Englisch; eine andere Sprache bekommst du nach dem Kauf auf Anfrage.','Englisch'),'nl':(' De handleiding is in het Engels; een andere taal is na aankoop op aanvraag mogelijk.','Engels')}
 def nums(s):
     s=re.sub(r'\([^()]*(?:″|"|\bin\b|yd|ft)[^()]*\)','',s); s=re.sub(r'\]\([^)]*\)','',s)
     return sorted(set(x.replace(',','.') for x in re.findall(r'\d+(?:[.,]\d+)?',s)))
@@ -63,8 +65,11 @@ def build(p,l,tr,date):
     for s,n in td.items():
         if str(n) not in tr:
             v=D[s][LI[l]] if s in D else template(s,l,tr)
+            if not v and s in TM: v=TM[s][l]
             if v: tr[str(n)]=v
             else: ctx['err'].append('missing %d'%n)
+    for s,n in td.items():   # the paid tutorial is in English: always say so
+        if re.match(r'(Get|Buy|Download) the full printable tutorial',s) and str(n) in tr and NOTE[l][1] not in tr[str(n)]: tr[str(n)]+=NOTE[l][0]
     out=raw
     for a,b,t,k in reversed(units(raw)):
         s=md(t)
