@@ -1,0 +1,285 @@
+@fr
+title|Patron chemise garçon – PDF gratuit
+slug|patron-chemise-garcon
+seot|Patron chemise garçon gratuit – style western, PDF US 2–18
+desc|Patron chemise garçon gratuit : chemise western boutonnée à empiècement en pointe, pied de col, poche poitrine et poignets. PDF, US 2 à 18.
+kw|patron chemise garçon gratuit,patron chemise enfant gratuit,patron chemise western enfant
+exc|Patron gratuit de chemise garçon : une chemise western boutonnée avec empiècement dos en pointe, col à pied de col, poche poitrine et poignets boutonnés, tailles US 2 à 18. PDF en A4 et US Letter.
+cov|Chemise garçon|style western
+sub|Empiècement & poche poitrine
+obj|de cette chemise garçon
+nom|chemise garçon
+1|Patron chemise garçon gratuit en PDF, chemise western avec empiècement et pied de col, tailles US 2 à 18, SC1071
+2|**Vêtement** Chemise boutonnée garçon à manches longues, empiècement western, col à pied de col et poche poitrine
+3|**Tissu** Flanelle de coton, chambray, popeline, oxford, sergé
+4|Ce patron gratuit de chemise garçon donne une vraie chemise boutonnée, comme celle des grands : un empiècement western en pointe au dos, un col classique à pied de col, un devant boutonné, une poche poitrine et des poignets boutonnés. Cousez-la en flanelle à carreaux pour les jours frais, en chambray pour l’école ou en popeline bien nette pour les photos de famille, en tailles enfant US 2 à 18.
+5|**1 cm de marge de couture** incluse · 0,7 cm au col, au pied de col et aux poignets · ni pinces ni doublure
+6|Détails de la chemise western garçon
+7|Le dos est pris entre deux empiècements qui finissent en pointe western au milieu : toutes les coutures d’épaule sont donc nettes à l’intérieur. Les pattes de boutonnage sont coupées avec les devants : une patte visible de 3 cm avec boutonnières à gauche et une parementure pliée à droite. Les longues manches montées ont une patte capucin, deux plis et un poignet droit à un bouton, et la coupe ample laisse la place de jouer et de porter un t-shirt dessous.
+8|Patron gratuit chemise garçon vue de face, chemise en flanelle à carreaux verts et marine avec pied de col et poche poitrine
+9|Croquis technique du patron chemise garçon, devant avec col à pied de col, patte de boutonnage, poche et poignets boutonnés
+10|**Vue de face.** Un col classique à pied de col, un devant boutonné à patte visible, une poche poitrine et de longues manches à poignets boutonnés.
+11|Patron gratuit chemise garçon vue de dos, empiècement western en pointe et poignets boutonnés
+12|Croquis technique de la chemise garçon, dos avec empiècement western en pointe, pattes de manche et poignets
+13|**Vue de dos.** Le double empiècement western finit en pointe au milieu ; dessous, le dos est une seule pièce lisse.
+14|Devant, la double ligne au milieu est la patte de boutonnage visible, le petit carré à gauche est la poche plaquée, et le col repose sur un pied de col séparé fermé par un bouton. Les bandes étroites aux poignets sont les manchettes.
+15|Au dos, la ligne courbe qui plonge en V au milieu est la couture de l’empiècement western, et les petites formes en pointe au-dessus des poignets sont les pattes de manche.
+16|Col classique à pointes sur pied de col, un bouton
+17|Pattes de boutonnage coupées avec le devant, boutons et boutonnières
+18|Empiècement western en pointe au dos, coupé en double
+19|Une poche poitrine plaquée aux angles inférieurs biseautés
+20|Longues manches montées avec pattes capucin et deux plis
+21|Poignets droits à un bouton, ourlet droit
+22|C’est un projet intermédiaire. Rien n’est difficile pris séparément, mais l’empiècement, le pied de col et les pattes de manche récompensent une couture lente et soignée et un bon repassage. Chaque étape est expliquée ci-dessous et illustrée dans le tutoriel à imprimer.
+23|Mesurez la poitrine et la taille de l’enfant et comparez-les au tableau ; choisissez d’après la poitrine et, entre deux tailles, prenez la plus grande. Vous ne savez pas comment mesurer ? Voir [comment prendre ses mesures](t:mes) et [comment choisir sa taille](t:size).
+24|Tailles enfant US 2 à 18 (12 tailles), pour des statures de 91 à 178 cm. Choisissez d’après la poitrine ; entre deux tailles, prenez la plus grande : les enfants grandissent vite.
+25|La poitrine est le tour complet de la chemise finie. La longueur dos se mesure au milieu dos de la couture du col à l’ourlet ; celle de la manche, sans le poignet.
+26|La taille 10 demande 0,4 m d’entoilage. Pour des carreaux, des rayures ou un imprimé à sens unique, ajoutez 15 à 20 % afin de raccorder le motif aux devants, à la poche et à l’empiècement.
+27|**Longueur.** Ajoutez ou retirez la même valeur au dos et aux deux devants entre l’emmanchure et l’ourlet, et à la manche entre le coude et le bas. Guide complet : [rallonger ou raccourcir un patron](t:long).
+28|**Pour grandir dedans.** Entre deux tailles, prenez la plus grande et retroussez les poignets les premiers mois.
+29|**Enfant mince.** Choisissez la taille d’après la poitrine et rallongez le corps et les manches si besoin, plutôt que de monter d’une taille.
+30|**Tissu principal :** 0,9 à 1,9 m de flanelle de coton, chambray, popeline ou sergé
+31|**Entoilage :** 0,4 à 0,6 m de thermocollant léger pour chemise
+32|**Boutons :** 6 à 9 boutons de chemise de 7 mm, plus 2 petits pour les pattes de manche (en option)
+33|Fil assorti ; fil à surpiquer en option
+34|**1 Dos** : couper 1 (à simple épaisseur)
+35|**2 Manche** : couper 2 (en miroir)
+36|**3 Poignet** : couper 4 + entoilage
+37|**4 Pied de col** : couper 2 + entoilage
+38|**5 Pied de col** : entoilage seulement, couper 1
+39|**6 Col** : couper 2 + entoilage
+40|**7 Col** : entoilage seulement, couper 1
+41|**8 Devant droit** : couper 1
+42|**9 Devant gauche** : couper 1
+43|**10 Empiècement** : couper 2
+44|**11 Poche poitrine** : couper 1
+45|**12 Patte de manche dessus** : couper 2 + entoilage
+46|**13 Patte de manche dessous** : couper 2
+47|Choisir le tissu d’une chemise garçon
+48|Choisissez un tissu chaîne et trame léger à moyen qui se repasse bien et garde le pli : flanelle de coton grattée pour un look western douillet, chambray ou coton façon denim pour l’école, popeline ou oxford pour les grandes occasions, ou sergé de coton pour une chemise plus solide. Les mélanges lin-coton sont très jolis au printemps.
+49|Évitez les tissus extensibles et les tissus très épais ou glissants pour une première chemise. Plus d’aide : [choisir son tissu](t:fabric) et [utiliser l’entoilage thermocollant](t:fuse).
+50|Couper à simple épaisseur
+51|Le dos, l’empiècement, le col et le pied de col sont dessinés entiers : coupez-les à plat, endroit visible.
+52|Un repassage net donne aux pattes, au col et aux poignets un aspect professionnel.
+53|Raccorder les carreaux
+54|Alignez les carreaux aux devants, à la poche et à la pointe de l’empiècement.
+55|Marge de couture de 1 cm au corps, 0,7 cm au col, au pied de col et aux poignets, ourlet de 2 cm. Repassez chaque couture avant de la croiser avec une autre.
+56|**Préparer.** Entoilez le col, le pied de col, les poignets et les pattes de manche dessus, et reportez tous les repères.
+57|**Pattes de boutonnage.** Pliez et surpiquez la patte visible à boutonnières du devant gauche et la parementure à boutons du devant droit.
+58|**Poche poitrine.** Ourlez le haut de la poche, repliez les bords au fer et surpiquez-la sur le devant gauche.
+59|**Empiècement western.** Prenez le dos en sandwich entre les deux empiècements, cousez, puis assemblez les devants avec la méthode du burrito pour des coutures nettes.
+60|**Col et pied de col.** Cousez et retournez le col, prenez-le en sandwich dans le pied de col et fixez celui-ci à l’encolure.
+61|**Pattes de manche.** Fendez les manches et finissez les fentes avec les pattes dessous et les pattes en pointe dessus.
+62|**Monter les manches.** Cousez les manches à plat dans les emmanchures, crans en face.
+63|**Côtés et manches.** Cousez chaque dessous de bras et côté d’une seule traite.
+64|**Plis et poignets.** Pliez les deux plis, réalisez les poignets et fixez-les au bas des manches.
+65|**Ourlet.** Faites un ourlet double de 1 cm et piquez.
+66|**Boutons.** Cousez les boutonnières sur la patte gauche, le pied de col et les poignets, puis les boutons.
+67|Le tutoriel complet à imprimer de la chemise western garçon : étapes illustrées pour les pattes de boutonnage, l’empiècement, le col à pied de col, les pattes de manche et les poignets, avec tableaux de tailles et métrage.
+68|Schémas illustrés pour chaque étape, des pattes aux boutonnières
+70|**Patte vrillée.** Repassez chaque pli avant de piquer et surpiquez depuis la même extrémité des deux côtés.
+71|**Pointes de col arrondies.** Recoupez les angles près de la piqûre et poussez-les doucement avec un retourne-angle.
+72|**Pointe d’empiècement décentrée.** Faites coïncider la ligne du milieu dos de l’empiècement avec celle du dos avant d’épingler.
+73|**Deux manches droites.** Posez les manches en miroir avant de couper les fentes.
+74|Comment porter une chemise garçon
+75|**Tous les jours :** en flanelle à carreaux verts et marine avec un pantalon foncé et des bottines en cuir, comme sur les photos.
+76|**En superposition :** ouverte sur un t-shirt uni avec un jean les jours plus frais.
+77|**Tenue assortie :** ajoutez par-dessus notre [patron bomber enfant](p:kids-bomber-jacket-sewing-pattern), ou cousez le haut de la petite sœur avec le [patron sweat fille](p:girls-sweatshirt-sewing-pattern).
+78|Lavez le tissu avant la coupe comme vous laverez la chemise. Lavez-la sur l’envers, boutonnée, et repassez-la encore légèrement humide : d’abord le col, puis les poignets, les pattes, l’empiècement, les manches et le corps.
+79|Oui : 1 cm au corps, aux manches et à l’empiècement, et 0,7 cm au col, au pied de col et aux poignets. L’ourlet est de 2 cm.
+80|Tailles enfant US 2 à 18 (12 tailles), pour des statures de 91 à 178 cm.
+81|C’est un projet intermédiaire : le double empiècement, le col à pied de col et les pattes de manche demandent du soin. Une débutante confiante peut la coudre en suivant les étapes tranquillement.
+82|Puis-je la coudre pour une fille ?
+83|Oui. La chemise est ample et convient à tous les enfants ; choisissez la taille d’après la stature et la poitrine.
+84|Quel tissu convient le mieux ?
+85|Des tissus chaîne et trame légers à moyens qui se repassent bien : flanelle de coton, chambray, popeline, oxford ou sergé. Évitez les tissus extensibles.
+@de
+title|Hemd Jungen Schnittmuster – Kostenloses PDF
+slug|hemd-jungen-schnittmuster
+seot|Hemd Jungen Schnittmuster kostenlos – Western, PDF
+desc|Kostenloses Hemd Schnittmuster Jungen: Westernhemd mit spitzer Passe, Kragen mit Steg, Brusttasche und Knopfmanschetten. PDF, US-Größen 2–18.
+kw|hemd jungen schnittmuster kostenlos,kinderhemd schnittmuster kostenlos,schnittmuster hemd kinder
+exc|Kostenloses Hemd Schnittmuster für Jungen: ein Westernhemd mit spitzer Rückenpasse, Kragen mit Steg, Brusttasche und Knopfmanschetten, US-Größen 2 bis 18. PDF in A4 und US Letter.
+cov|Jungen Hemd|im Westernstil
+sub|Spitze Passe & Brusttasche
+obj|für das Jungen Hemd
+nom|Jungen Hemd
+1|Kostenloses Hemd Schnittmuster Jungen als PDF, Westernhemd mit Passe und Kragensteg, US-Größen 2 bis 18, SC1071
+2|**Kleidungsstück** Langärmeliges Jungen Hemd mit Westernpasse, Kragen mit Steg und Brusttasche
+3|**Stoff** Baumwollflanell, Chambray, Popeline, Oxford, Köper
+4|Dieses kostenlose Hemd Schnittmuster ergibt ein richtiges Hemd, genau wie bei den Großen: eine spitze Westernpasse am Rücken, ein klassischer Kragen mit Steg, eine Knopfleiste, eine Brusttasche und Knopfmanschetten. Nähe es aus kariertem Flanell für kühle Tage, aus Chambray für die Schule oder aus glatter Popeline fürs Familienfoto, in US-Kindergrößen 2 bis 18.
+5|**1 cm Nahtzugabe** enthalten · 0,7 cm an Kragen, Steg und Manschetten · keine Abnäher, kein Futter
+6|Details des Westernhemds für Jungen
+7|Der Rücken liegt zwischen zwei Passen, die in der hinteren Mitte spitz zulaufen, so sind alle Schulternähte innen sauber. Die Leisten sind an die Vorderteile angeschnitten: links eine sichtbare, 3 cm breite Leiste mit Knopflöchern, rechts ein umgeklappter Knopfbeleg. Die langen eingesetzten Ärmel haben einen Hemdschlitz, zwei Falten und eine gerade Manschette mit einem Knopf, und der lässige Schnitt lässt Platz zum Spielen und für ein T-Shirt darunter.
+8|Kostenloses Hemd Schnittmuster Jungen Vorderansicht, grün-marineblau kariertes Flanellhemd mit Kragensteg und Brusttasche
+9|Technische Zeichnung Hemd Schnittmuster Jungen, vorne mit Kragen und Steg, Knopfleiste, Brusttasche und Manschetten
+10|**Vorderansicht.** Ein klassischer Kragen mit Steg, eine sichtbare Knopfleiste, eine Brusttasche und lange Ärmel mit Knopfmanschetten.
+11|Kostenloses Hemd Schnittmuster Jungen Rückansicht, spitze Westernpasse und Knopfmanschetten
+12|Technische Zeichnung Jungen Hemd, hinten mit spitzer Westernpasse, Ärmelschlitzen und Manschetten
+13|**Rückansicht.** Die doppelte Westernpasse läuft in der Mitte spitz zu; darunter ist der Rücken ein glattes Teil.
+14|Vorne ist die Doppellinie in der Mitte die sichtbare Knopfleiste, das kleine Kästchen links die aufgesetzte Tasche, und der Kragen sitzt auf einem eigenen Steg mit einem Knopf. Die schmalen Streifen an den Handgelenken sind die Manschetten.
+15|Hinten ist die geschwungene Linie mit dem V in der Mitte die Passennaht, die kleinen spitzen Formen über den Manschetten sind die Ärmelschlitze.
+16|Klassischer spitzer Kragen mit Steg, ein Knopf
+17|Angeschnittene Leisten mit Knöpfen und Knopflöchern
+18|Spitze Westernpasse am Rücken, doppelt zugeschnitten
+19|Eine aufgesetzte Brusttasche mit abgeschrägten unteren Ecken
+20|Lange eingesetzte Ärmel mit Hemdschlitz und zwei Falten
+21|Gerade Manschetten mit je einem Knopf, gerader Saum
+22|Es ist ein mittelschweres Projekt. Nichts davon ist für sich allein schwer, aber Passe, Kragensteg und Ärmelschlitze danken dir langsames, sorgfältiges Nähen und gutes Bügeln. Jeder Schritt ist unten erklärt und in der druckbaren Anleitung bebildert.
+23|Miss Brust und Körpergröße des Kindes und vergleiche mit der Tabelle; wähle nach der Brust und zwischen zwei Größen die größere. Unsicher? Lies, [wie du Körpermaße richtig misst](t:mes) und [wie du die richtige Größe bestimmst](t:size).
+24|US-Kindergrößen 2 bis 18 (12 Größen), für 91 bis 178 cm Körpergröße. Wähle nach der Brust; zwischen zwei Größen die größere, Kinder wachsen schnell.
+25|Die Brust ist der volle Umfang des fertigen Hemds. Die Rückenlänge reicht in der hinteren Mitte von der Kragennaht bis zum Saum; die Ärmellänge ist ohne Manschette gemessen.
+26|Größe 10 braucht 0,4 m Einlage. Bei Karos, Streifen und Mustern mit Richtung gibst du 15 bis 20 % zu, damit das Muster an Vorderteilen, Tasche und Passe zusammenpasst.
+27|**Länge.** Gib am Rücken und an beiden Vorderteilen zwischen Armloch und Saum gleich viel zu oder nimm gleich viel weg, am Ärmel zwischen Ellbogen und Unterkante. Ausführliche Anleitung: [Schnittmuster verlängern oder kürzen](t:long).
+28|**Zum Hineinwachsen.** Zwischen zwei Größen nimmst du die größere und krempelst die Ärmel in den ersten Monaten um.
+29|**Schmale Kinder.** Wähle nach der Brust und verlängere bei Bedarf Körper und Ärmel, statt eine Größe mehr zu nehmen.
+30|**Oberstoff:** 0,9 bis 1,9 m Baumwollflanell, Chambray, Popeline oder Köper
+31|**Einlage:** 0,4 bis 0,6 m leichte Bügeleinlage für Hemden
+32|**Knöpfe:** 6 bis 9 Hemdknöpfe, 7 mm, plus 2 kleine für die Ärmelschlitze (optional)
+33|Passendes Garn; optional Ziernahtgarn
+34|**1 Rückenteil**: 1× (in einer Lage)
+35|**2 Ärmel**: 2× (gegengleich)
+36|**3 Manschette**: 4× + Einlage
+37|**4 Kragensteg**: 2× + Einlage
+38|**5 Kragensteg**: nur Einlage, 1×
+39|**6 Kragen**: 2× + Einlage
+40|**7 Kragen**: nur Einlage, 1×
+41|**8 Rechtes Vorderteil**: 1×
+42|**9 Linkes Vorderteil**: 1×
+43|**10 Passe**: 2×
+44|**11 Brusttasche**: 1×
+45|**12 Schlitzblende oben**: 2× + Einlage
+46|**13 Schlitzblende unten**: 2×
+47|Der richtige Stoff für ein Jungen Hemd
+48|Nimm einen leichten bis mittelschweren Webstoff, der sich gut bügeln lässt und einen Bruch hält: angerauten Baumwollflanell für den gemütlichen Westernlook, Chambray oder Baumwolle in Jeansoptik für die Schule, Popeline oder Oxford für besondere Tage oder Baumwollköper für ein robusteres Hemd. Leinen-Baumwolle ist wunderbar für den Frühling.
+49|Vermeide beim ersten Hemd dehnbare und sehr dicke oder rutschige Stoffe. Mehr Hilfe: [den richtigen Stoff wählen](t:fabric) und [Bügeleinlage verwenden](t:fuse).
+50|In einer Lage zuschneiden
+51|Rücken, Passe, Kragen und Steg sind ganz gezeichnet: Schneide sie flach zu, rechte Seite oben.
+52|Scharfes Bügeln lässt Leisten, Kragen und Manschetten professionell aussehen.
+53|Karos anpassen
+54|Richte die Karos an Vorderteilen, Tasche und Passenspitze aus.
+55|Nahtzugabe 1 cm am Hemd, 0,7 cm an Kragen, Steg und Manschetten, 2 cm Saum. Bügle jede Naht, bevor eine andere sie kreuzt.
+56|**Vorbereiten.** Bügle Einlage auf Kragen, Steg, Manschetten und obere Schlitzblenden und übertrage alle Markierungen.
+57|**Knopfleisten.** Falte und steppe links die sichtbare Knopflochleiste und rechts den Knopfbeleg.
+58|**Brusttasche.** Säume die Oberkante, bügle die Kanten um und steppe die Tasche auf das linke Vorderteil.
+59|**Westernpasse.** Fasse den Rücken zwischen beide Passen, nähe und verbinde die Vorderteile mit der Burrito-Methode, dann sind alle Nähte sauber.
+60|**Kragen und Steg.** Nähe und wende den Kragen, fasse ihn zwischen den Steg und nähe den Steg an den Ausschnitt.
+61|**Ärmelschlitze.** Schneide die Schlitze ein und verarbeite sie mit unterer Blende und spitzer oberer Blende.
+62|**Ärmel einsetzen.** Nähe die Ärmel flach in die Armlöcher, die Knipse liegen aufeinander.
+63|**Seiten- und Ärmelnähte.** Nähe Ärmel und Seite jeweils in einem Zug.
+64|**Falten und Manschetten.** Lege die zwei Falten, nähe die Manschetten und setze sie an die Ärmel.
+65|**Saum.** Nähe einen 1 cm breiten Doppelsaum.
+66|**Knöpfe.** Nähe Knopflöcher in linke Leiste, Kragensteg und Manschetten, dann die Knöpfe an.
+67|Die komplette Anleitung für das Westernhemd zum Ausdrucken: bebilderte Schritte für Leisten, Passe, Kragen mit Steg, Ärmelschlitze und Manschetten, mit Größentabellen und Stoffverbrauch.
+68|Bebilderte Schritte, von den Leisten bis zu den Knopflöchern
+70|**Verdrehte Leiste.** Bügle jeden Bruch vor dem Nähen und steppe auf beiden Seiten vom selben Ende aus.
+71|**Runde Kragenspitzen.** Schneide die Ecken dicht an der Naht zurück und forme sie vorsichtig mit einem Eckenformer aus.
+72|**Passenspitze nicht in der Mitte.** Lege die hintere Mitte der Passe auf die Mitte des Rückenteils, bevor du steckst.
+73|**Zwei rechte Ärmel.** Lege die Ärmel gegengleich hin, bevor du die Schlitze einschneidest.
+74|So kombinierst du ein Jungen Hemd
+75|**Jeden Tag:** aus grün-marineblau kariertem Flanell mit dunkler Hose und Lederstiefeln, wie auf den Fotos.
+76|**Im Lagenlook:** an kühleren Tagen offen über einem schlichten T-Shirt mit Jeans.
+77|**Passend dazu:** Trag unsere [Kinder Bomberjacke](p:kids-bomber-jacket-sewing-pattern) darüber oder nähe für die Schwester das [Mädchen Sweatshirt](p:girls-sweatshirt-sewing-pattern).
+78|Wasche den Stoff vor, wie du später das Hemd wäschst. Wasche es zugeknöpft auf links und bügle es leicht feucht: zuerst den Kragen, dann Manschetten, Leisten, Passe, Ärmel und Körper.
+79|Ja: 1 cm an Körper, Ärmeln und Passe und 0,7 cm an Kragen, Steg und Manschetten. Die Saumzugabe beträgt 2 cm.
+80|US-Kindergrößen 2 bis 18 (12 Größen), für 91 bis 178 cm Körpergröße.
+81|Es ist ein mittelschweres Projekt: Doppelte Passe, Kragen mit Steg und Ärmelschlitze brauchen Sorgfalt. Mit etwas Übung schaffst du es, wenn du den Schritten in Ruhe folgst.
+82|Kann ich es für ein Mädchen nähen?
+83|Ja. Das Hemd ist lässig geschnitten und passt jedem Kind; wähle die Größe nach Körpergröße und Brust.
+84|Welcher Stoff eignet sich am besten?
+85|Leichte bis mittelschwere Webstoffe, die sich gut bügeln lassen: Baumwollflanell, Chambray, Popeline, Oxford oder Köper. Vermeide dehnbare Stoffe.
+@nl
+title|Overhemd jongen naaipatroon – Gratis PDF
+slug|overhemd-jongen-naaipatroon
+seot|Overhemd jongen naaipatroon gratis – western, PDF
+desc|Gratis overhemd naaipatroon jongen: westernblouse met puntige schouderpas, kraag met staander, borstzak en manchetten. PDF, kindermaten US 2–18.
+kw|overhemd jongen naaipatroon gratis,naaipatroon blouse jongen,kinderoverhemd naaipatroon
+exc|Gratis overhemd naaipatroon voor jongens: een westernoverhemd met puntige pas achter, kraag met staander, borstzak en manchetten met knoop, kindermaten US 2 tot 18. PDF in A4 en US Letter.
+cov|Overhemd jongen|western stijl
+sub|Puntige pas & borstzak
+obj|van het jongensoverhemd
+nom|jongensoverhemd
+1|Gratis overhemd naaipatroon jongen als PDF, westernoverhemd met pas en kraagstaander, kindermaten US 2 tot 18, SC1071
+2|**Model** Jongensoverhemd met lange mouwen, westernpas, kraag met staander en borstzak
+3|**Stof** Katoenflanel, chambray, popeline, oxford, keper
+4|Met dit gratis overhemd naaipatroon maak je een echt overhemd, net als dat van grote mensen: een puntige westernpas op de rug, een klassieke kraag met staander, een knoopsluiting, een borstzak en manchetten met knoop. Naai het van geruite flanel voor koele dagen, van chambray voor school of van strakke popeline voor de familiefoto, in kindermaten US 2 tot 18.
+5|**1 cm naadtoeslag** inbegrepen · 0,7 cm bij kraag, staander en manchetten · geen figuurnaden, geen voering
+6|Details van het westernoverhemd voor jongens
+7|De rug zit tussen twee passen die middenachter in een punt uitlopen, dus alle schoudernaden zijn van binnen netjes. De knoopsluiting is aan de voorpanden geknipt: links een zichtbare strook van 3 cm met knoopsgaten, rechts een omgevouwen knoopbeleg. De lange ingezette mouwen hebben een overhemdsplit, twee plooien en een rechte manchet met één knoop, en de losse pasvorm laat ruimte om te spelen en voor een T-shirt eronder.
+8|Gratis overhemd naaipatroon jongen vooraanzicht, groen met marineblauw geruit flanellen overhemd met kraagstaander en borstzak
+9|Technische tekening overhemd naaipatroon jongen, voor met kraag op staander, knoopsluiting, borstzak en manchetten
+10|**Vooraanzicht.** Een klassieke kraag met staander, een zichtbare knoopsluiting, een borstzak en lange mouwen met manchetten.
+11|Gratis overhemd naaipatroon jongen achteraanzicht, puntige westernpas en manchetten met knoop
+12|Technische tekening jongensoverhemd, achter met puntige westernpas, mouwsplitten en manchetten
+13|**Achteraanzicht.** De dubbele westernpas loopt middenachter in een punt uit; daaronder is de rug één glad deel.
+14|Voor is de dubbele lijn in het midden de zichtbare knoopsluiting, het vakje linksboven de opgestikte zak, en de kraag zit op een aparte staander met één knoop. De smalle stroken bij de polsen zijn de manchetten.
+15|Achter is de gebogen lijn met de V in het midden de naad van de westernpas, en de kleine puntige vormen boven de manchetten zijn de mouwsplitten.
+16|Klassieke puntkraag op staander, één knoop
+17|Aangeknipte knoopsluiting met knopen en knoopsgaten
+18|Puntige westernpas op de rug, dubbel geknipt
+19|Eén opgestikte borstzak met schuine onderhoeken
+20|Lange ingezette mouwen met overhemdsplit en twee plooien
+21|Rechte manchetten met elk één knoop, rechte zoom
+22|Dit is een gemiddeld project. Niets is op zichzelf moeilijk, maar de pas, de kraagstaander en de mouwsplitten belonen rustig, zorgvuldig naaien en goed strijken. Elke stap staat hieronder uitgelegd en is in de handleiding getekend.
+23|Meet de borst en lengte van het kind en vergelijk ze met de tabel; kies op de borst en neem tussen twee maten de grootste. Weet je niet hoe je meet? Zie [lichaamsmaten opnemen](t:mes) en [de juiste maat kiezen](t:size).
+24|Kindermaten US 2 tot 18 (12 maten), voor een lengte van 91 tot 178 cm. Kies op de borst; tussen twee maten de grootste, want kinderen groeien snel.
+25|De borst is de volledige omtrek van het overhemd. De ruglengte loopt middenachter van kraagnaad tot zoom; de mouwlengte is zonder manchet.
+26|Maat 10 heeft 0,4 m vlieseline nodig. Reken bij ruiten, strepen en prints met richting 15 tot 20 % extra, zodat het motief op voorpanden, zak en pas aansluit.
+27|**Lengte.** Voeg aan de rug en beide voorpanden tussen armsgat en zoom evenveel toe of haal evenveel weg, en aan de mouw tussen elleboog en onderrand. Uitgebreide uitleg: [een naaipatroon verlengen of inkorten](t:long).
+28|**Op de groei.** Neem tussen twee maten de grootste en rol de mouwen de eerste maanden op.
+29|**Slank kind.** Kies de maat op de borst en maak lijf en mouwen zo nodig langer, in plaats van een maat groter te nemen.
+30|**Hoofdstof:** 0,9 tot 1,9 m katoenflanel, chambray, popeline of keper
+31|**Vlieseline:** 0,4 tot 0,6 m lichte strijkvlieseline voor overhemden
+32|**Knopen:** 6 tot 9 overhemdknopen van 7 mm, plus 2 kleine voor de mouwsplitten (optioneel)
+33|Bijpassend garen; eventueel siergaren
+34|**1 Achterpand**: 1× (enkele laag)
+35|**2 Mouw**: 2× (in spiegelbeeld)
+36|**3 Manchet**: 4× + vlieseline
+37|**4 Kraagstaander**: 2× + vlieseline
+38|**5 Kraagstaander**: alleen vlieseline, 1×
+39|**6 Kraag**: 2× + vlieseline
+40|**7 Kraag**: alleen vlieseline, 1×
+41|**8 Voorpand rechts**: 1×
+42|**9 Voorpand links**: 1×
+43|**10 Pas**: 2×
+44|**11 Borstzak**: 1×
+45|**12 Splitbies boven**: 2× + vlieseline
+46|**13 Splitbies onder**: 2×
+47|Stof kiezen voor een jongensoverhemd
+48|Kies een lichte tot middelzware geweven stof die goed strijkt en een vouw houdt: geruwde katoenflanel voor een knusse westernlook, chambray of katoen met denimlook voor school, popeline of oxford voor bijzondere dagen, of katoenen keper voor een steviger overhemd. Linnen-katoen is heerlijk voor het voorjaar.
+49|Vermijd bij een eerste overhemd rekbare en heel dikke of gladde stoffen. Meer hulp: [stof kiezen](t:fabric) en [strijkvlieseline gebruiken](t:fuse).
+50|Knip in enkele laag
+51|Rug, pas, kraag en staander zijn heel getekend: knip ze plat, goede kant boven.
+52|Scherp strijken geeft knoopsluiting, kraag en manchetten een professionele look.
+53|Ruiten laten aansluiten
+54|Leg de ruiten bij voorpanden, zak en paspunt gelijk.
+55|Naadtoeslag 1 cm bij het lijf, 0,7 cm bij kraag, staander en manchetten, 2 cm zoom. Strijk elke naad voordat je er een andere naad overheen naait.
+56|**Voorbereiden.** Strijk vlieseline op kraag, staander, manchetten en bovenste splitbiezen en neem alle merktekens over.
+57|**Knoopsluiting.** Vouw en stik links de zichtbare strook met knoopsgaten en rechts het knoopbeleg.
+58|**Borstzak.** Zoom de bovenkant, strijk de randen om en stik de zak op het linkervoorpand.
+59|**Westernpas.** Leg de rug tussen de twee passen, stik en verbind de voorpanden met de burritomethode voor nette naden.
+60|**Kraag en staander.** Naai en keer de kraag, leg hem tussen de staander en naai de staander aan de hals.
+61|**Mouwsplitten.** Knip de splitten in en werk ze af met de onderste bies en de puntige bovenste bies.
+62|**Mouwen inzetten.** Naai de mouwen plat in de armsgaten met de merktekens op elkaar.
+63|**Zij- en mouwnaden.** Naai elke mouw- en zijnaad in één keer.
+64|**Plooien en manchetten.** Vouw de twee plooien, maak de manchetten en zet ze aan de mouwen.
+65|**Zoom.** Naai een dubbele zoom van 1 cm.
+66|**Knopen.** Maak de knoopsgaten in de linkerstrook, de kraagstaander en de manchetten en naai de knopen aan.
+67|De complete handleiding van het westernoverhemd om te printen: geïllustreerde stappen voor de knoopsluiting, de pas, de kraag op staander, de mouwsplitten en de manchetten, met maattabellen en stofverbruik.
+68|Illustraties bij elke stap, van de knoopsluiting tot de knoopsgaten
+70|**Gedraaide knoopsluiting.** Strijk elke vouw voordat je stikt en stik aan beide kanten vanaf hetzelfde uiteinde.
+71|**Ronde kraagpunten.** Knip de hoeken dicht bij het stiksel terug en duw ze voorzichtig naar buiten met een hoekjesvormer.
+72|**Paspunt niet in het midden.** Leg de middenachterlijn van de pas op die van de rug voordat je speldt.
+73|**Twee rechtermouwen.** Leg de mouwen in spiegelbeeld neer voordat je de splitten knipt.
+74|Zo combineer je een jongensoverhemd
+75|**Elke dag:** van groen met marineblauwe geruite flanel met een donkere broek en leren laarsjes, zoals op de foto’s.
+76|**In laagjes:** op koelere dagen open over een effen T-shirt met jeans.
+77|**Bijpassend:** draag er ons [bomberjack voor kinderen](p:kids-bomber-jacket-sewing-pattern) overheen, of naai voor een zusje de [meisjessweater](p:girls-sweatshirt-sewing-pattern).
+78|Was de stof voor zoals je het overhemd later wast. Was het dichtgeknoopt binnenstebuiten en strijk het licht vochtig: eerst de kraag, dan manchetten, knoopsluiting, pas, mouwen en lijf.
+79|Ja: 1 cm bij lijf, mouwen en pas, en 0,7 cm bij kraag, staander en manchetten. De zoomtoeslag is 2 cm.
+80|Kindermaten US 2 tot 18 (12 maten), voor een lengte van 91 tot 178 cm.
+81|Het is een gemiddeld project: de dubbele pas, de kraag op staander en de mouwsplitten vragen zorg. Met wat ervaring lukt het als je de stappen rustig volgt.
+82|Kan ik het voor een meisje maken?
+83|Ja. Het overhemd valt los en past elk kind; kies de maat op lengte en borst.
+84|Welke stof werkt het best?
+85|Lichte tot middelzware geweven stoffen die goed strijken: katoenflanel, chambray, popeline, oxford of keper. Vermijd rekbare stoffen.

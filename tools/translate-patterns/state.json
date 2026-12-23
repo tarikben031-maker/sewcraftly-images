@@ -1150,5 +1150,77 @@
 "slug": "uitlopende-jas-zonder-kraag-naaipatroon",
 "date": "2027-01-21T19:33:00"
 }
+},
+"girls-sweatshirt-sewing-pattern": {
+"en": 4227,
+"fr": {
+"id": 0,
+"slug": "patron-sweat-fille",
+"date": "2027-01-22T10:32:00"
+},
+"de": {
+"id": 0,
+"slug": "maedchen-sweatshirt-schnittmuster",
+"date": "2027-01-22T14:54:00"
+},
+"nl": {
+"id": 0,
+"slug": "sweater-meisje-naaipatroon",
+"date": "2027-01-22T18:20:00"
+}
+},
+"pencil-skirt-sewing-pattern": {
+"en": 4235,
+"fr": {
+"id": 0,
+"slug": "patron-jupe-crayon",
+"date": "2027-01-23T10:31:00"
+},
+"de": {
+"id": 0,
+"slug": "bleistiftrock-schnittmuster",
+"date": "2027-01-23T14:26:00"
+},
+"nl": {
+"id": 0,
+"slug": "kokerrok-naaipatroon",
+"date": "2027-01-23T17:49:00"
+}
+},
+"boys-shirt-sewing-pattern": {
+"en": 4256,
+"fr": {
+"id": 0,
+"slug": "patron-chemise-garcon",
+"date": "2027-01-24T09:24:00"
+},
+"de": {
+"id": 0,
+"slug": "hemd-jungen-schnittmuster",
+"date": "2027-01-24T15:11:00"
+},
+"nl": {
+"id": 0,
+"slug": "overhemd-jongen-naaipatroon",
+"date": "2027-01-24T19:36:00"
+}
+},
+"raglan-sweatshirt-sewing-pattern": {
+"en": 4265,
+"fr": {
+"id": 0,
+"slug": "patron-sweat-raglan-enfant",
+"date": "2027-01-25T09:22:00"
+},
+"de": {
+"id": 0,
+"slug": "raglan-sweatshirt-kinder-schnittmuster",
+"date": "2027-01-25T14:10:00"
+},
+"nl": {
+"id": 0,
+"slug": "raglan-sweater-kind-naaipatroon",
+"date": "2027-01-25T18:27:00"
+}
 }
 }
