@@ -138,6 +138,8 @@ vf = F('Poppins-Bold.ttf', 25)
 lab = 'SKILL LEVEL'
 lw = d.textlength(lab, font=lf) + 40
 vw = d.textlength(LEVEL, font=vf) + 3 * 25 + 44
+if tx + lw + vw > card[0] - 10 and y + Hh > card[1] and y < card[3]:  # long level text: badge goes under the sketch card
+    y = card[3] + 20
 shm = Image.new('L', (W, H), 0)
 ImageDraw.Draw(shm).rounded_rectangle((tx, y, tx + lw + vw, y + Hh), Hh // 2, fill=60)
 shm = shm.filter(ImageFilter.GaussianBlur(10))
