@@ -1,0 +1,71 @@
+t|Patrón de vestido con escote corazón
+la|el vestido con escote corazón
+desc|Patrón de vestido con escote corazón gratis: vestido a la rodilla de manga larga con cuerpo entallado y falda con mucho vuelo. PDF, tallas 36 a 56.
+kw|patrón vestido escote corazón,patrón vestido mujer fiesta,patrón vestido manga larga
+cov|Vestido con|escote corazón
+sub|Manga larga y falda con vuelo
+1|Patrón gratis de vestido con escote corazón en PDF, vestido a la rodilla de manga larga con falda de vuelo, tallas XXS a 4XL, SC1066
+2|**Prenda** Vestido entallado a la rodilla con escote corazón, manga larga y falda con mucho vuelo
+3|**Tela** Crepé, challis de viscosa, popelina de algodón, crepé de lana ligero, terciopelo de algodón
+4|Este patrón gratis de vestido con escote corazón te da un vestido entallado a la rodilla con un bonito escote corazón, mangas largas y finas y una falda con mucho vuelo. Es un vestido de fiesta atemporal: cóselo en terciopelo para las fiestas de invierno, en crepé para bodas o en algodón estampado para diario.
+5|**Margen de costura de 1 cm** incluido · dobladillo de 2 cm · cremalleras invisibles en la nuca y en el lateral izquierdo · vista del escote con entretela · sin forro
+7|El cuerpo toma forma con pinzas cortas de pecho y pinzas de cintura delante, y con pinzas de hombro y cintura detrás. El escote baja en una curva corazón suave con una pequeña V en el centro. Una costura en la cintura natural une el cuerpo a una falda con vuelo hasta la rodilla, y el vestido cierra con dos cremalleras invisibles: una corta en la nuca y otra en el lateral izquierdo.
+8|Patrón gratis de vestido con escote corazón, vista delantera de un vestido de terciopelo negro de manga larga con falda de vuelo
+9|Dibujo técnico del patrón de vestido con escote corazón, delantero con pinzas y costura en la cintura
+10|**Vista delantera.** Escote corazón con una pequeña V central, pinzas de pecho y cintura, mangas largas y finas, costura en la cintura natural y falda con mucho vuelo.
+11|Patrón gratis de vestido con escote corazón, vista trasera con pinzas, costura en la cintura y cremallera invisible
+12|Dibujo técnico del vestido con escote corazón, espalda con pinzas, costura central y cremallera en la nuca
+13|**Vista trasera.** Costura central con cremallera invisible corta en la nuca, pinzas de hombro y cintura, costura en la cintura y falda con vuelo.
+14|Delante, la línea curva con la V en medio es el escote corazón, rematado con una vista. Las líneas cortas bajo el pecho y sobre la cintura son las pinzas, y la horizontal es la costura de la cintura.
+15|Detrás, la línea vertical de arriba es la costura central con la cremallera (la marca corta indica dónde acaba). Las pinzas dan forma a hombros y cintura, y la falda lleva costura central.
+16|Escote corazón con una pequeña V en el centro
+18|Mangas largas y finas montadas
+19|Costura en la cintura natural
+20|Falda con mucho vuelo hasta la rodilla
+21|Cremalleras invisibles en la nuca y en el lateral izquierdo
+22|Escote rematado con vista y entretela, sin forro
+23|Los dos pasos que hay que hacer despacio son el escote corazón, con su V y sus esquinas, y las dos cremalleras invisibles. Los dos se enseñan con imágenes, y una prueba rápida del cuerpo en tela barata es la forma más fácil de comprobar pecho y cintura.
+24|Elige la talla por el pecho y pasa a la otra talla en la cintura por los laterales si hace falta. El cuerpo es ceñido (unos 5–6 cm de holgura en el pecho) y está trazado para tejido plano. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+25|Contornos completos medidos en el patrón, sin márgenes de costura. El largo se mide delante, del hombro al bajo, para una estatura de 168 cm.
+26|Estimado colocando todas las piezas de cada talla sin doblez, más un 8 %. Con estampados de una dirección y telas con pelo como el terciopelo, añade unos 0,4 m.
+27|**Largo.** Alarga o acorta la falda por la línea marcada o por el bajo, algo fácil en una falda con vuelo. Guía completa: [cómo alargar o acortar un patrón](t:long).
+28|**Pecho y cintura.** Elige por el pecho y pasa a otra talla en la cintura por los laterales; la falda sigue la cintura del cuerpo.
+29|**Escote.** Comprueba la curva corazón en una prueba del cuerpo: sube un poco la V si quieres más cobertura.
+30|**Tela principal:** 1,9 a 2,6 m de 150 cm de ancho (2,6 a 3,2 m de 115 cm)
+31|**Entretela:** 0,4 m de termoadhesiva ligera para las vistas
+32|**Mercería:** una cremallera invisible de 20 cm para la nuca y otra de 35–40 cm para el lateral
+41|Un vestido con escote corazón queda mejor en un tejido plano ligero o medio con algo de caída: crepé, challis de viscosa, batista o popelina de algodón, lino con viscosa, crepé satén o crepé de lana ligero. Para el invierno, un terciopelo de algodón suave como el de las fotos es precioso; corta todas las piezas con el pelo en el mismo sentido. Un tejido con 2–3 % de elastano da comodidad en el cuerpo y las mangas.
+42|Evita las telas gruesas, rígidas o muy elásticas. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo coser una cremallera](t:zip).
+43|Haz una prueba del cuerpo
+44|El cuerpo es ceñido: una prueba rápida comprueba pecho, cintura y escote.
+45|Haz un pespunte de sujeción en el escote
+46|Hazlo en la curva corazón y la V nada más cortar para que no se estiren.
+47|Marca las pinzas
+48|Pasa todas las puntas de pinza y los piquetes antes de quitar el papel.
+49|**Prepara las piezas.** Pega la entretela a las vistas, pasa las marcas y haz un pespunte de sujeción en el escote.
+50|**Pinzas delanteras.** Cose las pinzas de pecho y cintura y plánchalas.
+51|**Pinzas traseras.** Cose las pinzas de hombro y cintura en las dos espaldas.
+52|**Cremallera invisible de la nuca.** Cose la cremallera corta y cierra el centro de la espalda por debajo.
+53|**Hombros.** Une el delantero y la espalda por los hombros.
+54|**Vista del escote.** Une las vistas, cóselas al escote, gira en la V y las esquinas, corta piquetes, pespuntea por dentro y vuelve.
+55|**Laterales del cuerpo.** Cose el lateral derecho, y el izquierdo por debajo de la abertura de la cremallera.
+56|**Mangas.** Embebe las copas, monta las mangas y ciérralas.
+57|**Centro trasero de la falda.** Une las dos piezas traseras.
+58|**Laterales de la falda.** Cóselos dejando la abertura de la cremallera en el izquierdo.
+59|**Costura de la cintura.** Une el cuerpo y la falda haciendo coincidir los laterales y los centros.
+60|**Cremallera invisible lateral.** Cósela en el lateral izquierdo, a través de la costura de la cintura.
+61|**Bajo y planchado final.** Deja colgar la falda, iguala y cose el bajo, haz el de las mangas y plancha.
+63|Dibujos ilustrados de cada paso, de las pinzas al bajo
+65|**Un escote que se abre.** Haz el pespunte de sujeción nada más cortar, corta el piquete justo en la V y pespuntea la vista por dentro hasta donde llegues.
+66|**Pinzas con bulto en la punta.** Sal del doblez en línea recta y anuda los hilos en vez de rematar hacia atrás.
+67|**La cintura no coincide en la cremallera.** Marca la costura de la cintura en los dos lados de la cinta antes de coserla.
+68|**Un bajo desigual.** Una falda con vuelo tiene partes al bies: deja colgar el vestido una noche antes de igualar el bajo.
+70|**Fiestas de invierno:** en terciopelo negro o verde oscuro con medias finas y tacones de punta, como en las fotos.
+71|**Bodas y primavera:** en viscosa de flores o crepé con tacón ancho y un bolso de mano pequeño. Para una versión más larga, prueba nuestro [patrón de vestido regencia](p:regency-dress-sewing-pattern).
+72|**A diario:** en popelina de algodón con botines y una chaqueta corta.
+73|Lava antes la tela como vayas a lavar el vestido. Lavado suave del revés con las cremalleras cerradas, cuélgalo para secar y plancha por el revés con un paño, con un cojín de sastre en las pinzas de pecho. El terciopelo, mejor con vapor que con plancha.
+74|Sí: 1 cm en todas las costuras y 2 cm de dobladillo en la falda y las mangas.
+75|No. El escote se remata con una vista con entretela. En una tela ligera, lleva una combinación debajo.
+76|La cremallera corta de la nuca permite pasar la cabeza por el escote ajustado, y la lateral abre la cintura.
+77|Está trazado para tejido plano. Uno con 2–3 % de elastano va bien, pero evita los puntos: el vestido quedaría grande.
+78|Termina a la altura de la rodilla con 168 cm de estatura, entre 97 y 104 cm del hombro al bajo.

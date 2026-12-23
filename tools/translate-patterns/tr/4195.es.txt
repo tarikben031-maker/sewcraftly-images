@@ -1,0 +1,71 @@
+t|Patrón de vestido sirena
+la|el vestido sirena
+desc|Patrón de vestido sirena gratis: vestido largo de fiesta con escote de pico, corte princesa y bajo con vuelo, sin mangas ni forro. PDF, 36 a 56.
+kw|patrón vestido sirena,patrón vestido corte sirena,patrón vestido largo fiesta
+cov|Vestido sirena|largo
+sub|Escote de pico y corte princesa
+1|Patrón gratis de vestido sirena en PDF, vestido largo hasta el suelo con escote de pico y corte princesa, tallas XXS a 4XL, SC1065
+2|**Prenda** Vestido largo sin mangas con escote de pico, corte princesa y bajo sirena
+3|**Tela** Crepé, sarga o challis de viscosa, crepé satén, crepé de lana ligero
+4|Este patrón gratis de vestido sirena te da un elegante vestido hasta el suelo con un favorecedor escote de pico y largas líneas princesa que bajan de la sisa al bajo. La falda abraza la cadera y se abre en un vuelo suave, perfecta para bodas, noches especiales y fiestas.
+5|**Margen de costura de 1 cm** incluido · dobladillo de 2 cm · cremallera invisible en el centro de la espalda · vistas de escote y sisas con entretela · sin forro
+7|El cuerpo es sin mangas, con hombros anchos y una V profunda delante. Una costura en la cintura lo une a ocho paños de falda que siguen las líneas princesa, así el vestido acompaña el cuerpo hasta la rodilla antes de abrirse. El escote y las sisas se rematan con vistas con entretela, lo que mantiene el vestido ligero y sencillo: sin forro y sin pinzas.
+8|Patrón gratis de vestido sirena, vista delantera de un vestido largo de noche verde esmeralda con escote de pico
+9|Dibujo técnico del patrón de vestido sirena, delantero con escote de pico, costura en la cintura y corte princesa
+10|**Vista delantera.** Escote de pico profundo, hombros anchos sin mangas, corte princesa, costura en la cintura y paños de falda que se abren en un bajo sirena.
+11|Patrón gratis de vestido sirena, vista trasera con corte princesa, costura en la cintura y cremallera central
+12|Dibujo técnico del vestido sirena, espalda con corte princesa y cremallera invisible en el centro
+13|**Vista trasera.** Escote alto, corte princesa, costura en la cintura y cremallera invisible en el centro.
+14|Delante, las líneas curvas de las sisas son las costuras princesa del cuerpo; llegan a la costura horizontal de la cintura y siguen por la falda como costuras de los paños. La V es un escote de pico de verdad, rematado con una vista.
+15|Detrás, la línea vertical del medio es la costura central con la cremallera invisible, que acaba un poco por debajo de la cintura (la marca corta). Los paños ajustan en la cadera y se abren hacia el bajo.
+16|Cuerpo sin mangas con escote de pico profundo
+17|Costuras princesa desde la sisa, delante y detrás, para ceñir
+18|Costura en la cintura con ocho paños que siguen las líneas princesa
+19|Falda sirena: ajustada en la cadera y abierta desde la rodilla hasta un bajo amplio
+20|Costura central con cremallera invisible
+21|Escote y sisas rematados con vistas con entretela, sin forro
+22|Largo hasta el suelo, trazado para una estatura de 168 cm
+23|Los dos pasos que hay que hacer despacio son la cremallera invisible y la punta de la V en la vista. Los dos se enseñan con imágenes, y una prueba rápida del cuerpo en tela barata es la forma más fácil de comprobar el ajuste y la profundidad del escote.
+24|Elige la talla por el pecho y pasa a la otra talla en cintura y cadera por los laterales si hace falta. El vestido es ceñido y está trazado para tejidos planos sin elasticidad. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+25|Contornos completos medidos en el patrón, sin márgenes de costura. El vestido llega al suelo con una estatura de 168 cm.
+26|Estimado colocando todas las piezas de cada talla, más un 8 %. Los estampados con dirección y las telas con pelo necesitan más: todas las piezas deben ir en el mismo sentido.
+27|**Largo.** Corta los ocho paños unos 30 cm por debajo de la cintura, por encima del vuelo, y separa o superpón lo mismo en todos; no cambies el largo solo por el bajo, o el vuelo se desplaza. Guía completa: [cómo alargar o acortar un patrón](t:long).
+28|**Pecho y cadera.** Elige por el pecho y pasa a otra talla en cintura y cadera por las costuras princesa y los laterales.
+29|**Profundidad del escote.** Comprueba la V en una prueba del cuerpo: súbela un poco en la punta si prefieres más cobertura.
+30|**Tela principal:** 3,5 m de 150 cm de ancho (3,9 a 4,6 m de 115 cm)
+31|**Entretela:** 0,4 m de termoadhesiva ligera para las vistas
+32|**Mercería:** una cremallera invisible de unos 55 cm
+37|**5 Centro de la espalda** y **6 Costado de la espalda**: cortar 2 de cada uno
+38|**7 Centro trasero de la falda** y **8 Costado trasero de la falda**: cortar 2 de cada uno
+39|**9 a 12 Vistas**: escote delantero y trasero, sisa delantera y trasera, + entretela
+41|Un vestido sirena necesita un tejido plano ligero o medio con caída suave, para que el vuelo caiga cerca de las piernas y se mueva al andar: crepé, sarga o challis de viscosa, crepé satén o crepé de lana ligero. El patrón está trazado para telas sin elasticidad.
+42|Evita las telas rígidas como la vaquera, la loneta o el tafetán: el vuelo se separaría del cuerpo. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo coser una cremallera](t:zip).
+43|Haz una prueba del cuerpo
+44|El cuerpo es ceñido: una prueba rápida en tela barata comprueba pecho, cintura y profundidad de la V.
+45|Marca cada paño
+46|Los ocho paños de la falda se parecen: ponles nombre y marca los piquetes al cortar.
+48|Haz un pespunte de sujeción en el escote nada más cortar para que los bordes al bies no se estiren.
+49|**Entretela en las vistas.** Pega la entretela a las vistas de escote y sisas y haz un pespunte de sujeción en el escote.
+50|**Costuras princesa delanteras.** Une el centro y los costados delanteros del cuerpo.
+51|**Paños delanteros de la falda.** Cose los paños delanteros entre sí.
+52|**Paños traseros de la falda.** Cose los paños traseros entre sí.
+53|**Costuras de la cintura.** Une el cuerpo y la falda por delante y por detrás haciendo coincidir las costuras de los paños.
+54|**Cremallera y centro de la espalda.** Cose la cremallera invisible y cierra el centro por debajo.
+55|**Hombros.** Cose los hombros del vestido y de las vistas.
+56|**Vista del escote.** Coloca la vista, corta el piquete en la punta de la V, pespuntea por dentro y vuélvela.
+57|**Vistas de las sisas.** Remata las sisas con sus vistas.
+58|**Laterales.** Cierra los laterales de la sisa al bajo.
+59|**Bajo y acabado.** Deja colgar el vestido un día, iguala el bajo, dóblalo 2 cm y dale un último planchado.
+61|Dibujos ilustrados de cada paso, de las costuras princesa al bajo
+63|**Un escote que se abre.** Haz el pespunte de sujeción nada más cortar y pespuntea la vista por dentro lo más cerca posible de la punta.
+64|**Costuras de los paños que no coinciden en la cintura.** Sujeta primero las costuras de los paños con las princesa del cuerpo, y luego el resto.
+65|**Una cremallera con ondas.** Usa un prensatelas para cremallera invisible y no estires los bordes al bies; unas tiras de entretela en el margen ayudan.
+66|**Un bajo desigual.** El vuelo va al bies en algunas partes: deja colgar el vestido una noche antes de igualar y coser el bajo.
+68|**Noche y bodas:** en crepé esmeralda o burdeos con joyas doradas y sandalias de tacón, como en las fotos.
+69|**Fiestas de verano:** en challis de viscosa estampado con sandalias planas. Para un vestido largo más ligero, prueba nuestro [patrón de vestido largo de tirantes](p:spaghetti-strap-dress-sewing-pattern).
+70|**Otra idea para la noche:** nuestro [patrón de vestido largo halter](p:halter-neck-maxi-dress-sewing-pattern).
+71|Lava antes la tela como vayas a lavar el vestido. Al crepé y la viscosa les va mejor el lavado a mano o un programa suave en frío, con la cremallera cerrada y del revés, y secar colgados; plancha por el revés con un paño.
+72|No. El escote y las sisas se rematan con vistas con entretela. En una tela ligera, lleva una combinación debajo.
+73|Llega al suelo con una estatura de 168 cm. Ajusta el largo en los paños por encima del vuelo, no por el bajo.
+74|Está trazado para tejidos planos sin elasticidad. Un crepé con algo de elasticidad sirve, pero quizá quieras meter un poco los laterales.
+75|Sí, para principiantes con práctica: las costuras son largas y sencillas. Tómate tu tiempo con la cremallera y la punta de la V.

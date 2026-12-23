@@ -1,0 +1,84 @@
+t|Patrón de gabardina para mujer
+la|la gabardina
+desc|Patrón de gabardina para mujer gratis: trench clásico forrado con solapas, canesús de tormenta, bolsillos con tapa y cinturón. PDF, tallas 36 a 56.
+kw|patrón gabardina mujer,patrón gabardina mujer pdf,patrón trench mujer
+cov|Gabardina|para mujer
+sub|Trench clásico con forro
+1|Patrón gratis de gabardina para mujer en PDF con solapas, canesús de tormenta y cinturón, tallas XXS a 4XL, SC1062
+2|**Prenda** Gabardina de una fila con forro completo y cinturón, con solapas y canesús de tormenta
+3|**Tela** Gabardina de algodón, sarga o dril de algodón, gabardina de lana, tela repelente al agua
+4|**Piezas** 29 (principales, forro y piezas pequeñas)
+5|Este patrón gratis de gabardina te da un trench clásico de mujer de una fila: solapas, canesú de tormenta delante y detrás, bolsillos con tapa en diagonal, hombreras y trabillas en las mangas y un cinturón largo. Lleva forro completo, acaba justo encima de la rodilla y viene en tallas XXS a 4XL.
+6|**Margen de costura de 1 cm** incluido · dobladillos de 4 cm · forro completo · seis botones delante · bolsillos de doble ribete con tapa · cinturón
+8|Es el abrigo atemporal al que recurres entre estaciones. Las costuras princesa delante y detrás lo acercan al cuerpo sin pinzas, las mangas de dos piezas dan una línea de sastrería, y el forro se cose a máquina, así el interior queda tan pulido como el exterior. Lleva el cinturón atado en la cintura, o déjalo colgar de las trabillas para un look relajado.
+9|Patrón gratis de gabardina para mujer, vista delantera de un trench azul marino con cinturón, solapas y canesú de tormenta
+10|Dibujo técnico del patrón de gabardina, delantero con seis botones, canesú de tormenta y bolsillos con tapa
+11|**Vista delantera.** Cuello y solapas, seis botones, canesú de tormenta en el delantero derecho, bolsillos con tapa en diagonal y cinturón en las trabillas laterales.
+12|Patrón gratis de gabardina para mujer, vista trasera con canesú de tormenta, corte princesa y cinturón
+13|Dibujo técnico de la gabardina, espalda con canesú de tormenta, corte princesa y cinturón
+14|**Vista trasera.** Canesú de tormenta bajo el cuello, corte princesa y costura central, hombreras y el cinturón a la altura de la cintura.
+15|Delante, las líneas curvas del hombro al bajo son las costuras princesa; el rectángulo pequeño del hombro derecho es el canesú de tormenta, y las formas en diagonal de la cadera son los bolsillos con sus tapas. Los seis puntos del centro son los botones.
+16|Detrás, la pieza ancha bajo el cuello es el canesú de tormenta. Las líneas de debajo son las costuras princesa y la central, y el cinturón cruza la espalda en la cintura.
+17|Delantero de una fila con seis botones, cuello y solapas
+18|Corte princesa delante y detrás, costura central detrás
+19|Canesú de tormenta en el delantero derecho y en la espalda
+20|Dos bolsillos de doble ribete en diagonal con tapa
+21|Hombreras, trabillas de manga con hebilla, mangas de dos piezas
+22|Cinturón largo que pasa por dos trabillas
+23|Forro completo con pliegue de holgura en el centro de la espalda, trazado para hombreras de 1 cm
+24|Lo que más cuidado pide son los bolsillos de doble ribete y la unión del cuello y las solapas con el forro. Los dos se enseñan con imágenes en el tutorial: léelos una vez antes de empezar y plancha cada costura sobre la marcha.
+25|Elige la talla por pecho, cintura y cadera. La gabardina lleva holgura para un jersey o un blazer debajo; entre dos tallas, elige por el pecho y amplía en la cadera. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+26|Medido en la prenda terminada, sin márgenes de costura. Pecho, cintura, cadera baja y ancho del bajo son contornos completos; el largo se mide en el centro de la espalda, del escote al bajo.
+27|Estimado colocando todas las piezas de la talla mayor de cada grupo, más un 8 %. El cinturón se corta en una pieza de unos 2,3 m: si tu tela es más corta, córtalo en dos y únelo en el centro de la espalda. Añade unos 0,4 m con telas con pelo o estampados de una dirección.
+28|**Largo.** El largo de la espalda es de unos 88 cm. Para alargar o acortar, corta en recto las piezas del cuerpo y del forro entre los piquetes de cintura y cadera y añade o quita lo mismo en todas. Guía completa: [cómo alargar o acortar un patrón](t:long).
+29|**Por capas.** La gabardina ya tiene espacio para un jersey o un blazer. Con un punto muy grueso debajo, sube una talla en el pecho.
+30|**Mangas.** Alarga o acorta la manga superior, la inferior y su forro lo mismo, a media distancia entre el codo y el bajo.
+31|**Tela principal:** 2,9 a 3,6 m de 150 cm de ancho (3,9 a 4,6 m de 115 cm)
+32|**Forro:** 2,0 a 2,4 m de 140–150 cm de ancho
+33|**Entretela:** 3,6 a 4,5 m de termoadhesiva ligera tejida
+34|**Mercería:** 9 botones de 15 mm (6 delante, 1 en el canesú, 2 en las hombreras), 2 hebillas para tira de 4 cm, 1 par de hombreras de 1 cm
+35|Hilo a juego, hilo de pespunte (opcional), tiza y un paño de plancha
+36|**Cuerpo:** centro delantero, costado delantero, centro de la espalda y costado de la espalda (cortar 2 de cada uno)
+37|**Cuello y vistas:** cuello superior e inferior, vista del escote delantero y de la espalda
+38|**Bolsillos:** tapa (4), ribete (4), fondo interior y exterior
+39|**Canesús de tormenta:** delantero derecho y espalda, cada uno con forro y vista
+40|**Tiras y cinturón:** hombrera (4), trabilla de manga (4), cinturón, trabillas
+41|**Mangas:** manga superior e inferior
+42|**Forro:** delantero, centro de la espalda, costado de la espalda, manga superior e inferior
+43|29 piezas en total, ninguna al doblez
+45|Una gabardina necesita un tejido plano de peso medio con cuerpo, para que las solapas, los canesús y los bolsillos mantengan la forma: la gabardina de algodón es la clásica, y también van bien la sarga o el dril de algodón, la gabardina de lana o una tela de algodón y poliéster repelente al agua. Para el forro elige sarga o satén de viscosa, cupro o forro de poliéster: se desliza bien sobre las mangas.
+46|Evita las telas blandas, con mucha caída o elásticas: el cuello y los bolsillos necesitan una tela que se planche nítida. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo usar la entretela termoadhesiva](t:fuse).
+47|Plancha mientras coses
+48|Plancha cada costura nada más coserla, primero en plano y luego abierta, con un paño por el derecho.
+49|Márcalo todo
+50|Pasa los rectángulos de los bolsillos, los ojales, la posición de tiras y trabillas y la línea de quiebre de la solapa antes de coser.
+52|Cose un retal con la entretela pegada y comprueba el largo de puntada, el pespunte y un ojal.
+53|Margen de costura de 1 cm salvo que se indique otra cosa (tapas y ribetes 0,7 cm, fondos de bolsillo 1,5 cm). Plancha cada costura antes de cruzarla con otra.
+54|**Prepara y pon entretela.** Pega la entretela en las piezas que la llevan y pasa todas las marcas.
+55|**Tiras, cinturón y trabillas.** Cose, vuelve y plancha las hombreras, las trabillas de manga, el cinturón y las trabillas.
+56|**Tapas de los bolsillos.** Cose las tapas a sus vistas, recorta, vuelve y pespuntea.
+57|**Bolsillos.** Haz los dos bolsillos de doble ribete en diagonal con sus tapas y cierra los fondos.
+58|**Costuras de la espalda.** Une las costuras princesa y el centro de la espalda.
+59|**Canesús de tormenta.** Prepara el delantero y el de la espalda e hilvánalos en su sitio.
+60|**Hombros y laterales.** Cose los hombros cogiendo las hombreras, y los laterales con las trabillas.
+61|**Mangas.** Cose las mangas de dos piezas con sus trabillas, móntalas y añade las hombreras de relleno.
+62|**Forro.** Monta el forro con su pliegue central y sus mangas.
+63|**Cuello.** Prepara el cuello y colócalo con las vistas en el escote y las solapas.
+64|**Exterior y forro.** Cose el forro a las vistas y los bordes delanteros dejando una abertura para volver.
+65|**Bajo.** Haz el dobladillo de 4 cm y cose el forro a él.
+66|**Bajos de las mangas y vuelta.** Une los bajos de las mangas al forro, vuelve la gabardina del derecho y cierra la abertura.
+67|**Botones y acabado.** Haz los ojales, cose los botones y dale un último planchado.
+69|Dibujos ilustrados de cada paso, de los bolsillos a los ojales
+71|**Ribetes torcidos.** Marca el rectángulo al derecho con tiza, pon entretela por dentro y cose justo hasta las esquinas antes de cortar el triángulo.
+72|**Un forro que tira.** Conserva el pliegue del centro de la espalda y cose el bajo del forro con un pequeño pliegue, así nunca acorta la gabardina.
+73|**Solapas que giran al revés.** Pespuntea la vista por dentro por debajo de la línea de quiebre y el abrigo por encima, y plancha esa línea sobre un cojín.
+74|**Costuras abultadas en el cuello.** Rebaja los márgenes y corta piquetes donde el cuello se une a la solapa antes de volver.
+76|**Clásico de ciudad:** con cinturón sobre pantalón negro ajustado y mocasines, como en las fotos.
+77|**Fin de semana:** abierta, con el cinturón colgando de las trabillas, sobre vaqueros y zapatillas blancas. Para un abrigo más corto, mira nuestro [patrón de abrigo cruzado](p:double-breasted-coat-sewing-pattern).
+78|**Días más fríos:** cósela en gabardina de lana y llévala sobre un vestido de punto o nuestro [patrón de blazer](p:fitted-blazer-sewing-pattern).
+79|Lava antes la tela y el forro como vayas a lavar la prenda, o elige tintorería para la gabardina de lana. La de algodón se puede lavar en programa suave a 30 °C, abrochada y del revés, y secar colgada; plancha con un paño por el derecho.
+80|Sí: 1 cm en todas las costuras, 0,7 cm en tapas y ribetes, 1,5 cm en los fondos de bolsillo y 4 cm de dobladillo en el cuerpo y las mangas.
+81|Sí, lleva forro completo, montado a máquina, con un pliegue de holgura en el centro de la espalda.
+82|Acaba justo encima de la rodilla: el largo de la espalda es de unos 87 a 89 cm según la talla, para una estatura de 168 cm.
+83|Un tejido plano de peso medio con cuerpo: gabardina de algodón, sarga o dril de algodón, gabardina de lana o una tela repelente al agua. Evita las telas elásticas y con mucha caída.
+84|Es un patrón de nivel intermedio por los bolsillos ribeteados, el cuello y el forro. Con algo de práctica se puede coser siguiendo los pasos ilustrados uno a uno.

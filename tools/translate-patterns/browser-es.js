@@ -22,5 +22,5 @@ window.oneES=async id=>{
  await fetch(url,{method:'POST',body:fd});
  const V=await trs(id);
  LOG.push(`link ${id}: es=${V.es} ${V.es==es&&['fr','de','nl'].every(l=>V[l]==T[l])?'OK':'FAILED '+JSON.stringify([T,V])}`)};
-window.runES=async ids=>{ST.done=0;try{await nonce();for(const id of ids)await oneES(id)}catch(e){LOG.push('ERR '+e.message)}ST.done=1};
+window.runES=async ids=>{ST.done=0;try{window.N=await fetch('/wp-admin/admin-ajax.php?action=rest-nonce').then(r=>r.text());for(const id of ids)await oneES(id)}catch(e){LOG.push('ERR '+e.message)}ST.done=1};
 'loaded es'

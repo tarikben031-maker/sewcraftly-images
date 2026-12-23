@@ -1,0 +1,73 @@
+t|Patrón de bomber infantil
+la|la bomber infantil
+desc|Patrón de bomber infantil gratis para niño y niña: chaqueta de punto con manga ranglan, cremallera vista y canalé, sin forro. PDF, tallas US 2 a 18.
+kw|patrón bomber niño,patrón chaqueta niño,patrón sudadera niño cremallera
+cov|Bomber|infantil
+sub|Manga ranglan y cremallera vista
+1|Patrón gratis de bomber infantil en PDF con manga ranglan y cremallera vista, tallas US 2 a 18, SC1056
+2|**Prenda** Bomber infantil con cremallera en punto de sudadera, con manga ranglan y canalé
+3|**Tallas** Infantiles US 2 – 18 (unos 2 a 15 años)
+4|**Tela** French terry, felpa de sudadera, interlock de algodón o punto roma, con canalé para las tiras
+5|Este patrón gratis de bomber infantil te da una chaqueta calentita con cremallera para niña y niño, cosida en punto de sudadera. La manga ranglan le da aire deportivo y mucha libertad de movimiento, un cuello estrecho, unos puños y una cinturilla de canalé guardan el calor, y una cremallera separable recorre todo el delantero, de lo alto del cuello al borde de la cinturilla.
+6|**Margen de costura de 1 cm** incluido · sin dobladillos, el canalé remata todos los bordes · cremallera separable vista · manga ranglan · para telas de punto
+8|Es de esas chaquetas en las que los niños viven del otoño a la primavera: suave como una sudadera, pero se abre del todo, así se pone y se quita sobre cualquier prenda en un segundo. El cuerpo es recto y cae un poco ablusado sobre la cinturilla, y las mangas largas acaban en puños ajustados que no se mueven al jugar.
+9|Patrón gratis de bomber infantil, vista delantera de una chaqueta verde oliva con cremallera, manga ranglan y canalé
+10|Dibujo técnico del patrón de bomber infantil, delantero con cremallera vista, manga ranglan y canalé
+11|**Vista delantera.** Dos delanteros con cremallera vista de arriba abajo, costuras ranglan del cuello a la axila y canalé en cuello, puños y cinturilla.
+12|Patrón gratis de bomber infantil, vista trasera de una pieza con costuras ranglan y cinturilla de canalé
+13|Dibujo técnico de la bomber infantil, espalda de una pieza con costuras ranglan
+14|**Vista trasera.** La espalda se corta en una pieza, sin costura central, y la cinturilla de canalé la rodea por completo.
+15|Delante, las dos líneas diagonales del cuello a la axila son las costuras ranglan: no hay costura de hombro. La línea en zigzag del centro es la cremallera vista, con los dientes entre los dos delanteros.
+16|Detrás no hay costura en el centro: la espalda es una pieza, dibujada entera en el patrón. Las bandas del cuello, las muñecas y el bajo se cortan en punto canalé.
+17|Manga ranglan: sin costura de hombro, fácil de montar
+18|Cuello redondo rematado con tira de canalé doblada
+19|Mangas largas con puños de canalé doblados
+20|Cinturilla de canalé en la cadera, con el cuerpo suavemente ablusado
+22|Espalda de una pieza, sin costura central
+23|Sin dobladillos, sin forro y sin entretela
+24|Lo que más cuidado pide es la cremallera vista: las costuras del cuello y la cinturilla deben quedar a la misma altura en los dos delanteros. Cierra la cremallera y compruébalo antes de coser el segundo lado, y quedará recta.
+25|Mide el pecho y la estatura y elige la talla primero por el pecho. La chaqueta queda cerca del cuerpo, como una sudadera, con unos 4 a 5 cm de holgura en el pecho; para que tenga espacio al crecer o si irá sobre un jersey grueso, sube una talla. ¿No sabes cómo medir? Mira [cómo tomar las medidas](t:mes) y [cómo elegir la talla](t:size).
+26|Tallas infantiles US 2 a 18, unos 2 a 15 años. Cada talla está trazada para la estatura de la tabla: si es más alto o más bajo, ajusta el largo del cuerpo y las mangas (ver abajo).
+27|Pecho y cinturilla son contornos completos; la cinturilla de canalé estira. El largo de la espalda se mide en el centro, de la costura del cuello al borde de la cinturilla; el de la manga, del cuello al borde del puño. Cremallera = largo de la cremallera separable que hay que comprar, en cm.
+28|Punto canalé, de al menos 80 cm de ancho
+29|Estimado colocando todas las piezas de cada talla sin doblez (la espalda está dibujada entera), más un 8 %. Añade unos 0,2 m con estampados de una dirección o telas con pelo.
+30|**Largo.** Para alargar o acortar el cuerpo, corta los delanteros y la espalda a media distancia entre la axila y el borde inferior y separa o superpón lo mismo; la abertura de la cremallera cambia igual. Guía completa: [cómo alargar o acortar un patrón](t:long).
+31|**Mangas.** Alarga o acorta la manga a media altura y deja el puño como está. Si está creciendo, añade 2 a 3 cm y dobla el puño el primer invierno.
+32|**Telas gruesas.** En borreguito o punto acolchado (más de 5 mm de grosor), sube una talla para que la chaqueta cierre cómoda.
+33|**Tela principal:** 0,6 a 1,3 m de 150 cm de ancho (1,0 a 1,3 m de 115 cm)
+34|**Punto canalé:** 0,3 m, de al menos 80 cm de ancho, para el cuello, los puños y la cinturilla
+35|**Mercería:** una cremallera separable de peso medio (n.º 5), de 35 a 60 cm según la talla
+36|Hilo a juego, aguja para punto o stretch y prensatelas para cremalleras
+37|Opcional: cinta termoadhesiva para punto de 1,5 cm para los bordes de la cremallera
+45|Elige un punto de peso medio con un 20–40 % de elasticidad y buena recuperación: el French terry y la felpa son la opción clásica, y también sirven el interlock de algodón, el punto roma o el scuba. Para las tiras usa canalé de algodón (1×1 o 2×2) con elastano, así los puños y la cinturilla recuperan la forma después de cada uso.
+46|Evita los tejidos planos y el jersey fino: el borde de la cremallera haría ondas. Si la coses en un punto grueso como borreguito o jersey acolchado, sube una talla. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo coser telas elásticas](t:stretch).
+47|Sujeta las tiras por cuartos y estira solo la tira entre alfileres mientras coses.
+48|Prueba la puntada
+49|Prueba tu zigzag estrecho en dos capas de punto: la costura debe estirar sin romperse.
+50|Estabiliza los bordes de la cremallera
+51|Una tira de cinta para punto en cada borde delantero mantiene la cremallera recta y evita las ondas.
+53|Cose derecho con derecho con 1 cm de margen, con zigzag estrecho o remalladora, salvo que se indique otra cosa. Plancha con suavidad después de cada paso.
+54|**Prepara las piezas.** Pasa todos los piquetes y puntos, marca las líneas de la cinturilla y, si quieres, pega cinta para punto en los dos bordes de la cremallera.
+55|**Laterales.** Une cada delantero a la espalda por el lateral haciendo coincidir el piquete y el punto, y plancha hacia atrás.
+56|**Mangas ranglan.** Cierra la costura inferior de cada manga, métela en la sisa y cose la costura ranglan del cuello a la axila y vuelta.
+57|**Puños.** Cierra cada puño en anillo, dóblalo por la mitad y cóselo al extremo de la manga estirándolo a su medida.
+58|**Tira del cuello.** Dóblala por la mitad y cósela al escote, con los piquetes en las costuras ranglan y estirando un poco; deja los extremos abiertos delante.
+59|**Cinturilla.** Dóblala por la mitad y cósela al borde inferior estirando solo la tira, con los extremos a ras de los bordes de la cremallera.
+60|**Cremallera vista.** Acórtala si hace falta, cose cada mitad a un delantero con los dientes a lo largo del borde, vuelve la cinta hacia dentro y pespuntea a 6–7 mm del borde.
+61|**Planchado final.** Da vapor a las costuras y al canalé levantando la plancha en vez de arrastrarla, para que el canalé conserve su elasticidad.
+63|Dibujos ilustrados de cada paso, de los laterales a la cremallera
+65|**Bordes de la cremallera con ondas.** El punto se estira al coser: pon cinta en los bordes, cose la cremallera de abajo arriba con prensatelas de doble arrastre si tienes, y no tires de la tela.
+66|**Costuras que no coinciden en la cremallera.** Tras el primer lado, cierra la cremallera y sujeta el segundo para que el cuello y la cinturilla coincidan; luego ábrela y cose.
+67|**Puntadas que se rompen.** Una puntada recta se rompe cuando el punto estira: usa zigzag estrecho o remalladora en todas las costuras salvo el pespunte de la cremallera.
+68|**Puños o cinturilla con ondas.** Estira el canalé, nunca la chaqueta, y da vapor a las tiras sin aplastarlas.
+70|**A diario:** sobre una camiseta con vaqueros y zapatillas blancas, como en las fotos. En niña queda igual de bien sobre una falda: combínala con nuestro [patrón de falda de vuelo para niña](p:girls-circle-skirt-sewing-pattern).
+71|**Deportiva:** en French terry gris jaspeado con canalé azul marino, o en un color vivo con puños en contraste, para un aire universitario.
+72|**A juego con mamá:** cose una chaqueta de adulta en la misma tela con nuestro [patrón de chaqueta corta con cremallera](p:cropped-zip-jacket-sewing-pattern).
+73|Lava antes el punto y el canalé como vayas a lavar la chaqueta. A 30 °C con la cremallera cerrada y del revés, con colores parecidos, y seca en secadora suave o en plano; al canalé, mejor vapor que plancha.
+74|Sí: 1 cm en todos los bordes, también en los de la cremallera. No hay dobladillos: el cuello, los puños y la cinturilla de canalé rematan todos los bordes.
+75|Mide el pecho y la estatura y compáralos con la tabla. Elige primero por el pecho. La chaqueta lleva unos 4 a 5 cm de holgura, así que para que tenga espacio al crecer, o con una tela gruesa, sube una talla.
+76|¿Qué largo de cremallera necesito?
+77|Una cremallera separable de peso medio (n.º 5): 35 cm para las tallas 2–3, 40 cm para las 4–6, 45 cm para las 7–8, 50 cm para la 10, 55 cm para las 12–14 y 60 cm para las 16–18. Una más larga se puede acortar con alicates.
+78|¿Puedo coserla con una máquina normal?
+79|Sí. Usa una aguja para punto y un zigzag estrecho (0,5 a 1 mm de ancho, 2,5 a 3 mm de largo) para que las costuras estiren. La remalladora es más rápida, pero no hace falta.
+80|Sí, está pensada para principiantes con práctica: seis piezas, sin dobladillos, sin forro y sin entretela. Lo único delicado es la cremallera vista, y el tutorial la enseña con imágenes.

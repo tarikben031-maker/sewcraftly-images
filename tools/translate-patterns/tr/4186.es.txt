@@ -1,0 +1,71 @@
+t|Patrón de vestido camisero midi
+la|el vestido camisero midi
+desc|Patrón de vestido camisero midi gratis: manga larga, botones de arriba abajo, corte princesa, falda con vuelo y bolsillos. PDF, tallas 36 a 56.
+kw|patrón vestido camisero gratis,patrón vestido camisero mujer,patrón vestido camisero con vuelo
+cov|Vestido camisero|midi
+sub|Botones, corte princesa y vuelo
+1|Patrón gratis de vestido camisero midi en PDF con corte princesa, tapeta de botones y falda con vuelo, tallas XXS a 4XL, SC1064
+2|**Prenda** Vestido camisero de manga larga abotonado delante, con corte princesa y falda midi con vuelo
+3|**Tela** Sarga de lana o viscosa, crepé de lana, franela de lana ligera, lino con viscosa, gabardina de algodón suave
+4|Este patrón gratis de vestido camisero midi te da un vestido atemporal abotonado delante: un cuerpo ceñido que se abre en una falda midi con mucho movimiento, un cuello camisero pulido de una pieza y una larga fila de botones pequeños del escote al bajo. Las largas costuras princesa hacen todo el trabajo, sin costura en la cintura, y los bolsillos se esconden en los laterales.
+5|**Margen de costura de 1 cm** incluido · dobladillos de 2 cm · 16–17 botones · sin costura en la cintura · bolsillos en la costura · sin cremallera
+7|Es un vestido para todo el año: en sarga de lana con botas en invierno, en lino con viscosa con sandalias en primavera. El cuerpo se ajusta con costuras princesa desde la sisa, delante y detrás, que siguen hasta la falda y le dan su vuelo. El vestido se abre por delante, así que no hay cremallera que coser, y las mangas largas acaban en un dobladillo sencillo.
+8|Patrón gratis de vestido camisero midi, vista delantera de un vestido marrón chocolate de manga larga con botones y falda de vuelo
+9|Dibujo técnico del patrón de vestido camisero midi, delantero con cuello camisero, tapeta completa y corte princesa
+10|**Vista delantera.** Cuello camisero de una pieza, tapeta de botones de arriba abajo, costuras princesa desde la sisa que se abren en la falda midi y mangas largas entalladas.
+11|Patrón gratis de vestido camisero midi, vista trasera con corte princesa y costura central que se abren en la falda
+12|Dibujo técnico del vestido camisero midi, espalda con costura central y corte princesa
+13|**Vista trasera.** Costura central y costuras princesa de las sisas al bajo; sin costura en la cintura y sin cremallera.
+14|Delante, las líneas curvas largas de las sisas al bajo son las costuras princesa: dan forma al cuerpo y se abren en el vuelo de la falda. La banda ancha del centro es la tapeta, con los botones muy juntos del cuello al bajo.
+15|Detrás, la línea del medio es la costura central y las dos curvas son las costuras princesa. No hay costura en la cintura: cada paño va en una pieza del hombro al bajo.
+16|Cuerpo ajustado con costuras princesa desde la sisa, delante y detrás
+17|Cuello camisero de una pieza con pie integrado
+18|Tapeta delantera completa con 16 botones (17 en las tallas 50–56)
+19|Mangas largas montadas y entalladas con dobladillo sencillo
+20|Falda midi con vuelo y bolsillos en la costura lateral
+21|Costura central detrás, sin cremallera: el vestido se abre por delante
+22|Lo que más cuidado pide son la tapeta y el cuello. Los dos se enseñan paso a paso con imágenes y se cosen antes que los laterales y las mangas, así siempre trabajas con los bordes abiertos.
+23|Elige la talla por pecho y cintura: el cuerpo es entallado, con unos 5,5 cm de holgura en el pecho y 7 cm en la cintura. Entre dos tallas, combínalas en las costuras princesa y los laterales. ¿No sabes cómo medir? Mira [cómo tomar tus medidas](t:mes) y [cómo elegir tu talla](t:size).
+24|Pecho, cintura, cadera y ancho del bajo son contornos completos. El largo de la espalda se mide en el centro, del escote al bajo; el de la manga, del hombro a la muñeca.
+25|Calculado colocando todas las piezas de cada talla en una sola capa, más un 8 %. Compra algo más con estampados de una dirección, cuadros o telas con pelo.
+26|**Largo.** Cambia el bajo de todos los paños lo mismo, ajusta la tapeta y la vista de los botones por abajo y reparte de nuevo los últimos botones. Guía completa: [cómo alargar o acortar un patrón](t:long).
+27|**Pecho y cintura.** Las costuras princesa facilitan combinar dos tallas: sigue una en el pecho y otra en la cintura.
+28|**Mangas.** Alarga o acorta la manga a media distancia entre el codo y la muñeca, conservando el dobladillo.
+29|**Tela principal:** 3,7 a 4,5 m de 150 cm de ancho (4,6 a 5,2 m de 115 cm)
+30|**Fondos de bolsillo:** 0,3 a 0,4 m de forro o algodón ligero
+31|**Entretela:** 1,3 a 1,4 m de termoadhesiva ligera para el cuello, la tapeta y la vista de los botones
+32|**Mercería:** 16 botones de 1 cm (17 en las tallas 50–56), más uno de repuesto
+33|Hilo a juego y un paño de plancha
+34|**1 Centro delantero derecho** y **2 Centro delantero izquierdo**: cortar 1 de cada uno, en una sola capa
+44|Un vestido camisero midi necesita un tejido plano de peso medio con caída suave, para que la falda se mueva y el cuello gire bien: sarga de lana o mezcla de lana, franela de lana ligera o crepé de lana para el invierno, y sarga o crepé de viscosa, lino con viscosa o una gabardina de algodón suave para los días cálidos.
+45|Evita las telas rígidas o muy gruesas: la falda pierde movimiento y la tapeta abulta. Más ayuda en [cómo elegir la tela](t:fabric) y [cómo usar la entretela termoadhesiva](t:fuse).
+46|Léelo una vez
+47|La tapeta, la vista de los botones y el cuello van antes que los laterales y las mangas: lee el orden una vez antes de empezar.
+48|Delanteros derecho e izquierdo
+49|Los dos centros delanteros son piezas distintas: córtalos en una sola capa, con el derecho hacia arriba.
+50|Prueba un ojal
+51|Haz un ojal en un retal con la entretela pegada antes de coser 16.
+52|Margen de costura de 1 cm salvo que se indique otra cosa (1,5 cm en el borde curvo de los fondos de bolsillo). Plancha cada costura antes de cruzarla con otra.
+53|**Prepara.** Pega la entretela a la tapeta, la vista de los botones y el cuello, y pasa todas las marcas.
+54|**Centro de la espalda.** Cose la costura central y ábrela con la plancha.
+55|**Tapeta y vista de los botones.** Coloca la tapeta del delantero derecho y la vista del izquierdo y plánchalas.
+56|**Cuello.** Prepara el cuello de una pieza y móntalo en el escote.
+57|**Bolsillos y laterales.** Coloca los fondos de bolsillo y cierra los laterales alrededor.
+58|**Mangas.** Monta las mangas y ciérralas.
+59|**Bajos.** Haz los dobladillos de 2 cm del vestido y de las mangas.
+60|**Ojales y botones.** Haz los ojales en la tapeta, cose los botones y dale al vestido un último planchado.
+62|Dibujos ilustrados de cada paso, de las costuras princesa a los botones
+64|**Una tapeta con ondas.** Pon entretela en toda la tapeta y no estires el borde delantero: pon los alfileres desde arriba y plancha sobre la marcha.
+65|**Botones mal repartidos.** Marca todos los ojales según el patrón antes de coser y comprueba primero el de arriba y el de abajo.
+66|**Un cuello que no gira bien.** Recorta y rebaja los márgenes, vuélvelo con cuidado y plánchalo sobre un cojín.
+67|**Un bajo desigual.** La falda con vuelo cede al bies: deja colgar el vestido un día antes de igualar y coser el bajo.
+69|**Otoño e invierno:** en sarga de lana con botines y bolso de piel, como en las fotos.
+70|**Primavera:** en lino con viscosa con sandalias y las mangas dobladas. Para una versión más larga, mira nuestro [patrón de vestido camisero largo](p:maxi-shirt-dress-sewing-pattern).
+71|**Por capas:** abierto sobre camiseta y vaqueros como una gabardina ligera, o con cinturón para marcar la cintura.
+72|Lava antes la tela como vayas a lavar el vestido. A la viscosa y la lana les va mejor un programa suave o de lana, abrochado y del revés, y secar colgado; plancha por el revés con un paño.
+73|Sí: 1 cm en todas las costuras, 1,5 cm en el borde curvo de los fondos de bolsillo y 2 cm de dobladillo en el vestido y las mangas.
+74|¿Lleva cremallera?
+75|No. El vestido se abre por delante con una tapeta de botones completa, así que no hay cremallera que coser.
+76|Es midi: unos 121 a 123 cm del escote de la espalda al bajo, para una estatura de 168 cm.
+77|Sí, dos bolsillos ocultos en los laterales.
+78|Es un patrón de nivel intermedio por la tapeta, el cuello y los ojales. Con algo de práctica se puede coser siguiendo los pasos ilustrados uno a uno.
