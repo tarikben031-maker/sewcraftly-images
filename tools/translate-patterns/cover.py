@@ -21,6 +21,11 @@ def make(src,out,l,title,sub,code,sizes,level,filled=None):
     wh=(a[:BY-4,1050:].min(axis=2)>=253); ys=np.where(wh.sum(axis=1)>150)[0]; xs=np.where(wh.sum(axis=0)>80)[0]
     x0,x1,y0,y1=xs.min()+1050,xs.max()+1050,ys.min(),ys.max()
     card=im.crop((x0+6,y0+6,x1-5,y1-5)); cw,ch=x1-x0+1,y1-y0+1   # inside of the card, redrawn with a clean shadow below
+    ca=np.array(card); g=ca.min(axis=2)<235   # the old EN pill may overlap the top of the card: wipe it
+    if g[0].sum()>12:
+        xs2=np.where(g[0])[0]; r=0
+        while r<60 and g[r,xs2.min():xs2.max()+1].sum()>0: r+=1
+        ca[:r+3,max(0,xs2.min()-6):xs2.max()+30]=255; card=Image.fromarray(ca)
     bar=im.crop((PX,BY,W,H)); d=ImageDraw.Draw(im); d.rectangle((PX,0,W,BY-1),fill=bg)
     tx=690; maxw=W-60-tx; size=96
     while max(d.textlength(t,font=F('Poppins-Bold.ttf',size)) for t in title)>maxw: size-=2
